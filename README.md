@@ -59,6 +59,24 @@ the adaptation mechanism and to invite the same for other languages —
 whose packs, deliberately, wait for their own communities: the BSL and
 LSFB lexica here are empty on purpose, gated on signer authorship.
 
+## Try it — the playground
+
+The engines, the writing system and these dictionaries run in your
+browser at **<https://lapingvino.github.io/akvarelo/>** (the akvarelo
+sign core compiled to WebAssembly; source in
+[LaPingvino/akvarelo](https://github.com/LaPingvino/akvarelo)). Pick a
+language, edit the gloss line, look entries up — and notice what is
+missing. That is deliberate:
+
+**Signer baiting.** Adapted from “cousin baiting” in the WikiTree
+genealogy community — leaving a profile visibly incomplete so the
+cousins who can complete it trip over it — this project leaves its
+entries visibly incomplete, in public, where the signers who can
+complete them will find them. The counted gaps live in
+[docs/roadmap.md](docs/roadmap.md); the playground shows the same
+counters per language. Incompleteness here is an invitation, not an
+embarrassment.
+
 ## Licensing in one paragraph
 
 The format, docs and tools are as free as possible; **training data is

@@ -5,6 +5,12 @@ missing, where the evidence came from, and what would close it. Nothing
 here is a roadmap promise; several items are signer-governance decisions
 before they are engineering tasks.
 
+These gaps are published on purpose — *signer baiting*, adapted from
+WikiTree's “cousin baiting” (leaving a genealogy profile visibly
+incomplete so the cousins who can complete it trip over it): visibly
+incomplete entries, left where the signers who can complete them will
+find them. [docs/roadmap.md](roadmap.md) counts them per language.
+
 ## 1. No validated lexicon for any language
 
 Every form in this repository is a placeholder. The format can check

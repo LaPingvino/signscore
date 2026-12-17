@@ -8,8 +8,9 @@ to free.**
 The SignScore **format specification, documentation, and tools** (this repo's `docs/`,
 `tools/`, format descriptions, and the writing-system design itself) are offered as freely
 as possible — the intent is that anyone may implement, teach, and build on the writing
-system without asking. (The specific licence text is applied when the repo is published;
-the repo's name and public/private status are still the maintainer's pending decision.)
+system without asking. Applied at publication (2026-12-17): the tools and code are under
+the **MIT Licence** (see `LICENSE`); the format specification and documentation are under
+**CC BY 4.0**. Neither licence reaches the carved-out data below.
 
 ## Tier 2 — carved out (training data and derivatives)
 
