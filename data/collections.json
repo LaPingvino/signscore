@@ -1,0 +1,97 @@
+{
+  "checked": "2026-12-17",
+  "collections": [
+    {
+      "access": "Open archive access.",
+      "allowed_use": "reuse-with-credit",
+      "annotation": "Naturalistic video with gloss/translation annotation.",
+      "id": "corpus-ngt",
+      "language": "dse",
+      "licence": "CC BY-NC-SA 3.0 NL on data files; openly accessible to researchers and public.",
+      "licence_checked": "2026-12-17",
+      "name": "Corpus NGT (Radboud University / MPI archive)",
+      "queue_note": "Classifier passages and negation scope first (gaps 2 and 7); annotation already exists, so records can check our gloss line against theirs instead of starting blank.",
+      "status": "registered",
+      "url": "https://www.mpi.nl/de/node/27270"
+    },
+    {
+      "access": "Open, ELAN files downloadable.",
+      "allowed_use": "reuse-with-credit",
+      "annotation": "Video+annotation corpus, lexical database, online dictionary.",
+      "id": "corpus-lsfb",
+      "language": "sfb",
+      "licence": "CC BY-NC-SA 4.0; cite Meurant (2015) Corpus LSFB, LSFB-Lab, FRS-FNRS & Université de Namur, and corpus site.",
+      "licence_checked": "2026-12-17",
+      "name": "Corpus LSFB / Lex-LSFB (UNamur LSFB-Lab)",
+      "queue_note": "ELAN import/export testbed (gap 10) and loci/gaze anaphora; credit line is specific, copy it exactly into every output.",
+      "status": "registered",
+      "url": "https://corpus-lsfb.be/conditions.php?lang=En"
+    },
+    {
+      "access": "Open access.",
+      "allowed_use": "reuse-with-credit",
+      "annotation": "Elicited/spontaneous Libras video, metadata, annotation guidelines.",
+      "id": "corpus-libras",
+      "language": "bzs",
+      "licence": "Open access for research and other purposes; credit the corpus.",
+      "licence_checked": "2026-12-17",
+      "name": "Corpus Libras (UFSC)",
+      "queue_note": "Topic/focus/negation interaction and accented fingerspelling; check per-item terms before redistributing any single video.",
+      "status": "registered",
+      "url": "https://corpuslibras.ufsc.br/?lang=en"
+    },
+    {
+      "access": "Partly open; fuller access by request.",
+      "allowed_use": "annotate-in-place",
+      "annotation": "Naturalistic usage, regional variation, frequency.",
+      "id": "bsl-corpus",
+      "language": "bfi",
+      "licence": "Mixed: portions open access, fuller access by registered-researcher request.",
+      "licence_checked": "2026-12-17",
+      "name": "BSL Corpus Project",
+      "queue_note": "BSL is the first lexicon language for the current test circle, but entries stay signer-authored; corpus use is checking and queueing, not filling. BSL SignBank remains link-only (data/sources.json).",
+      "status": "registered",
+      "url": "https://bslcorpusproject.org/projects/"
+    },
+    {
+      "access": "Not openly downloadable as checked 2026-12-17.",
+      "allowed_use": "ask-first",
+      "annotation": "117h discourse, gloss transcription with grammatical annotation; PE2LGP translator basis.",
+      "id": "corpus-lgp",
+      "language": "psr",
+      "licence": "No open licence stated at sources checked 2026-12-17; link-and-ask, not bulk reuse.",
+      "licence_checked": "2026-12-17",
+      "name": "Corpus de Referência da LGP (UCP)",
+      "queue_note": "Largest LGP resource known here and the least open; worth one polite ask about research access before planning LGP documentation around it.",
+      "status": "candidate",
+      "url": "http://web.tecnico.ulisboa.pt/hugo.nicolau/publications/2021/Goncalves-Linguamatica-2021.pdf"
+    },
+    {
+      "access": "Data downloadable; videos by permission.",
+      "allowed_use": "link-only",
+      "annotation": "2,723 signs, lexical/phonological properties, ID-glosses.",
+      "id": "asl-lex-videos",
+      "language": "ase",
+      "licence": "Database and visualisation CC BY 4.0; sign reference videos © ASL-LEX.org, permission needed to download. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
+      "licence_checked": "2026-12-17",
+      "name": "ASL-LEX 2.0 sign reference videos",
+      "queue_note": "Citation-form checking for ASL labels already transcribed from conversation video; isolated signs, so low queue priority for grammar.",
+      "status": "registered",
+      "url": "https://asl-lex.org/download.html"
+    },
+    {
+      "id": "youtube-teaching-asl",
+      "language": "ase",
+      "name": "YouTube ASL teaching videos (ad-hoc, per-video)",
+      "url": "https://www.youtube.com/watch?v=f_nVhrOgpYw",
+      "licence": "Standard YouTube licence; no reuse licence granted. Publicly viewable is not a licence.",
+      "access": "Public viewing; download/redistribution not licensed.",
+      "annotation": "None; transcription is ours, frame by frame.",
+      "allowed_use": "annotate-in-place",
+      "status": "active",
+      "licence_checked": "2026-12-17",
+      "queue_note": "Teaching pace makes these good first transcriptions and poor grammar evidence: citation-ish signing, held signs, unresolved name-signs. Use to test the pipeline, not to codify ASL."
+    }
+  ],
+  "note": "Video-collection registry for slow documentation (docs/video-collections.md). Seeded 2026-12-17 from data/sources.json, licences as checked there on 2026-12-17; re-check at the source before first use of each collection. allowed_use is our working rule under that licence, not legal advice."
+}

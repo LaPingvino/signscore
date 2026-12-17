@@ -11,6 +11,12 @@ Checks, each of which must fail on broken data (see --self-test):
   validated:true requires signer + source; gloss labels are uppercase
   (Unicode) with hyphens, no spaces.
 - languages/*.md exists for every engine except the generic one.
+- data/collections.json: every video collection states language (a known
+  engine code), licence, access, allowed_use, status and the date the
+  licence was checked; ids unique (docs/video-collections.md).
+- corpus/*.json records (except _template.json): name a registered
+  collection and known language, state transcription_status and gaps,
+  and video_redistributed:true only under a reuse-with-credit collection.
 
 Usage: python3 tools/validate.py [--self-test] [repo-root]
 """
@@ -82,6 +88,64 @@ def check_lexicon(name, data, codes):
     return errors
 
 
+ALLOWED_USE = ("reuse-with-credit", "annotate-in-place", "link-only", "ask-first")
+COLLECTION_STATUS = ("candidate", "registered", "active", "exhausted", "parked")
+TRANSCRIPTION_STATUS = ("queued", "in-progress", "transcribed", "signer-checked")
+
+
+def check_collections(data, codes):
+    errors, ids = [], {}
+    for i, c in enumerate(data.get("collections", [])):
+        where = f"collections[{i}] ({c.get('id', '?')})"
+        for field in ("id", "language", "name", "licence", "access",
+                      "allowed_use", "status", "licence_checked"):
+            if not c.get(field):
+                errors.append(f"{where}: missing {field}")
+        if c.get("id") in ids:
+            errors.append(f"{where}: duplicate collection id")
+        ids[c.get("id")] = c
+        if c.get("language") not in codes:
+            errors.append(f"{where}: language {c.get('language')!r} is not a known engine code")
+        if c.get("allowed_use") not in ALLOWED_USE:
+            errors.append(f"{where}: unknown allowed_use {c.get('allowed_use')!r}")
+        if c.get("status") not in COLLECTION_STATUS:
+            errors.append(f"{where}: unknown status {c.get('status')!r}")
+        url = c.get("url")
+        if url and not url.startswith(("http://", "https://")):
+            errors.append(f"{where}: url not http(s): {url}")
+    if not data.get("collections"):
+        errors.append("collections: empty registry")
+    return errors, ids
+
+
+def check_corpus_record(name, data, codes, collections):
+    errors = []
+    for field in ("id", "collection", "language", "title", "url",
+                  "transcription_status", "gaps", "video_redistributed"):
+        if field not in data:
+            errors.append(f"{name}: missing {field}")
+    if data.get("language") not in codes:
+        errors.append(f"{name}: language {data.get('language')!r} is not a known engine code")
+    coll = collections.get(data.get("collection"))
+    if coll is None:
+        errors.append(f"{name}: collection {data.get('collection')!r} is not registered")
+    elif coll.get("language") != data.get("language"):
+        errors.append(f"{name}: language differs from its collection's language")
+    if data.get("transcription_status") not in TRANSCRIPTION_STATUS:
+        errors.append(f"{name}: unknown transcription_status {data.get('transcription_status')!r}")
+    if not isinstance(data.get("gaps"), list):
+        errors.append(f"{name}: gaps must be a list (empty only if truly nothing)")
+    if data.get("transcription_status") in ("transcribed", "signer-checked") \
+            and not data.get("gloss_line"):
+        errors.append(f"{name}: transcribed without a gloss_line")
+    if data.get("video_redistributed") is True and coll is not None \
+            and coll.get("allowed_use") != "reuse-with-credit":
+        errors.append(f"{name}: video redistributed under {coll.get('allowed_use')!r} collection")
+    if data.get("confidence") not in (None, "high", "medium", "low"):
+        errors.append(f"{name}: unknown confidence {data.get('confidence')!r}")
+    return errors
+
+
 def validate(root):
     errors = []
     errors += check_sources(load(root, "data/sources.json"))
@@ -95,6 +159,13 @@ def validate(root):
     for page in ("ngt", "asl", "bsl", "lgp", "libras", "lsfb"):
         if not (root / "languages" / f"{page}.md").exists():
             errors.append(f"languages/{page}.md missing")
+    coll_errors, collections = check_collections(load(root, "data/collections.json"), codes)
+    errors += coll_errors
+    for path in sorted((root / "corpus").glob("*.json")):
+        if path.name == "_template.json":
+            continue
+        errors += check_corpus_record(path.name, load(root, f"corpus/{path.name}"),
+                                       codes, collections)
     return errors
 
 
@@ -131,6 +202,30 @@ def self_test(root):
     mutated(lambda d: d.update(language="zzz"), lex,
             lambda d: check_lexicon("asl.json", d, codes),
             "unknown lexicon language rejected")
+    colls = load(root, "data/collections.json")
+    mutated(lambda d: d["collections"][0].pop("licence_checked"), colls,
+            lambda d: check_collections(d, codes)[0],
+            "collection without licence-checked date rejected")
+    mutated(lambda d: d["collections"][0].update(allowed_use="probably-fine"), colls,
+            lambda d: check_collections(d, codes)[0],
+            "collection with invented allowed_use rejected")
+    mutated(lambda d: d["collections"][1].update(id=d["collections"][0]["id"]), colls,
+            lambda d: check_collections(d, codes)[0],
+            "duplicate collection id rejected")
+    _, collections = check_collections(colls, codes)
+    record = load(root, "corpus/ase-youtube-teaching-conversation-1.json")
+    mutated(lambda d: d.update(collection="unregistered"), record,
+            lambda d: check_corpus_record("r.json", d, codes, collections),
+            "corpus record with unregistered collection rejected")
+    mutated(lambda d: d.update(video_redistributed=True), record,
+            lambda d: check_corpus_record("r.json", d, codes, collections),
+            "video redistributed under annotate-in-place rejected")
+    mutated(lambda d: d.pop("gaps"), record,
+            lambda d: check_corpus_record("r.json", d, codes, collections),
+            "corpus record without gaps rejected")
+    mutated(lambda d: d.update(gloss_line=None), record,
+            lambda d: check_corpus_record("r.json", d, codes, collections),
+            "transcribed record without gloss line rejected")
     failed = [label for label, caught in cases if not caught]
     for label, caught in cases:
         print(f"  {'ok' if caught else 'FAIL'}: {label}")
@@ -148,7 +243,7 @@ def main(argv):
         for e in errors:
             print(f"  {e}")
         return 1
-    print("data valid: sources, languages, lexicon, language pages")
+    print("data valid: sources, languages, lexicon, language pages, collections, corpus")
     if "--self-test" in argv:
         print("self-test (each mutation must be rejected):")
         failed = self_test(root)

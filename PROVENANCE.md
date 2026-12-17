@@ -23,6 +23,11 @@ Every file in this repository, and where its content came from. Prepared
 | `tools/validate.py` | New. Schema/provenance checks with `--self-test` mutations. |
 | `study/signscore-study-20261217-v1.dj` | New study booklet source (InQuire .dj); content distilled from the language pages, format spec, transcript and gaps. PDF build: `signscore-study-20261217-v1.pdf` (7 pages), Noto Sans + Noto Sans SignWriting (OFL 1.1, 672/672 block coverage verified on the build machine). |
 
+| `docs/video-collections.md`, `corpus/README.md`, `corpus/_template.json` | New 2026-12-17: intake workflow implementing `docs/governance.md` for video collections found by the owner; no collection content copied. |
+| `data/collections.json` | New 2026-12-17, seeded from `data/sources.json` entries with licences as checked there 2026-12-17 (Corpus NGT/LSFB/Libras reuse-with-credit under their CC/open terms; BSL Corpus annotate-in-place; Corpus LGP ask-first, no open licence found; ASL-LEX videos link-only, © ASL-LEX.org) plus the YouTube teaching-video entry (standard YouTube licence, annotate-in-place). Re-check at source before first use. |
+| `corpus/ase-youtube-teaching-conversation-1.json` | New 2026-12-17 from `examples/asl-conversation-1.md`; links to the video, does not redistribute it. |
+| `tools/validate.py` (collections/corpus checks) | New 2026-12-17 with mutation self-tests; all 15 mutations rejected, data valid. |
+
 No material from any private repository is included. No restricted lexicon
 was scraped or bulk-copied; restricted sources are linked with their terms.
 No licence has been chosen for this repository, and it has not been pushed

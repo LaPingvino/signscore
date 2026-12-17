@@ -79,8 +79,16 @@ NGT gloss label is Dutch, not an English label in disguise.
 - [examples/asl-conversation-1.md](examples/asl-conversation-1.md) — a real
   transcribed ASL conversation as a worked example, confidence and gaps
   intact, with its `.sgn` line.
-- `data/sources.json`, `data/languages.json` — machine-readable source
-  registry (licence and access terms per source) and language engines.
+- [docs/video-collections.md](docs/video-collections.md) — the intake
+  path for documenting slowly from video collections: register the
+  collection and check its licence before transcribing, one record per
+  video, entries stay placeholders until signer-validated.
+- `data/sources.json`, `data/languages.json`, `data/collections.json` —
+  machine-readable source registry (licence and access terms per source),
+  language engines, and the video-collection registry with each
+  collection's allowed use under its licence.
+- `corpus/` — one record per documented video, linking to it; the video
+  itself is committed only where licence and consent both permit.
 - `tools/validate.py` — checks the JSON data against the rules in
   [docs/governance.md](docs/governance.md). Run `python3 tools/validate.py`.
 - `study/` — the study booklet source (`.dj`, built with InQuire); the PDF
