@@ -1,0 +1,159 @@
+{
+  "note": "Source registry. Reference/lookup sources, not bulk-import permission: check each licence before copying data or video. Licences checked at source 2026-12-17.",
+  "checked": "2026-12-17",
+  "sources": [
+    {
+      "language": "bfi",
+      "kind": "dictionary",
+      "name": "BSL SignBank Dictionary (UCL DCAL)",
+      "url": "https://bslsignbank.ucl.ac.uk/about/dictionary/",
+      "licence": "Non-commercial use only; not available for licensing or bulk redistribution; no scraping without written permission. Links to individual sign pages permitted.",
+      "use": "ID-glosses, variants, handshape/location search; validate signer-authored entries against it, link do not copy."
+    },
+    {
+      "language": "bfi",
+      "kind": "corpus",
+      "name": "BSL Corpus Project",
+      "url": "https://bslcorpusproject.org/projects/",
+      "licence": "Mixed: portions open access, fuller access by registered-researcher request.",
+      "use": "Naturalistic usage, regional variation, frequency."
+    },
+    {
+      "language": "bfi",
+      "kind": "grammar",
+      "name": "Sutton-Spence & Woll, The Linguistics of British Sign Language (1999)",
+      "licence": "Book (Cambridge University Press); cite, do not reproduce.",
+      "use": "BSL phonology, morphology, syntax, non-manuals/mouth patterns."
+    },
+    {
+      "language": "sfb",
+      "kind": "corpus+dictionary",
+      "name": "Corpus LSFB / Lex-LSFB (UNamur LSFB-Lab)",
+      "url": "https://corpus-lsfb.be/conditions.php?lang=En",
+      "licence": "CC BY-NC-SA 4.0; cite Meurant (2015) Corpus LSFB, LSFB-Lab, FRS-FNRS & Université de Namur, and corpus site.",
+      "use": "Video+annotation corpus, lexical database, online dictionary; ELAN files downloadable."
+    },
+    {
+      "language": "sfb",
+      "kind": "grammar",
+      "name": "Meurant, Le regard en langue des signes (2008); LSFB asbl, Grammaire de LSFB (2014)",
+      "licence": "Book/DVD; cite.",
+      "use": "Anaphora/loci/gaze, transfers, directional verbs."
+    },
+    {
+      "language": "dse",
+      "kind": "corpus",
+      "name": "Corpus NGT (Radboud University / MPI archive)",
+      "url": "https://www.mpi.nl/de/node/27270",
+      "licence": "CC BY-NC-SA 3.0 NL on data files; openly accessible to researchers and public.",
+      "use": "Naturalistic video with gloss/translation annotation."
+    },
+    {
+      "language": "dse",
+      "kind": "lexical-database",
+      "name": "Global Signbank / NGT Signbank (Radboud CLS)",
+      "url": "https://signbank-vgt.cls.ru.nl/",
+      "licence": "Per-dataset access, login required, not public by default; not a public dictionary.",
+      "use": "Dutch ID-gloss + English annotation gloss for annotated NGT corpora."
+    },
+    {
+      "language": "dse",
+      "kind": "grammar",
+      "name": "Oomen & Pfau (2017), Signing NOT (or not), Linguistic Typology 21(1)",
+      "url": "https://pure.uva.nl/ws/files/22732824/Signing_NOT_or_not_.pdf",
+      "licence": "Journal article; cite.",
+      "use": "NGT negation is nonmanual-dominant; headshake scope from corpus data."
+    },
+    {
+      "language": "dse",
+      "kind": "grammar",
+      "name": "Zwitserlood, Classifying hand configurations in Nederlandse Gebarentaal",
+      "url": "https://dspace.library.uu.nl/bitstream/handle/1874/626/inhoud.htm;jsessionid=819B1ED489286ADCFC946F41F3E12AC9?sequence=22",
+      "licence": "Dissertation; cite.",
+      "use": "Classifiers as agreement markers and lexical roots in NGT."
+    },
+    {
+      "language": "ase",
+      "kind": "lexical-database",
+      "name": "ASL-LEX 2.0 (SDSU/BU/Tufts)",
+      "url": "https://asl-lex.org/download.html",
+      "licence": "Database and visualisation CC BY 4.0; sign reference videos © ASL-LEX.org, permission needed to download. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
+      "use": "2,723 signs, lexical/phonological properties, ID-glosses, cross-refs to ASL Signbank/SLAAASh."
+    },
+    {
+      "language": "psr",
+      "kind": "grammar",
+      "name": "Amaral, Coutinho & Delgado-Martins (1994), Para uma gramática da Língua Gestual Portuguesa",
+      "licence": "Book (Caminho); cite.",
+      "use": "Pioneering LGP grammar."
+    },
+    {
+      "language": "psr",
+      "kind": "dictionary",
+      "name": "Baltazar (2010), Dicionário de Língua Gestual Portuguesa; Bettencourt (1992), Gestuário",
+      "licence": "Books (Porto Editora / Gestuário); cite.",
+      "use": "LGP dictionary tradition."
+    },
+    {
+      "language": "psr",
+      "kind": "corpus",
+      "name": "Corpus de Referência da LGP (UCP, PTDC/LLT-LIN/29887/2017)",
+      "url": "http://web.tecnico.ulisboa.pt/hugo.nicolau/publications/2021/Goncalves-Linguamatica-2021.pdf",
+      "licence": "No open licence stated at sources checked 2026-12-17; link-and-ask, not bulk reuse.",
+      "use": "117h discourse, gloss transcription with grammatical annotation; PE2LGP translator basis."
+    },
+    {
+      "language": "bzs",
+      "kind": "corpus",
+      "name": "Corpus Libras (UFSC)",
+      "url": "https://corpuslibras.ufsc.br/?lang=en",
+      "licence": "Open access for research and other purposes; credit the corpus.",
+      "use": "Elicited/spontaneous Libras video, metadata, annotation guidelines."
+    },
+    {
+      "language": "bzs",
+      "kind": "grammar",
+      "name": "Quadros et al. (2023), Gramática da Libras vols.1-2 (INES)",
+      "url": "https://repositorio.ufsc.br/xmlui/bitstream/handle/123456789/262370/Gram%c3%a1tica%20da%20Libras%20Volume%202%20-%20Vers%c3%a3o%20Final%20com%20ISBN.pdf?sequence=1&isAllowed=y",
+      "licence": "Free distribution; partial/total reproduction allowed with due credit, per the work itself.",
+      "use": "Reference grammar of Libras."
+    },
+    {
+      "language": "bzs",
+      "kind": "grammar",
+      "name": "Quadros & Karnopp (2004), Língua de sinais brasileira: estudos linguísticos",
+      "licence": "Book (ArtMed); cite.",
+      "use": "Syntax, non-manual marking, topic/focus/negation/interrogatives."
+    },
+    {
+      "language": "general",
+      "kind": "annotation-standard",
+      "name": "Digging into Signs: gloss annotation standard (BSL/NGT, 2015)",
+      "licence": "Research guidelines; cite, do not redistribute text wholesale.",
+      "use": "ID-gloss discipline, LH/RH tiers, buoys, pointing, classifiers."
+    },
+    {
+      "language": "general",
+      "kind": "notation",
+      "name": "Formal SignWriting FSW (IETF draft-slevinski-formal-signwriting)",
+      "url": "https://www.ietf.org/archive/id/draft-slevinski-formal-signwriting-10.html",
+      "licence": "Internet-Draft; FSW ASCII stable since 2012; SWU experimental, not part of Unicode standard.",
+      "use": "full_form storage in lexicon entries; glyph display uses official Sutton SignWriting block only."
+    },
+    {
+      "language": "general",
+      "kind": "font",
+      "name": "Noto Sans SignWriting (Google/Sutton SignWriting Team)",
+      "licence": "SIL Open Font License 1.1; credit in every output.",
+      "use": "Covers all 672 assigned code points of U+1D800-U+1DAAF; verified on build machine 2026-12-17."
+    },
+    {
+      "language": "general",
+      "kind": "dataset-index",
+      "name": "Sign Language Dataset Compendium (University of Hamburg)",
+      "url": "https://www.sign-lang.uni-hamburg.de/lr/compendium/lex/bslsignbank.html",
+      "licence": "Index/metadata; each resource keeps its own licence.",
+      "use": "Find corpora/lexical resources per language with licence/access fields."
+    }
+  ]
+}

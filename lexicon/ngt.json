@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "language": "dse",
+  "entries": {
+    "NOT": {
+      "placeholder": true,
+      "validated": false,
+      "source": "English annotation gloss in Oomen & Pfau (2017) on NGT negation, checked 2026-12-17. Dutch ID-gloss label to be confirmed against Signbank by a signer/researcher.",
+      "note": "Label is the paper's annotation gloss, not yet the canonical Dutch ID-gloss. Placeholder form."
+    }
+  }
+}

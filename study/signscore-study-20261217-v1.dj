@@ -1,0 +1,360 @@
++++
+[meta]
+title = "SignScore — a study booklet"
+kind = "document"
+lang = "en"
+[layout.page]
+paper = "A4"
+margins = "20mm 18mm 20mm 18mm"
++++
+
+# SignScore — a study booklet
+
+## Sign languages in elevated gloss: NGT, ASL, BSL, LGP and Libras
+
+_17 December 2026 · version 1 · schematic and unvalidated — read the status note first_
+
+This booklet is for studying how five sign languages can be written down
+without flattening them: NGT (Nederlandse Gebarentaal), ASL (American Sign
+Language), BSL (British Sign Language), LGP (Língua Gestual Portuguesa) and
+Libras (Língua Brasileira de Sinais), with a short note on LSFB (Langue des
+signes de Belgique francophone). It introduces the SignScore format, walks
+through each language's fingerspelling, mouthing and grammar, works one real
+ASL conversation end to end, and ends with an honest list of what the format
+cannot yet express.
+
+*Status.* No lexical sign form in this booklet is claimed for any language.
+Gloss labels appear only where a cited source supports the label; forms are
+placeholders until Deaf signers author or validate them. Marker semantics
+are schematic defaults, not per-language facts. Deaf-signer governance is a
+requirement for everything that follows from this material, not a finishing
+touch. Use this booklet to learn the _structure_ of these languages and
+where to find their real dictionaries and corpora — not as a dictionary
+itself.
+
+## 1. The format in one page
+
+Elevated gloss is one flowing line of ID-glosses — stable labels for sign
+types, in the language each tradition glosses in — plus sparse markers for
+the grammar gloss alone drops:
+
+```text
+HELLO IX(b) || [? HOW IX(b) ] || [rs:b FINE NAME IX(s) ]
+```
+
+- `IX(b)` binds locus _b_ in signing space; `s` is the signer. Agreeing
+  verbs travel between loci: `GIVE(a>b)` says who gives to whom, and is an
+  error if a locus was never introduced.
+- Scopes bracket a span and carry non-manual grammar over it: `[? …]`
+  yes/no question, `[wh …]` wh-question, `[topic …]`, `[neg …]` negation,
+  `[cond …]` conditional, `[rs:a …]` role shift, `[mouth:pt …]` mouthing.
+- `lh:` / `rh:` mark one-hand control (the other hand rests as buoy);
+  `^arc ^slow ^toward` and friends mark movement; `WALK++` is repetition,
+  `BOOK~` a hold, `|` a pause. Classifiers: `CL:VEHICLE(a>b)`.
+- Fingerspelling is `FS-LISBOA`, charset-checked per language: `FS-Ç`
+  belongs to LGP and Libras and is an error in ASL.
+
+Three rules keep the line honest. A marker is written only if it changes
+the meaning or a synthesis choice — defaults stay silent, because the
+lexicon entry already knows the sign's canonical form. Same sign, same
+gloss, lexicon-backed: a gloss is a label, not a translation. And unknown
+glosses are errors: nothing here invents a form to fill a gap.
+
+Full form — a complete SignWriting signbox, stored as Formal SignWriting
+(FSW) ASCII — lives once in the lexicon entry, for a new sign, a variant or
+a minimal pair. It is dictionary detail, never sentence detail.
+
+### SignWriting glyphs, and the font in this PDF
+
+Sutton SignWriting has an official Unicode block, U+1D800–U+1DAAF, encoding
+symbol bases plus fill and rotation modifiers. A SignWriting sign is a
+two-dimensional cluster in a signbox, and the block carries no coordinates,
+so plain Unicode text cannot compose a sign. SignScore therefore borrows
+the glyphs as inline _markers_ — punctuation-like, visually separate from
+the gloss — while canonical storage stays plain text: gloss plus marker
+names, diffable and keyboard-typeable. The experimental SWU encoding, which
+overwrites the official block and uses unassigned plane 4, is never used.
+
+This PDF is set in Noto Sans with Noto Sans SignWriting for glyphs (both
+SIL Open Font License 1.1; credited on the last page). Noto Sans SignWriting
+covers all 672 assigned code points of the Sutton SignWriting block, so the
+sample below prints as real glyphs, not missing-glyph boxes. Fill and
+rotation modifiers are combining marks: shown alone they print as labelled
+badges, so marker glyphs are always base symbols with modifiers applied.
+Gloss diacritics such as ENTENDER-NÃO and FS-Ç print in the text font.
+Until glyph markers pass reading tests with signers, the ASCII marker form
+above is the honest default and glyph display is an experiment.
+
+[𝠀 𝠁 𝠂 𝠃 𝥀 𝥰 𝦀 𝦠]{font="Noto Sans SignWriting" size=28pt}
+
+_Sample base symbols from the Sutton SignWriting block (U+1D800 onwards),
+set in Noto Sans SignWriting. Schematic display only: which glyph should
+mean "brow-raise" or "headshake" is a signer-testing question, not settled
+here._
+
+## 2. Five languages at a glance
+
+| Language | ISO 639-3 | Gloss in | Fingerspelling |
+|---|---|---|---|
+| NGT | dse | Dutch | one-handed |
+| ASL | ase | English | one-handed |
+| BSL | bfi | English | two-handed |
+| LGP | psr | Portuguese | one-handed, Ç + accents |
+| Libras | bzs | Portuguese | one-handed, Ç + accents |
+| LSFB | sfb | French | one-handed |
+
+Gloss-label language is not the sign language. LGP and Libras both gloss in
+Portuguese and remain different languages with different lexicons and
+different alphabet histories; an NGT gloss label is Dutch, not English in
+disguise; LSFB labels are French. Mouthing follows the surrounding spoken
+language in each case — Dutch, English, Portuguese, French — and mouth
+_patterns_ are grammar in their own right, distinct from mouthing.
+
+## 3. NGT — Nederlandse Gebarentaal
+
+One-handed fingerspelling in the French tradition; corpus notation writes
+it hyphenated, `#j-o-a-o`, accepted alongside `FS-JOAO`. Gloss labels are
+Dutch; the Signbank also carries an English annotation gloss.
+
+Two findings shape how NGT should be written. Negation is
+nonmanual-dominant: headshake alone can negate a clause, no manual negator
+required, and the shake spreads over large parts of the sentence (Oomen &
+Pfau 2017, from corpus data). So `[neg …]` in NGT is a claim about where a
+shake starts and stops — structure, not emphasis. And classifying hand
+configurations do two jobs at once, as agreement markers on verbs of
+motion, location and existence and as lexical roots in motivated signs
+(Zwitserlood); one `CL:` token cannot yet say which job a hand is doing.
+
+Study sources: Corpus NGT (Radboud University, MPI archive) is openly
+accessible video with gloss and translation annotation under CC BY-NC-SA
+3.0 NL — the best first corpus to annotate against. The Global Signbank
+lexical database is login-gated and per-dataset, not a public dictionary:
+link and cite, do not bulk-copy.
+
+## 4. ASL — American Sign Language
+
+One-handed fingerspelling, heavily lexicalised: `#BACK` is a loan sign
+(`LOAN-BACK`), not `FS-BACK`, and fingerspelling rate is part of the form.
+Topic–comment structure with raised brows over the topic; the same
+brow-raise marks yes/no questions and conditionals, so the three scopes
+must differ in behaviour, not just in name. Wh-signs typically come last
+under furrowed brows. Negation combines headshake with or without a manual
+negator, the shake spreading across the clause. Directional verbs carry
+subject and object in their path between loci; plain verbs do not, so the
+lexicon must record verb class before agreement checking means anything.
+Classifiers by handshape class — person, vehicle, flat surface — move
+through space; role shift and constructed action grade into each other in
+ways no marker here yet captures.
+
+Study sources: ASL-LEX 2.0 is a lexical and phonological database of 2,723
+signs whose data and visualisation are CC BY 4.0 (reference videos remain
+© ASL-LEX.org; cite Sehyr et al. 2021 and Caselli et al. 2017). No large
+open ASL corpus comparable to Corpus NGT or Corpus LSFB exists yet — that
+absence is itself worth knowing before planning annotation work.
+
+### A real conversation, transcribed
+
+A 36.7-second silent teaching video, two signers at teaching pace,
+transcribed frame by frame. A is the signer `s`, B is locus `b`:
+
+| who | gloss | translation | confidence |
+|---|---|---|---|
+| A | _(taps B's shoulder)_ | — | high |
+| A | HELLO | Hello! | high |
+| B | HELLO | Hello! | high |
+| A | [? HOW IX(b) ] | How are you? | high |
+| B | FINE NAME-SIGN-B NAME IX(a) | Fine. [name sign]. What's your name? | name sign unresolved |
+| A | NAME-SIGN-A | [name sign, held] | slot certain, form unresolved |
+| A | [? IX(b) DEAF ] | Are you Deaf? | high |
+| B | MY HEARING IX(a) DEAF WHAT | I'm hearing. Are you Deaf? | HEARING medium |
+| A | IX(s) DEAF YES | Yes, I'm Deaf. | high |
+| B | NICE MEET IX(a) | Nice to meet you. | high |
+| A | SAME | Same / me too. | medium-high |
+| A+B | _(handshake)_ | — | high |
+| A | GOODBYE IX(b) | Goodbye! | medium-high |
+| B | GOOD | Good. | medium |
+
+As one line:
+
+```text
+HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B NAME IX(s) ] || NAME-SIGN-A || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]
+```
+
+What the transcript refuses to hide: both name turns are held signs that do
+not resolve to fingerspelling at this resolution, so they are glossed
+NAME-SIGN-A/B rather than invented as names; HEARING is medium confidence
+because its circling movement is unclear in stills; brow and head
+non-manuals are inferred from question structure, not measured; and the
+shoulder-tap and handshake — the opening and closing of the conversation —
+have no token type at all, so the line drops them. That last gap is a
+format bug, listed in §8.
+
+## 5. BSL — British Sign Language
+
+The outlier in this booklet: *two-handed fingerspelling*. The
+non-dominant hand is the base and vowels touch its fingertips, so both
+hands are occupied and letter forms are contacts. Any notation that
+quietly assumes one free hand breaks here; in SignScore, BSL `FS-…`
+rejects one-hand control markers. Gloss labels and mouthing are English,
+and mouth patterns distinguish signs and carry adverbial meaning — mouthing
+and mouth gesture need separate markers, of which only mouthing is named
+so far. Verb classes (plain, agreement, spatial/classifier), entity,
+handling and tracing classifiers often two-handed with independent roles,
+and substantial documented regional variation complete the picture:
+variants are named, never merged silently.
+
+Study sources: BSL SignBank (UCL DCAL) is the dictionary — ID-glosses,
+variants, handshape and location search — under strict terms:
+non-commercial use only, not available for licensing or bulk
+redistribution, no scraping without written permission; links to sign
+pages are permitted. This booklet links to it and copies nothing from it.
+The BSL Corpus Project documents naturalistic usage and variation, partly
+open, partly registered-researcher access. Sutton-Spence & Woll (1999),
+_The Linguistics of British Sign Language_, is the reference grammar.
+
+## 6. LGP — Língua Gestual Portuguesa
+
+One-handed datilologia, 26 letters plus Ç and accented vowels distinguished
+by added movement; a Swedish-origin alphabet, distinct from Libras.
+Constitutionally recognised as a language of education in 1997. LGP's own
+description names five parameters — hand configuration, place of
+articulation, movement, hand orientation, non-manual component — and
+orientation is exactly what the current prototype rig does not model.
+
+Word order is LGP's, not Portuguese's, with no consensus yet on the
+predominant order; a gloss line records observed order, never Portuguese
+order with signs substituted. Questions combine facial expression with
+interrogative signs, typically sentence-final. Negation has three
+strategies — head movement, the sign NÃO, or a negative verb form such as
+NÃO-QUERER — which one `[neg …]` bracket cannot distinguish. There is no
+indirect speech: reported discourse shifts position in space and takes each
+role, so role shift is a grammatical obligation. Feminine marking for
+animates uses MULHER as a prefix-like element; plurals use repetition,
+two-handed redoubling or numeral incorporation, of which only repetition
+has a marker so far.
+
+Study sources: Amaral, Coutinho & Delgado-Martins (1994), _Para uma
+gramática da Língua Gestual Portuguesa_, remains the foundation; Baltazar
+(2010) is the dictionary, after Bettencourt's pioneering _Gestuário_
+(1992). The Corpus de Referência da LGP (Universidade Católica Portuguesa)
+holds 117 hours of partially annotated discourse transcribed in gloss, but
+no open licence was stated at the sources checked — link and ask, do not
+bulk-reuse. LGP is the least openly resourced language here, which makes
+signer-led codification more important, not less.
+
+## 7. Libras — Língua Brasileira de Sinais
+
+One-handed datilologia, 26 letters plus Ç, some letters distinguished by
+movement. Gloss labels are Portuguese with hyphenated compounds and
+diacritics — ENTENDER-NÃO — so the gloss charset is Unicode uppercase, not
+ASCII, in storage and in print. Not LGP: shared gloss language, different
+language.
+
+Verb classes again: simple, directional (agreeing) and spatial (locative
+incorporation). Topic–comment is the most recurrent order, topic marked by
+brow elevation, and topic marking interacts with following focus, negation
+and interrogative marking (Quadros & Karnopp 2004) — sequenced scopes are
+a real requirement. Negation uses explicit signs (NÃO, NADA, NUNCA),
+incorporated negation, or non-manual marking alone, and with agreeing
+verbs the negator can precede the verb. Classifiers classify arguments in
+the verb and carry narrative role play, so classifier and role-shift
+markers meet in the same span. There are no articles or prepositions;
+inserting Portuguese function words produces signed Portuguese, not Libras.
+
+Study sources: Corpus Libras (UFSC) is openly accessible — elicited and
+spontaneous video with metadata and annotation guidelines; credit the
+corpus. Quadros et al. (2023), _Gramática da Libras_ (INES), is freely
+distributed with reproduction allowed with due credit. Quadros & Karnopp
+(2004) remains the syntax reference.
+
+### LSFB, briefly
+
+Langue des signes de Belgique francophone (ISO `sfb`; spelling LSFB, not
+LSBF) glosses and mouths in French, with one-handed French-family
+fingerspelling. Its research tradition makes gaze, loci and anaphora
+central — Meurant's _Le regard en langue des signes_ (2008) — and names
+transfer types (personal, situational, size-and-shape) that this format
+currently flattens into role shift and classifiers. Corpus LSFB and
+Lex-LSFB (UNamur) are open under CC BY-NC-SA 4.0 with attribution to
+Meurant (2015) and the corpus site: with NGT, the best ground for
+annotation work.
+
+## 8. What we cannot express yet
+
+Ranked by how much each gap blocks real use:
+
+1. *No validated lexicon.* Every form is a placeholder. Closing this
+   needs signer-authored entries, 20–50 signs first per language, chosen
+   to test agreement, question, negation, topic and role shift, with
+   consent, provenance and comprehension testing.
+2. *Scope semantics are schematic and shared.* Real languages differ —
+   NGT negation spread, ASL topic/conditional brow-raise, Libras topic
+   then focus/negation sequencing. Per-language codification from grammar
+   and corpus, checked with signers, is the only fix.
+3. *Interaction has no token type.* Shoulder-tap, handshake, backchannel
+   and turn-yielding are meaningful moves with nowhere to go in the line.
+4. *Name-signs and fingerspelling forms.* A name-sign slot is not a
+   representation; fingerspelling parses and times but shows no letters —
+   not FS-Ç, not the two-handed BSL alphabet.
+5. *Palm orientation and contact* are marked, not modelled: orientation
+   is finger direction only, contact is annotated but not enforced.
+6. *Non-manuals are asserted, not measured.* Scope spans, gaze timing
+   and mouthing are taken on faith in transcription; corpus annotation
+   tiers and per-token confidence are the remedy.
+7. *Classifiers and free spatial description* outrun a gloss token:
+   interacting classifiers, tracing, room layouts and routes have no
+   honest gloss yet.
+8. *Aspect and agreement detail:* distributive plurals, reciprocals,
+   number incorporation and verb-class behaviour have no markers.
+9. *Glyph markers are untested as reading.* Font coverage is solved;
+   legibility with signers, including SignWriting users, is not.
+10. *No ELAN interchange.* Corpora live in ELAN gloss tiers; without
+    import/export every example is retyped by hand.
+
+Smaller gaps: schematic handshape categories rather than a language's
+inventory, normalised rather than measured signing-space depth, no
+gradations between narration and role shift, no variant selection in an
+utterance.
+
+## 9. Sources and credits
+
+Licences checked at source on 17 December 2026. Link, don't scrape:
+restricted lexica are linked to, never bulk-imported, and credit travels
+into every output, this PDF included.
+
+- BSL SignBank (UCL DCAL), bslsignbank.ucl.ac.uk — non-commercial only, not
+  available for licensing or bulk redistribution, no scraping without
+  written permission. BSL Corpus Project, bslcorpusproject.org — mixed
+  open/registered access. Sutton-Spence & Woll (1999), _The Linguistics of
+  British Sign Language_ (Cambridge University Press).
+- Corpus LSFB / Lex-LSFB (UNamur LSFB-Lab), corpus-lsfb.be — CC BY-NC-SA
+  4.0; cite Meurant (2015), Corpus LSFB. Meurant (2008), _Le regard en
+  langue des signes_; LSFB asbl (2014), _Grammaire de LSFB_.
+- Corpus NGT (Radboud University / MPI archive) — CC BY-NC-SA 3.0 NL.
+  Global Signbank / NGT Signbank (Radboud CLS) — per-dataset, login
+  required. Oomen & Pfau (2017), "Signing NOT (or not)", _Linguistic
+  Typology_ 21(1). Zwitserlood, _Classifying hand configurations in
+  Nederlandse Gebarentaal_.
+- ASL-LEX 2.0, asl-lex.org — data and visualisation CC BY 4.0, reference
+  videos © ASL-LEX.org; cite Sehyr et al. (2021) and Caselli et al. (2017).
+- Amaral, Coutinho & Delgado-Martins (1994), _Para uma gramática da Língua
+  Gestual Portuguesa_ (Caminho). Baltazar (2010), _Dicionário de Língua
+  Gestual Portuguesa_ (Porto Editora). Corpus de Referência da LGP (UCP)
+  — no open licence stated at sources checked; link and ask.
+- Corpus Libras (UFSC), corpuslibras.ufsc.br — open access, credit the
+  corpus. Quadros et al. (2023), _Gramática da Libras_ (INES) — free
+  distribution, reproduction with due credit. Quadros & Karnopp (2004),
+  _Língua de sinais brasileira: estudos linguísticos_ (ArtMed).
+- _Digging into Signs_ gloss annotation standard (BSL/NGT, 2015).
+  Formal SignWriting (FSW), IETF draft-slevinski-formal-signwriting; SWU
+  is experimental and not part of the Unicode standard.
+- Fonts: Noto Sans and Noto Sans SignWriting, SIL Open Font License 1.1.
+  Noto Sans SignWriting covers all 672 assigned code points of the Sutton
+  SignWriting block U+1D800–U+1DAAF.
+- The ASL conversation transcript is from a 36.7-second teaching video
+  transcribed frame by frame for this work; confidence and unresolved
+  items are recorded in §4.
+
+_SignScore study booklet, version 1, 17 December 2026. Schematic and
+unvalidated: gloss labels sourced as cited, forms placeholder, marker
+semantics schematic. The next version should be written with signers._

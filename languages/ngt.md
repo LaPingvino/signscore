@@ -1,0 +1,61 @@
+# NGT — Nederlandse Gebarentaal (Dutch Sign Language)
+
+- **ISO 639-3:** `dse` · alias `ngt`
+- **Gloss labels:** Dutch (the SignBank also carries an English annotation
+  gloss; the Dutch label is canonical here)
+- **Mouthing:** Dutch
+- **Fingerspelling:** one-handed, French tradition; charset A–Z. Corpus
+  notation `#j-o-a-o` (hyphenated letters) is accepted alongside `FS-JOAO`.
+- **Status:** engine `schematic-unvalidated` — structural facts codified,
+  scope semantics are shared defaults, not NGT facts yet.
+
+## Grammar features that stress the format
+
+- **Negation is nonmanual-dominant.** NGT can negate with headshake alone,
+  no manual negator required, and the headshake spreads over relatively
+  large parts of the sentence (Oomen & Pfau 2017, corpus-based). That makes
+  `[neg …]` scope a real grammatical claim in NGT — where the shake starts
+  and stops is structure, not emphasis — and it is exactly what the
+  schematic default does not know.
+- **Classifiers are agreement and roots at once.** Classifying hand
+  configurations in NGT function both as agreement markers on verbs of
+  motion, location and existence, and as lexical roots in motivated signs
+  (Zwitserlood). One `CL:` token type cannot yet say which job a hand
+  configuration is doing.
+- **Role shift** is marked by gaze shift plus head/body lean, and its
+  presence interacts with complement structure in ways elicited judgements
+  do not always confirm — corpus evidence first, marker semantics second.
+- **Agreement and loci** follow the usual spatial pattern (pointing binds
+  referents, agreeing verbs travel between loci), with the usual caveat
+  that agreement marking is not obligatory on every verb class.
+
+## Sources (licence checked at source, 2026-12-17)
+
+- **Corpus NGT** (Radboud University; MPI archive) — naturalistic video
+  with gloss and translation annotation, openly accessible to researchers
+  and the public. Licence: **CC BY-NC-SA 3.0 NL** on the data files.
+  <https://www.mpi.nl/de/node/27270>
+- **Global Signbank / NGT Signbank** (Radboud CLS, expanded with the
+  University of Amsterdam from 2024) — lexical database of the annotated
+  NGT corpora; Dutch ID-gloss plus English annotation gloss. Access is
+  per-dataset, **login required, not public by default**; it does not
+  presently serve as a public dictionary. Link and cite; do not bulk-copy.
+  <https://signbank-vgt.cls.ru.nl/>
+- **Oomen & Pfau (2017)**, "Signing NOT (or not)", *Linguistic Typology*
+  21(1) — negation typology from corpus data. Journal article; cite.
+  <https://pure.uva.nl/ws/files/22732824/Signing_NOT_or_not_.pdf>
+- **Zwitserlood**, *Classifying hand configurations in Nederlandse
+  Gebarentaal* (Utrecht dissertation) — classifier morphology.
+  <https://dspace.library.uu.nl/bitstream/handle/1874/626/inhoud.htm;jsessionid=819B1ED489286ADCFC946F41F3E12AC9?sequence=22>
+- **Digging into Signs** gloss annotation standard (BSL/NGT, 2015) —
+  ID-gloss discipline, LH/RH tiers, buoys, pointing, classifiers.
+
+## Can / cannot express yet
+
+Can: gloss lines with Dutch labels, loci and agreement paths, scope
+brackets, `#a-b` fingerspelling notation, classifier tokens with path
+markers. Cannot: validated forms (lexicon is empty of forms; labels only
+where a source supports them), NGT negation scope behaviour, classifier
+agreement-vs-root distinction, fingerspelling letter forms, mouthing
+patterns. The openly licensed Corpus NGT is the natural first corpus to
+annotate against — with its CC BY-NC-SA terms travelling with any extract.

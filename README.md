@@ -1,0 +1,121 @@
+# SignScore — sign languages in elevated gloss
+
+Documentation, dictionary scaffolding and grammar notes for writing sign
+languages as **elevated gloss**: one flowing line of ID-glosses, with sparse
+markers for the grammar gloss alone drops (non-manual scope, loci and
+agreement, role shift, classifiers, mouthing, prosody). Full sign form lives
+once, in the lexicon entry — never spelled out per sentence.
+
+```text
+# lang: asl
+HELLO IX(b) || [? HOW IX(b) ] || [rs:b FINE NAME IX(s) ]
+```
+
+## Why
+
+Gloss is what annotators, corpora and learners already produce, but plain
+gloss loses exactly the grammar that makes a signed sentence mean what it
+means: where referents sit in space, which way an agreeing verb travels,
+what span a headshake or brow-raise covers, whose perspective is being
+signed. A full phonetic notation (HamNoSys, complete SignWriting signboxes)
+keeps everything and reads like code — too much detail for a reader, and too
+much detail for a text-to-video model to use well. SignScore takes the
+middle path: gloss that reads like written language, plus a closed inventory
+of short markers, written only when they change the meaning or a synthesis
+choice. Defaults stay silent; the lexicon knows the canonical form.
+
+That makes the same line usable for study, for corpus annotation, for
+sign-to-text correction, and as a sparse, checkable target for synthesis.
+Loci are variables: `IX(a)` binds locus `a`, and `GIVE(a>b)` is an error if
+either locus was never introduced. Structure the format can check is
+structure a transcriber does not have to remember.
+
+## Status — read this first
+
+**Schematic and unvalidated.** No lexical sign form in this repository is
+claimed for any language. Gloss labels appear only where a cited source
+supports the label; every form field is `placeholder` / `validated: false`
+unless a Deaf signer authored or validated it, with consent and provenance
+recorded. Scope (non-manual) semantics are shared schematic defaults, not
+per-language facts: brow grammar is not universal, and each language's
+marker semantics must be codified with signers and grammar sources before
+anyone relies on them.
+
+Deaf-signer governance is a requirement, not a finishing touch. Decisions
+about a language's lexicon, marker semantics and glyph choices belong to
+that language's Deaf community and its researchers; this repository is
+scaffolding for that work, and a study aid that says plainly what it does
+not yet know.
+
+## Languages
+
+| Language | ISO 639-3 | Gloss labels in | Fingerspelling | Page |
+|---|---|---|---|---|
+| NGT — Nederlandse Gebarentaal | `dse` | Dutch | one-handed | [languages/ngt.md](languages/ngt.md) |
+| ASL — American Sign Language | `ase` | English | one-handed | [languages/asl.md](languages/asl.md) |
+| BSL — British Sign Language | `bfi` | English | **two-handed** | [languages/bsl.md](languages/bsl.md) |
+| LGP — Língua Gestual Portuguesa | `psr` | Portuguese | one-handed, Ç + accents | [languages/lgp.md](languages/lgp.md) |
+| Libras — Língua Brasileira de Sinais | `bzs` | Portuguese | one-handed, Ç + accents | [languages/libras.md](languages/libras.md) |
+| LSFB — Langue des signes de Belgique francophone | `sfb` | French | one-handed | [languages/lsfb.md](languages/lsfb.md) |
+
+Gloss-label language is not the sign language: LGP and Libras both gloss in
+Portuguese and remain different languages with different lexicons, and an
+NGT gloss label is Dutch, not an English label in disguise.
+
+## What is here
+
+- [docs/format.md](docs/format.md) — the format specification: surface
+  syntax, marker inventory, storage vs display, the SignWriting Unicode
+  question, validation rules.
+- [docs/gaps.md](docs/gaps.md) — what the format and the prototype rig
+  still cannot express, ranked, with the evidence that would close each gap.
+- [docs/governance.md](docs/governance.md) — who decides what, provenance
+  and consent rules, licence discipline for sources.
+- `languages/` — one page per language: fingerspelling, mouthing, grammar
+  features that stress the format, dictionary/corpus/grammar sources with
+  licences, and an honest can/cannot-express-yet section.
+- `lexicon/` — per-language lexicon JSON. Entries exist only where a source
+  supports the gloss label; forms are placeholders until signer-validated.
+- [examples/asl-conversation-1.md](examples/asl-conversation-1.md) — a real
+  transcribed ASL conversation as a worked example, confidence and gaps
+  intact, with its `.sgn` line.
+- `data/sources.json`, `data/languages.json` — machine-readable source
+  registry (licence and access terms per source) and language engines.
+- `tools/validate.py` — checks the JSON data against the rules in
+  [docs/governance.md](docs/governance.md). Run `python3 tools/validate.py`.
+- `study/` — the study booklet source (`.dj`, built with InQuire); the PDF
+  is a dated, versioned build of it.
+
+A prototype renderer exists in akvarelo (`akvarelo sign`): it parses and
+checks a gloss line, refuses unknown glosses rather than inventing forms,
+and renders deterministic schematic video. Its demo movements are
+placeholders and are labelled as such in every frame.
+
+## Contributing
+
+1. **Signers first.** A lexicon entry needs a signer author or validator,
+   recorded consent, and a source. Hearing contributors prepare, transcribe
+   and check structure; they do not coin forms.
+2. **Link, don't copy.** Restricted lexica (for example BSL SignBank:
+   non-commercial, no bulk redistribution, no scraping) are linked to, never
+   bulk-imported. Every source in `data/sources.json` carries its licence
+   and access terms, checked at the source; credit travels into every
+   output, print included.
+3. **Label uncertainty.** `placeholder: true`, `validated: false`, medium
+   confidence, unresolved name-signs — say it in the data, not in a footnote
+   nobody reads. Unknown glosses are errors, by design.
+4. **Tests must bite.** A validation rule counts only if removing it makes a
+   test fail. `python3 tools/validate.py --self-test` proves the checks
+   reject broken data.
+5. **One language at a time.** Marker semantics, fingerspelling letter
+   forms and scope behaviour are per-language facts. Codify them in that
+   language's page and engine, with the grammar or signer session they came
+   from.
+
+## Licence
+
+No licence has been chosen for this repository yet; that decision, and
+whether and where it is published, rests with the repository owner together
+with the signer-governance question above. Source material linked from here
+keeps its own licence, stated per source. The study PDF is set in Noto Sans
+and Noto Sans SignWriting (SIL Open Font License 1.1), credited in the PDF.

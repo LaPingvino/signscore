@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "language": "psr",
+  "entries": {
+    "MULHER": {
+      "placeholder": true,
+      "validated": false,
+      "source": "LGP grammar description: feminine marking for animates with MULHER as prefix-like element (checked 2026-12-17).",
+      "note": "Gloss label supported; form placeholder."
+    },
+    "NÃO": {
+      "placeholder": true,
+      "validated": false,
+      "source": "LGP negation description: manual negator NÃO alongside head movement and negative verb forms (checked 2026-12-17).",
+      "note": "Gloss label supported; form placeholder."
+    },
+    "NÃO-QUERER": {
+      "placeholder": true,
+      "validated": false,
+      "source": "LGP negation description: negative verb form exemplified as NÃO QUERER (checked 2026-12-17). Hyphenation follows compound-gloss convention here, to be confirmed.",
+      "note": "Gloss label supported; form placeholder."
+    }
+  }
+}

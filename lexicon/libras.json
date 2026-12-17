@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "bzs",
+  "entries": {
+    "ENTENDER-NÃO": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Libras glosa convention example: hyphenated compound with Portuguese diacritic (engine registry, checked 2026-12-17).",
+      "note": "Gloss label supported as convention example; form placeholder."
+    },
+    "NÃO": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Libras negation: explicit negative signs NÃO/NADA/NUNCA (Quadros & Karnopp tradition, checked 2026-12-17).",
+      "note": "Gloss label supported; form placeholder."
+    },
+    "NADA": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Libras negation: explicit negative signs NÃO/NADA/NUNCA (checked 2026-12-17).",
+      "note": "Gloss label supported; form placeholder."
+    },
+    "NUNCA": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Libras negation: explicit negative signs NÃO/NADA/NUNCA (checked 2026-12-17).",
+      "note": "Gloss label supported; form placeholder."
+    }
+  }
+}

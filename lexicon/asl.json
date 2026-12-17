@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "language": "ase",
+  "entries": {
+    "HELLO": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "HOW": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "FINE": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "NAME": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "DEAF": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "HEARING": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Medium confidence: fingers at chin/mouth consistent with HEARING, circling movement unclear in stills. Placeholder form.",
+      "confidence": "medium"
+    },
+    "WHAT": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "YES": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "NICE": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "MEET": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "SAME": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "medium"
+    },
+    "GOODBYE": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "medium"
+    },
+    "GOOD": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "medium"
+    },
+    "MY": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Placeholder form; signer validation required.",
+      "confidence": "high"
+    },
+    "NAME-SIGN-A": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Name-sign slot certain, form unresolved (both thumbs up, held ~2s). Not a name; do not invent one.",
+      "confidence": "low"
+    },
+    "NAME-SIGN-B": {
+      "placeholder": true,
+      "validated": false,
+      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "note": "Name-sign slot certain, form unresolved (two-finger handshape at chest/neck). Not a name; do not invent one.",
+      "confidence": "low"
+    }
+  }
+}

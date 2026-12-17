@@ -1,0 +1,63 @@
+# ASL — American Sign Language
+
+- **ISO 639-3:** `ase` · alias `asl`
+- **Gloss labels:** English
+- **Mouthing:** English
+- **Fingerspelling:** one-handed; charset A–Z. Lexicalised fingerspelling
+  is common, so `FS-` duration/rate matters; `#BACK` is a loan sign,
+  parsed as gloss `LOAN-BACK`, distinct from `FS-BACK`.
+- **Status:** engine `schematic-unvalidated`.
+
+## Grammar features that stress the format
+
+- **Topic–comment structure** with raised brows and a pause over the
+  topic; the same brow-raise marks yes/no questions and conditionals, so
+  `[topic …]`, `[? …]` and `[cond …]` must differ in scope behaviour, not
+  just in name. Wh-signs typically come last, with furrowed brows over the
+  question span.
+- **Negation** by headshake, a manual negator, or both; the headshake
+  often spreads across the clause — again a scope fact, not decoration.
+- **Directional (agreeing) verbs** carry subject and object in their path
+  between loci (`GIVE(a>b)`); plain verbs do not inflect this way, so the
+  lexicon must say which class a verb is before the format can check it.
+- **Classifiers** by handshape class (person, vehicle, flat surface…)
+  moving through space for location, movement and handling; two-handed
+  classifier interaction is where one token per hand starts to strain.
+- **Role shift / constructed action:** body and gaze shift mark whose
+  perspective is signed; gradations between narration and full role shift
+  have no marker yet.
+- **Name-signs** are community-given lexical items; see the worked example
+  for what happens when transcription meets two of them.
+
+## Sources (licence checked at source, 2026-12-17)
+
+- **ASL-LEX 2.0** (SDSU / Boston University / Tufts) — lexical and
+  phonological database for 2,723 signs, with ID-glosses designed for
+  corpus compatibility and cross-references to ASL Signbank and SLAAASh.
+  Licence: database and visualisation **CC BY 4.0**; sign reference videos
+  are © ASL-LEX.org and need permission to download. Cite Sehyr et al.
+  (2021) and Caselli et al. (2017). <https://asl-lex.org/download.html>
+- **ASL Signbank** (Haskins/Yale) and **SLAAASh** (UConn) — cross-referenced
+  from ASL-LEX; check each site's terms before reuse.
+- No large open ASL corpus comparable to Corpus NGT/LSFB exists yet;
+  ASL-LEX was explicitly designed to complement one when it arrives. That
+  absence is itself a finding for annotation work.
+
+## Worked example
+
+[examples/asl-conversation-1.md](../examples/asl-conversation-1.md): a real
+36.7-second teaching conversation transcribed frame by frame, with
+confidence per turn. It is the one place in this repository where gloss
+labels come from observed signing rather than documentation — and it
+exposes two format gaps directly (shoulder-tap and handshake have no token
+type; name-signs have a slot but no representation).
+
+## Can / cannot express yet
+
+Can: the full surface syntax, loan-sign vs fingerspelling distinction,
+role-shifted dialogue, question/negation/topic scopes as brackets.
+Cannot: validated forms (transcript entries are placeholders), measured
+non-manual scope, name-sign forms, interaction tokens, classifier
+interaction, aspect beyond repetition. ASL-LEX's CC BY 4.0 data is the
+most reusable lexical source in this repository — labels and phonological
+coding with credit; videos stay theirs.
