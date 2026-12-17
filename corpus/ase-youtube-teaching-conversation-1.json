@@ -1,1 +1,21 @@
-{"collection":"youtube-teaching-asl","confidence":"medium","duration_seconds":36.7,"gaps":["Shoulder-tap (attention) and handshake have no token type yet (docs/gaps.md section 3); recorded here, absent from the gloss line.","Both name-signs unresolved at 640x360; slot certain, form not.","HEARING medium confidence: fingers at chin/mouth, circling unclear in stills.","Non-manuals inferred from question structure, not measured; mouthing unreadable at this resolution."],"gloss_line":"HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B NAME IX(s) ] || NAME-SIGN-A || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]","id":"ase-youtube-teaching-conversation-1","language":"ase","note":"Full timestamped transcript with per-turn confidence: examples/asl-conversation-1.md. Transcribed 2026-12-17 from frames at 2-4 fps with enlarged crops per turn. Lexicon entries from this video are placeholder/unvalidated.","signers":"Two signers at teaching pace: A (blue shirt), B (red shirt). Both name turns unresolved at 640x360, glossed NAME-SIGN-A/B, not guessed from channel metadata.","title":"Basic ASL Conversation (Conversation 1)","transcription_status":"transcribed","translation":"Hello! — Hello! — How are you? — Fine. [name sign]. What's your name? — [name sign]. — Are you Deaf? — I'm hearing. Are you Deaf? — Yes, I'm Deaf. — Nice to meet you. — Same. — Goodbye! — Good.","url":"https://www.youtube.com/watch?v=f_nVhrOgpYw","video_redistributed":false}
+{
+  "collection": "youtube-teaching-asl",
+  "confidence": "medium",
+  "duration_seconds": 36.7,
+  "gaps": [
+    "Shoulder-tap (attention) and handshake have no token type yet (docs/gaps.md section 3); recorded here, absent from the gloss line.",
+    "Both name-signs unresolved as identities at 640x360; handshapes now recorded per the ASL gloss+handshape convention (A: both thumbs up; B: two extended fingers, spread not resolvable at this resolution) - see docs/gaps.md section 4.",
+    "HEARING medium confidence: fingers at chin/mouth, circling unclear in stills.",
+    "Non-manuals inferred from question structure, not measured; mouthing unreadable at this resolution."
+  ],
+  "gloss_line": "HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B^hs:v NAME IX(s) ] || NAME-SIGN-A^hs:thumb || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]",
+  "id": "ase-youtube-teaching-conversation-1",
+  "language": "ase",
+  "note": "Full timestamped transcript with per-turn confidence: examples/asl-conversation-1.md. Transcribed 2026-12-17 from frames at 2-4 fps with enlarged crops per turn. Lexicon entries from this video are placeholder/unvalidated.",
+  "signers": "Two signers at teaching pace: A (blue shirt), B (red shirt). Both name turns unresolved at 640x360, glossed NAME-SIGN-A/B, not guessed from channel metadata.",
+  "title": "Basic ASL Conversation (Conversation 1)",
+  "transcription_status": "transcribed",
+  "translation": "Hello! — Hello! — How are you? — Fine. [name sign]. What's your name? — [name sign]. — Are you Deaf? — I'm hearing. Are you Deaf? — Yes, I'm Deaf. — Nice to meet you. — Same. — Goodbye! — Good.",
+  "url": "https://www.youtube.com/watch?v=f_nVhrOgpYw",
+  "video_redistributed": false
+}

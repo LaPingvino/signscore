@@ -33,7 +33,7 @@ role-shifted for B's turns):
 
 ```text
 # lang: asl
-HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B NAME IX(s) ] || NAME-SIGN-A || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]
+HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B^hs:v NAME IX(s) ] || NAME-SIGN-A^hs:thumb || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]
 ```
 
 Rendered with the akvarelo prototype against a schematic lexicon (every
@@ -47,9 +47,13 @@ they are not signer-validated ASL.
 - **The names.** Both name turns are held signs that do not resolve to
   fingerspelling at 640×360: B's is a two-finger handshape held at
   chest/neck, A's is both thumbs up held ~2 s. They read as name signs (or
-  very slow fingerspelling caught between letters). Glossed
-  `NAME-SIGN-A/B` — not invented as names the channel might suggest but
-  the frames do not prove.
+  very slow fingerspelling caught between letters). Since 2026-12-17 the
+  handshape model records them the ASL way — as (gloss, handshape) pairs,
+  `NAME-SIGN-B^hs:v` and `NAME-SIGN-A^hs:thumb`, with per-finger specs in
+  the lexicon entries (B: index+middle extended; spread not resolvable at
+  this resolution, the spec follows the earlier 'v' schematic). *Whose*
+  names they are stays unresolved — glossed `NAME-SIGN-A/B`, not invented
+  as names the channel might suggest but the frames do not prove.
 - **HEARING** (21.3–22.1s): fingers at chin/mouth, consistent with
   HEARING, but the circling movement is not clear in stills. Medium
   confidence, recorded as such in the lexicon entry.
@@ -65,6 +69,8 @@ they are not signer-validated ASL.
 
 Sign-to-text → elevated gloss → schematic rendering works end to end on
 real material, and correcting any gloss is a one-token edit. The
-bottlenecks are exactly where the design predicted: fingerspelling and
-name-sign resolution at low resolution, non-manual measurement, and
-lexicon forms needing signer validation.
+bottlenecks are exactly where the design predicted: name-sign *identity*
+resolution at low resolution, non-manual measurement, and lexicon forms
+needing signer validation. (Fingerspelling itself now renders letter by
+letter from per-finger specs; the name signs are representable as
+(gloss, handshape) — what neither fix supplies is a signer.)

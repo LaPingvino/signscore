@@ -18,9 +18,17 @@ Entry shape:
   "source": "where the gloss label is supported, with date checked",
   "signer": "who authored/validated the form, with consent recorded; absent until then",
   "variants": ["regional or register variants, named not merged silently"],
+  "handshape": "optional: a per-finger spec object, or a bare preset name (see docs/format.md, Handshapes)",
   "note": "what is known, what is not"
 }
 ```
+
+Conventions are per-language, declared in the language pack, not here.
+ASL's pack declares `name_sign_convention: gloss+handshape`: an ASL
+name-sign entry is a (gloss, handshape) pair, and `asl.json`'s
+NAME-SIGN-A/B follow that. Other languages' name signs are not
+initial-based by default and their entries carry a `handshape` only
+where a source supports one.
 
 `bsl.json` and `lsfb.json` are deliberately empty of entries: their best
 lexical sources (BSL SignBank — non-commercial, no bulk redistribution;

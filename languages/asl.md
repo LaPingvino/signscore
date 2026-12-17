@@ -26,8 +26,12 @@
 - **Role shift / constructed action:** body and gaze shift mark whose
   perspective is signed; gradations between narration and full role shift
   have no marker yet.
-- **Name-signs** are community-given lexical items; see the worked example
-  for what happens when transcription meets two of them.
+- **Name-signs** are community-given lexical items. ASL particularity,
+  declared in this pack (`name_sign_convention: gloss+handshape`): a name
+  sign is conventionally a (gloss, handshape) pair, written
+  `NAME-SIGN…^hs:<value>` or carried in the entry's `handshape` field.
+  This is an ASL rule, not a SignScore core default — other packs do not
+  inherit it. See the worked example for two of them in the wild.
 
 ## Sources (licence checked at source, 2026-12-17)
 
@@ -50,14 +54,15 @@
 confidence per turn. It is the one place in this repository where gloss
 labels come from observed signing rather than documentation — and it
 exposes two format gaps directly (shoulder-tap and handshake have no token
-type; name-signs have a slot but no representation).
+type; name-signs are representable as (gloss, handshape) since 2026-12-17,
+but their bearers stay unidentified).
 
 ## Can / cannot express yet
 
 Can: the full surface syntax, loan-sign vs fingerspelling distinction,
 role-shifted dialogue, question/negation/topic scopes as brackets.
 Cannot: validated forms (transcript entries are placeholders), measured
-non-manual scope, name-sign forms, interaction tokens, classifier
+non-manual scope, name-sign identities, interaction tokens, classifier
 interaction, aspect beyond repetition. ASL-LEX's CC BY 4.0 data is the
 most reusable lexical source in this repository — labels and phonological
 coding with credit; videos stay theirs.

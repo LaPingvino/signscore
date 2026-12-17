@@ -47,19 +47,33 @@ not invented from one example.
 
 ## 4. Name-signs and fingerspelling resolution
 
-Name-signs are lexical items owned by a person and a community; a format
-that can only write `NAME-SIGN-A` has a slot, not a representation. And
-fingerspelling parses and times correctly but has no letter forms: the
-rig cannot yet show FS-Ç in LGP or the two-handed BSL alphabet, where the
-non-dominant hand is the base and vowels touch its fingertips.
-*Evidence:* both name turns in the ASL transcript are unresolved at
-640×360 — held signs that do not resolve to fingerspelling; glossed
-`NAME-SIGN-A/B`, not invented as names. Fingerspelling letter forms are a
-known rig gap in every engine.
-*Closes with:* a name-sign entry type (form recorded once, with the
-bearer's consent, like a lexicon entry) and per-language fingerspelling
-letter lexicons, signer-checked, including movement-distinguished letters
-(LGP/Libras accented vowels, Libras letters distinguished by movement).
+Partly closed (2026-12-17). Handshape is now a per-finger model (see
+`format.md`), so a name sign *can* be represented as (gloss, handshape):
+the ASL pack declares exactly that convention (`name_sign_convention:
+gloss+handshape` — an ASL particularity, not a core default), and both
+Conversation-1 name signs now carry their observed handshapes
+(`NAME-SIGN-A^hs:thumb`, `NAME-SIGN-B^hs:v`). ASL fingerspelling renders
+letter by letter from per-finger letter specs, all 26 letters with
+distinct signatures. What remains open:
+
+- **Identity and consent.** The two name signs are still not identified
+  as *whose* names they are, and a name sign is owned by a person and a
+  community: recording the form is not permission to publish it.
+- **Other alphabets.** The rig still cannot show FS-Ç in LGP or the
+  two-handed BSL alphabet, where the non-dominant hand is the base and
+  vowels touch its fingertips; those engines' alphabet slots are
+  deliberately empty rather than faked. Movement-distinguished letters
+  (LGP/Libras accented vowels, Libras letters distinguished by movement)
+  have a motion slot in the model but no codified data.
+- **Validation.** Every letter spec and name-sign handshape here is
+  schematic-unvalidated; the ASL alphabet specs in particular were
+  written from general knowledge, not checked against a signer or a
+  cited chart.
+*Evidence:* both name turns in the ASL transcript are unresolved as
+identities at 640×360 — held signs that do not resolve to fingerspelling;
+glossed `NAME-SIGN-A/B` with observed handshapes, not invented as names.
+*Closes with:* name-sign identification with the bearers' consent, and
+per-language fingerspelling letter lexicons, signer-checked.
 
 ## 5. Palm orientation and contact are marked, not modelled
 
@@ -139,8 +153,14 @@ extract (Corpus LSFB or Corpus NGT, both CC BY-NC-SA).
 
 - Depth in the rig is a normalised schematic axis, not measured signing
   space; loci positions are conventional, not corpus-derived.
-- Handshapes are schematic categories (`open flat bent claw curved v thumb
-  point pinch fist`), not a language's handshape inventory.
+- Handshapes are now per-finger specs (the old categories survive as
+  presets), but still schematic: a spec is not a language's handshape
+  inventory, and it says nothing about palm orientation (gap 5), which
+  interacts with handshape — the same spec at a different palm facing is
+  a different sign. Signuno's handshape letters are renderable where the
+  checked sources actually describe the shape (b, C); the l, g and S
+  shapes in its alphabet are not described in the sources consulted, so
+  they stay uncodified rather than guessed.
 - No representation yet for constructed action gradations between role
   shift and narration, or for gaze as a grammatical argument.
 - Regional and register variation is named in lexicon `variants` but has

@@ -2,4 +2,4 @@
 # Transcribed ASL teaching conversation (36.7s video), A = signer s, B = locus b.
 # Shoulder-tap (5.7s) and handshake (32.7s) have no token type yet and are absent here;
 # see asl-conversation-1.md. NAME-SIGN-A/B unresolved; HEARING medium confidence.
-HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B NAME IX(s) ] || NAME-SIGN-A || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]
+HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B^hs:v NAME IX(s) ] || NAME-SIGN-A^hs:thumb || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]

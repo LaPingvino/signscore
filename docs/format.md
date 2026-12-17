@@ -35,6 +35,18 @@ language pages.
 
 ## Principles
 
+**Governing rule — layers by friction, never by speculation.** An
+encoding layer is added only when a concrete case failed without it,
+and the layer's documentation names that case. Handshapes became
+first-class because ASL initialized signs and name signs could not be
+written without them (see *Handshapes*); loci, scopes and role shift
+exist because plain gloss demonstrably dropped grammar. A distinction
+nobody has yet failed to express stays out, however real it is in the
+linguistics literature: speculative completeness is how a readable
+writing system turns into a transcription system nobody writes. The
+core stays minimal; friction, encountered in real material, is the
+only thing that grows it.
+
 1. **Detail budget.** A marker is written only if it changes the meaning or
    a synthesis choice. Everything predictable is silent: the lexicon entry
    already knows the sign's canonical form.
@@ -72,6 +84,11 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
   (BSL fingerspelling is two-handed, so `FS-…` rejects `lh:`/`rh:` there.)
 - Movement markers: `^arc ^circle ^straight ^fast ^slow ^big ^small
   ^toward ^away`. Toward/away is depth movement in signing space.
+- Handshape override: `^hs:<value>` — a preset name (`^hs:v`,
+  `^hs:pinch`) or a manual-alphabet letter in the utterance's language
+  (`^hs:a`). Overrides the lexicon entry's handshape for that token;
+  unknown values are parse errors, never silently rendered. See
+  *Handshapes* below.
 - `WALK++` repetition, `BOOK~` hold, `|` / `||` pauses.
 - Fingerspelling: `FS-LISBOA`, charset-checked per language (`FS-Ç` is
   LGP/Libras and a charset error in ASL). Corpus notations are accepted
@@ -89,6 +106,7 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
 | Classifiers | class + path/manner, productively | `CL:VEHICLE(a>b)^slow` |
 | Prosody/aspect | repetition, hold, tempo, emphasis | `WALK++`, `BOOK~` |
 | Two hands | buoy + dominant hand, independence | `lh:HOLD ‖ …` |
+| Handshape override | initialized sign / name-sign handshape, per gloss | `NAME-SIGN^hs:v` |
 | Form deviation | variant, changed handshape/location only | `BOOK.2` (rare) |
 
 Marker *semantics* are per-language. The inventory above is a starting set;
@@ -96,6 +114,53 @@ what a brow-raise scopes over, whether negation needs a manual sign, and
 where a wh-sign sits are facts of each language, codified in its engine and
 page — currently schematic defaults everywhere, labelled
 `schematic-unvalidated`.
+
+## Handshapes
+
+Handshape is first-class, because sign languages are: initialized signs
+and (in some languages) name signs are distinguished by handshape alone,
+so a gloss that cannot carry one is incomplete.
+
+**The model is per-finger, not a category list.** A handshape spec states
+each finger (`extended`, `bent`, `curved`, `folded`, `touching`,
+`crossed`), the thumb (`out`, `up`, `side`, `across`, `between`,
+`touching`, `bent`, `tucked`, `under-two`, `under-three`) and `spread`.
+The familiar categories — open, flat, bent, claw, curved, v, thumb,
+point, pinch, fist — are presets over this model, not a closed
+vocabulary: any composition the states allow is a legal spec. Specs are
+validated on load; impossible combinations (a crossed ring finger, a
+thumb `under-two` over unfolded fingers, spread with nothing raised)
+are errors, never silently rendered.
+
+**Where a handshape lives.** A lexicon entry may carry a `handshape`
+field (a spec object, or a bare preset name) that applies to every pose
+that does not state its own; a pose may carry `left_handshape` /
+`right_handshape` specs directly. In the gloss line, `^hs:<value>`
+overrides per token. Precedence: pose spec > `^hs:` > entry `handshape`
+> pose category > entry default.
+
+**Fingerspelling renders from the same model.** An engine's
+`manual_alphabet` maps letters to specs (plus orientation and, where a
+letter is movement-defined like ASL J and Z, a motion); `FS-…` then
+expands letter by letter. ASL's one-handed alphabet is codified this way
+(all 26 letters, schematic-unvalidated). Engines whose alphabet is a
+different mechanism — BSL's is two-handed — keep an empty slot rather
+than a faked one-handed version.
+
+**Conventions are per-language, never core defaults.** The core format
+only guarantees the mechanism: any gloss *can* carry a handshape. What a
+handshape *means* for a class of signs is declared by the language pack.
+The ASL pack declares `name_sign_convention: gloss+handshape` — in ASL,
+name signs are conventionally (gloss, handshape) pairs, so an ASL
+`NAME-SIGN…` gloss without a handshape (in the line or its entry) draws
+a validator warning. Other engines do not inherit this: name signs in
+other sign languages are not generally initial-based, and the format
+must not pretend otherwise.
+
+**Known limit:** a spec says nothing about palm orientation. Orientation
+is a separate pose field today (0–360°), and the interaction — a spec
+read at the wrong palm facing is a different sign — is a real gap, not
+a solved one. See `gaps.md`.
 
 ## SignWriting and Unicode: glyphs as markers, FSW as full form
 
@@ -141,13 +206,14 @@ form is the honest default and glyph display is an experiment.
 ## Lexicon entries
 
 JSON, one file per language (see `lexicon/`). Each entry: ID-gloss,
-duration, schematic pose keyframes where a rig needs them, and provenance —
-`full_form` (FSW/SLIPA, stored once), `source`, `signer`, `validated`,
-`placeholder`, `variants`. Validation rejects unknown shapes/contacts and
-hands outside signing space, and warns on placeholder, unvalidated or
-provenance-free entries instead of letting them pass silently. An entry
-with `validated: true` must name its signer and source; the validator
-enforces this.
+duration, schematic pose keyframes where a rig needs them, an optional
+`handshape` (per-finger spec or preset name — see *Handshapes*), and
+provenance — `full_form` (FSW/SLIPA, stored once), `source`, `signer`,
+`validated`, `placeholder`, `variants`. Validation rejects unknown
+shapes/contacts, impossible handshape specs and hands outside signing
+space, and warns on placeholder, unvalidated or provenance-free entries
+instead of letting them pass silently. An entry with `validated: true`
+must name its signer and source; the validator enforces this.
 
 ## Engines
 

@@ -103,16 +103,31 @@
     "NAME-SIGN-A": {
       "placeholder": true,
       "validated": false,
-      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "source": "ASL Conversation 1 (YouTube teaching video, 640x360 stills): both hands rise to chest height with thumbs up; recorded as the observed spec (fingers folded, thumb up). Whose name it is stays unresolved; schematic placeholder, not a validated form.",
       "note": "Name-sign slot certain, form unresolved (both thumbs up, held ~2s). Not a name; do not invent one.",
-      "confidence": "low"
+      "confidence": "low",
+      "handshape": {
+        "index": "folded",
+        "middle": "folded",
+        "ring": "folded",
+        "pinky": "folded",
+        "thumb": "up"
+      }
     },
     "NAME-SIGN-B": {
       "placeholder": true,
       "validated": false,
-      "source": "Transcribed from ASL teaching video 'Conversation 1' (36.7s), frame-by-frame, 2026-12-17; see examples/asl-conversation-1.md. Gloss label observed; form not recorded.",
+      "source": "ASL Conversation 1 (YouTube teaching video, 640x360 stills): two extended fingers (index and middle) clearly observed; whether they are spread is not resolvable at this resolution - the spec's spread follows the earlier 'v' schematic, not an observation. Whose name it is stays unresolved; schematic placeholder, not a validated form.",
       "note": "Name-sign slot certain, form unresolved (two-finger handshape at chest/neck). Not a name; do not invent one.",
-      "confidence": "low"
+      "confidence": "low",
+      "handshape": {
+        "index": "extended",
+        "middle": "extended",
+        "ring": "folded",
+        "pinky": "folded",
+        "thumb": "across",
+        "spread": true
+      }
     }
   }
 }
