@@ -30,6 +30,44 @@ Loci are variables: `IX(a)` binds locus `a`, and `GIVE(a>b)` is an error if
 either locus was never introduced. Structure the format can check is
 structure a transcriber does not have to remember.
 
+## A writing system, and the pipeline it makes possible
+
+SignScore's core is a **writing system**: elevated gloss as *orthography*.
+It is not a phonetic transcription (not SLIPA/HamNoSys-style — phonetic
+detail lives in lexicon entries, where it belongs) and not pure gloss either
+(plain gloss drops the grammar; the markers put back exactly the grammar
+that changes meaning, and nothing else).
+
+The writing system is the core necessity for a working **VTT/TTV pipeline**
+(video-to-text / text-to-video): it is the **stable, editable intermediate
+representation both directions pass through**. Recognition outputs it;
+synthesis consumes it; a human can read a line, spot the wrong locus, and
+correct it with a text editor. Because it is plain text, every endpoint —
+recogniser, synthesiser, corpus tool, and LLM assistants that transcribe,
+translate and correct — works on the same artefact, and every correction is
+a diff someone can review. No intermediate that only a model can read can
+do that job.
+
+The core stays the same for every language. What changes is a **language
+pack**: gloss conventions and label language, the pointing gloss, scope
+(non-manual) semantics, the manual alphabet, classifier inventory. Two
+packs in this repo are **complete showcase exemplars** — luka pona
+(`lpsl`) and Signuno (`sgnu`), constructed/auxiliary systems whose
+communities documented them openly, so their packs can be finished without
+inventing a single form (see their language pages). They exist to prove
+the adaptation mechanism and to invite the same for other languages —
+whose packs, deliberately, wait for their own communities: the BSL and
+LSFB lexica here are empty on purpose, gated on signer authorship.
+
+## Licensing in one paragraph
+
+The format, docs and tools are as free as possible; **training data is
+carved out** — video collections, corpus records, and lexica drawn from
+restricted sources keep their own source licences, and so does any work
+derived from them. The project may learn from restricted data internally
+without publishing it; only derived documentation and format knowledge goes
+public. Full policy: [LICENSING.md](LICENSING.md).
+
 ## Status — read this first
 
 **Schematic and unvalidated.** No lexical sign form in this repository is
@@ -57,6 +95,9 @@ not yet know.
 | LGP — Língua Gestual Portuguesa | `psr` | Portuguese | one-handed, Ç + accents | [languages/lgp.md](languages/lgp.md) |
 | Libras — Língua Brasileira de Sinais | `bzs` | Portuguese | one-handed, Ç + accents | [languages/libras.md](languages/libras.md) |
 | LSFB — Langue des signes de Belgique francophone | `sfb` | French | one-handed | [languages/lsfb.md](languages/lsfb.md) |
+| International Sign | `ils` | English | no standard alphabet | [languages/ils.md](languages/ils.md) |
+| luka pona ⭐ showcase exemplar | `lpsl` | Toki Pona | one-handed, 14 letters | [languages/lukapona.md](languages/lukapona.md) |
+| Signuno ⭐ showcase exemplar | `sgnu` | Esperanto | one-handed, no-motion | [languages/signuno.md](languages/signuno.md) |
 
 Gloss-label language is not the sign language: LGP and Libras both gloss in
 Portuguese and remain different languages with different lexicons, and an

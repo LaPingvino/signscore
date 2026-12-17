@@ -6,6 +6,33 @@ plain text (ASCII gloss + marker names, with Unicode uppercase where a
 language's gloss labels need it, e.g. Libras `ENTENDER-NÃO`). SignWriting
 glyphs are a rendering of the markers, never the storage.
 
+## What kind of thing this is
+
+A **writing system** — elevated gloss as orthography. Not a phonetic
+transcription: SLIPA/HamNoSys-style detail is real and useful, but it
+belongs in lexicon entries (a sign's canonical form, stated once), not in
+every sentence a person has to read. And not pure gloss: plain gloss drops
+loci, agreement direction, non-manual scope and role shift — the grammar
+itself — so the format adds back a closed inventory of short markers for
+exactly those, written only when they change meaning or a synthesis choice.
+
+That choice is what makes the format the **intermediate representation of
+a VTT/TTV pipeline** (video-to-text / text-to-video). Recognition outputs
+SignScore text; synthesis consumes the same text; humans read and correct
+it in between with ordinary text tools; LLMs can transcribe, translate and
+proofread it because it is text all the way down. One artefact, every
+endpoint, corrections as diffs.
+
+Per language, a **pack** adapts the core: gloss-label language and
+conventions, pointing gloss (ASL `IX`, luka pona `NI`), scope semantics
+(luka pona overrides the `[? …]` nonmanuals — its documented yes/no marking
+is brow-furrow + head tilt, not brow-raise), manual alphabet (Signuno's is
+deliberately motionless), classifier inventory (luka pona's nine
+handshapes). The core syntax — gloss line, loci as bound variables, scopes,
+pauses, repetition — does not change. The two constructed-system packs
+(`lpsl`, `sgnu`) are complete worked proofs of this adaptation; see their
+language pages.
+
 ## Principles
 
 1. **Detail budget.** A marker is written only if it changes the meaning or

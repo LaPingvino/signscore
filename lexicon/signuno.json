@@ -1,0 +1,151 @@
+{
+ "entries": {
+  "AM": {
+   "confidence": "medium",
+   "form": "Root code b@49: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. ",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "BON": {
+   "confidence": "medium",
+   "form": "Root code f@18: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. ",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "DANK": {
+   "confidence": "medium",
+   "form": "Root code b@08: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. ",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "DANKON": {
+   "confidence": "medium",
+   "form": "Root DANK (b@08) + accusative ending -on, ending movement '$'.",
+   "note": "Derived form by the system's own rule.",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "EST": {
+   "confidence": "medium",
+   "form": "Root code S@46: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. ",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "KAJ": {
+   "confidence": "medium",
+   "form": "Root code Y@44: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. ",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "LERN": {
+   "confidence": "medium",
+   "form": "Root code C@02: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. Location 02: fingers slightly back, palm slightly down.",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "LERNA": {
+   "confidence": "medium",
+   "form": "Root LERN (C@02) + infinitive ending -i, ending movement '-' on the final root's hand.",
+   "note": "Derived form: root code documented, ending movement documented; composition is the system's own rule.",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "LERNAS": {
+   "confidence": "medium",
+   "form": "Root LERN (C@02) + present ending -as, ending movement '--'.",
+   "note": "Worked example sign (MI LERNAS LINGVON, languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "LINGV": {
+   "confidence": "medium",
+   "form": "Root code l@00: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. Location 00: high on the chin, just under the lips, palm sideways.",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "LINGVO": {
+   "confidence": "medium",
+   "form": "Root LINGV (l@00) + noun ending -o, ending movement '*'.",
+   "note": "Derived form by the system's own rule.",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "LINGVON": {
+   "confidence": "medium",
+   "form": "Root LINGV (l@00) + accusative ending -on, ending movement '$'.",
+   "note": "Worked example sign (MI LERNAS LINGVON, languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "MI": {
+   "confidence": "medium",
+   "form": "Root code g@45: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. Location 45: one hand, fingers sideways, palm up.",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "SALUT": {
+   "confidence": "medium",
+   "form": "Root code S@10: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. ",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "SALUTON": {
+   "confidence": "medium",
+   "form": "Root SALUT (S@10) + accusative ending -on, ending movement '$'.",
+   "note": "Derived form by the system's own rule.",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "SIGN": {
+   "confidence": "medium",
+   "form": "Root code z@35: one handshape at one numbered location; grammatical ending is added as a movement on this final root's hand. Root sign/gest shares this code in the learning-site data.",
+   "note": "Root only; full Esperanto word forms add an ending movement (see languages/signuno.md).",
+   "placeholder": true,
+   "source": "reta-lernejo/relo-signuno (GPL-2.0), synthesisable basic dictionary data read as plain text 2026-12-17: root code = handshape letter @ location number.",
+   "validated": false
+  },
+  "VI": {
+   "confidence": "low",
+   "form": "Pronoun root in the same series as MI (g@45); exact code not extracted from the learning-site data in this pass.",
+   "note": "Included to mark the pronoun paradigm; code unverified -- do not synthesise from this entry.",
+   "placeholder": true,
+   "source": "D-ro Signuno (anonymous), Signuno: Signolingvo por Esperanto (2016), full text at archive.org/stream/signuno -- no licence stated at source: cited and linked, not copied.",
+   "validated": false
+  },
+  "ĈU": {
+   "confidence": "medium",
+   "form": "Question particle: Esperanto diacritic letters ĈĜĤĴŜŬ have their own/derived signs in the Signuno manual alphabet (letters static, upright, straight wrist, palm outward, no motion).",
+   "note": "Marks questions in Esperanto grammar; Signuno follows Esperanto, so questions need no special nonmanual in the system itself.",
+   "placeholder": true,
+   "source": "D-ro Signuno (anonymous), Signuno: Signolingvo por Esperanto (2016), full text at archive.org/stream/signuno -- no licence stated at source: cited and linked, not copied.",
+   "validated": false
+  }
+ },
+ "language": "sgnu",
+ "note": "Documented SUBSET of Signuno, the repo's second showcase exemplar. Signuno's full dictionary (~2,800 roots in the 2016 book) is NOT copied: the book states no licence, so it is linked and cited only. Root codes here come from the GPL-2.0 learning-site data (reta-lernejo/relo-signuno), credited; copyleft applies to that data. The system: 52 handshapes (written a-z A-Z) x 64 locations (00-63), grammatical ending as a movement on the final root's hand: -o *, -oj **, -on/-n $, -e #, -a /, -aj //, -an backslash, -as --, -is \\/, -os /\\, -us ~~, -u =, -i -. Locations are placed from the learning site's text descriptions, not from the book's SignWriting graphics; handshape letters are not renderable by the akvarelo rig yet. No user-community validation exists.",
+ "version": 1
+}
