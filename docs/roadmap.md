@@ -10,7 +10,7 @@ are the bait, each one is named, counted, and framed as an invitation.
 
 Completeness per language, counted from `lexicon/*.json` on
 2026-12-17 (the playground at
-<https://lapingvino.github.io/akvarelo/> shows the same counters live):
+<https://lapingvino.github.io/signscore/> shows the same counters live):
 
 | Language | Documented | Signer-validated | Placeholder forms | Missing, in one line |
 |---|---|---|---|---|

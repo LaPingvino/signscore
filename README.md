@@ -62,7 +62,7 @@ LSFB lexica here are empty on purpose, gated on signer authorship.
 ## Try it — the playground
 
 The engines, the writing system and these dictionaries run in your
-browser at **<https://lapingvino.github.io/akvarelo/>** (the akvarelo
+browser at **<https://lapingvino.github.io/signscore/>** (the akvarelo
 sign core compiled to WebAssembly; source in
 [LaPingvino/akvarelo](https://github.com/LaPingvino/akvarelo)). Pick a
 language, edit the gloss line, look entries up — and notice what is
