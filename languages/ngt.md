@@ -28,6 +28,13 @@
 - **Agreement and loci** follow the usual spatial pattern (pointing binds
   referents, agreeing verbs travel between loci), with the usual caveat
   that agreement marking is not obligatory on every verb class.
+- **Person is pointing.** Signbank documents person reference under the
+  PT lemma (chest point = ik/mij/mijn; variable-direction point =
+  jij/hij/zij/…), with no separate IK/JIJ lemmas (learner check
+  2026-12-22). SignScore writes `IK`/`JIJ` as shorthand for pointing at
+  the reserved first/second-person loci `IX(1)`/`IX(2)`: the written
+  form keeps the person context the bare point drops, without claiming
+  IK/JIJ as Signbank lemmas.
 
 ## Sources (licence checked at source, 2026-12-17)
 

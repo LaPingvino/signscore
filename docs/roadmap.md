@@ -9,7 +9,7 @@ will trip over them. The gaps below are not hidden behind polish; they
 are the bait, each one is named, counted, and framed as an invitation.
 
 Completeness per language, counted from `lexicon/*.json` on
-2026-12-17 (the playground at
+2026-12-22 (the playground at
 <https://lapingvino.github.io/signscore/> shows the same counters live):
 
 | Language | Documented | Signer-validated | Placeholder forms | Missing, in one line |
@@ -19,12 +19,12 @@ Completeness per language, counted from `lexicon/*.json` on
 | Signuno | 18 | 0 | 18 | letters l, g, S uncodified; rest of the dictionary |
 | Libras | 4 | 0 | 4 | almost everything |
 | LGP | 3 | 0 | 3 | almost everything (sources are ask-first) |
-| NGT | 1 | 0 | 1 | almost everything |
+| NGT | 25 | 0 | 25 | fingerspelling, self-introduction pattern, most of the dictionary |
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
 
-Totals: **185 documented entries, 0 signer-validated, 2 deliberately
+Totals: **209 documented entries, 0 signer-validated, 2 deliberately
 empty lexica.** Every engine's scope semantics are
 `schematic-unvalidated`. The ASL manual alphabet is codified (26/26
 letters); every other language's alphabet is an empty slot — BSL's
@@ -59,3 +59,69 @@ your consent for it to be published under the terms in
 free licence; dictionaries keep their source terms. The deliberately
 empty lexica (`lexicon/bsl.json`, `lexicon/lsfb.json`) say why they
 are empty, in the file, where a contributor will trip over them.
+
+## The mechanical reader (VTT pipeline)
+
+Documentation cannot depend on a human or an LLM watching whole
+videos frame by frame — that is the token-economy bottleneck this
+project started from. The pipeline is staged so each stage only does
+what it is good at:
+
+1. **Mechanical reader** — `akvarelo signread <video> <outdir>`
+   (built 2026-12-17). Deterministic, no ML: ffmpeg frame sampling,
+   motion-energy segmentation (rest vs activity + valley splits
+   inside activity), sharpest still per segment, motion-centroid
+   crops, and a verification package: `manifest.json` + labelled
+   contact sheet. The manifest + sheet are the whole input for the
+   next stage — not the raw video. On the 36.7 s Conversation-1
+   test: 367 sampled frames became 16 stills; a verifying LLM sees
+   ~16 images instead of ~1,100 video frames, roughly a 20–70×
+   reduction in frames-to-look-at, and the segments carry the
+   timestamps to re-open the video only where a still is ambiguous.
+2. **Rough gloss draft** — a verifying LLM fills each segment's
+   draft fields (gloss, handshape, movement, non-manuals, locus,
+   signer) from the stills/crops. Small verifications on a rough
+   mechanical draft, not open-ended video watching.
+3. **Signer validation** — nothing ships on an LLM's say-so; a
+   signer resolves the `form` unknown before a gloss enters a
+   lexicon.
+
+**The unknowns mechanism is the reliability design.** Every segment
+in the manifest carries an explicit `unknowns` list: what the
+machine could not determine, each item addressed to the stage that
+resolves it (`llm_verification` → `signer_validation`). Unknowns are
+counted per video in `unknowns_summary` (by field, by stage) and
+only ever shrink as stages resolve them — they are never silently
+filled. A manifest with 113 unknowns that comes back with 40 is a
+measured improvement; a manifest that comes back with none filled
+but the count unchanged is a stage that did no work. First run:
+Conversation-1 → 16 segments, 113 unknowns (97 LLM, 16 signer).
+
+**Next layer: pose.** The manifest already reserves a per-segment
+`keypoints` slot. Feasibility checked 2026-12-17: no pose runtime is
+installed on the project VM, but PyPI and Google's MediaPipe model
+host are both reachable, so `pip install mediapipe` + the official
+pose/hand landmarker models are genuinely obtainable within egress
+limits. Keypoints per still would let the LLM stage verify
+handshape/locus against numbers, and let movement classification
+start mechanically. Not built yet — the interface is the slot.
+
+**The bridge (architecture sketch, not a product).** The same
+package format is what a browser extension would move: a page video
+→ the extension captures stills/runs locally (signread's job, in
+WASM) → the package goes to the user's *own* LLM, whichever they
+already use → the LLM returns an elevated-gloss line → the akvarelo
+WASM signer renders the reply as video. Two-way sign translation
+bolted onto LLMs people already have, with the writing system as the
+interchange. Honest gaps: extension permissions for page video,
+latency (this is near-time, not real-time), no recognition claim
+beyond the staged pipeline above, and signer validation remains a
+human step the bridge cannot shortcut.
+
+First-slice honesty (Conversation-1, vs the verified transcript):
+14 segments in the signing region against 24 lexical signs + 2
+interaction moves; 25/26 sign onsets covered; turns both merge
+(one segment ≈ 6 signs) and split; 2 segments are title-card
+artefacts the LLM stage must discard; still-picking can land on
+the wrong side of a hard cut. The grain improves as the pose layer
+and valley tuning improve — the unknowns count is how we'll know.

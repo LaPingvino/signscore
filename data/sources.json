@@ -51,10 +51,10 @@
   {
    "kind": "lexical-database",
    "language": "dse",
-   "licence": "Per-dataset access, login required, not public by default; not a public dictionary.",
+   "licence": "Dataset licence CC BY 4.0 per the SL Data Compendium entry for Global Signbank - NGT (checked 2026-12-18); the per-sign citation source (Crasborn et al. 2020, Corpus NGT 4th ed.) is noted CC BY-NC-SA 4.0 on the sign pages themselves -- the stricter terms govern reuse of the underlying corpus material. Individual public sign pages (gloss + phonology description) are readable without login (6,862 of 7,469 signs public per the dataset page, checked 2026-12-18); search and name signs/test items remain login-gated. The database itself states it does not presently serve as a dictionary.",
    "name": "Global Signbank / NGT Signbank (Radboud CLS)",
-   "url": "https://signbank-vgt.cls.ru.nl/",
-   "use": "Dutch ID-gloss + English annotation gloss for annotated NGT corpora."
+   "url": "https://signbank.cls.ru.nl/datasets/NGT",
+   "use": "Dutch ID-gloss + English annotation gloss and per-sign phonology descriptions for annotated NGT corpora; document individual signs from their public pages with credit, no bulk scraping or bulk import."
   },
   {
    "kind": "grammar",

@@ -72,9 +72,42 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
 
 - `GLOSS` — ID-gloss. Hyphenated compounds (`THANK-YOU`, `ENTENDER-NÃO`)
   are one sign. Classifier glosses: `CL:VEHICLE(a>b)`.
-- `IX(a)` — pointing that binds locus `a`; `s` is the signer. Loci are
-  spatial: agreeing verbs travel between loci, and swapping loci reverses
-  who does what to whom. `GIVE(a>b)` with an unbound locus is rejected.
+- `IX(a)` — pointing that binds locus `a`. Loci are spatial: agreeing
+  verbs travel between loci, and swapping loci reverses who does what to
+  whom. `GIVE(a>b)` with an unbound locus is rejected. Two loci are
+  reserved and always bound: `1` first person (the signer, at the body)
+  and `2` second person (the addressee, in front) — `IX(1)`, `IX(2)`,
+  `GIVE(1>2)` "I give you". There is deliberately no `IX(3)`: third
+  person has no fixed place, it is whichever letter locus the discourse
+  bound. (Legacy `s` for the signer canonicalises to `1`.)
+- Person shorthand: a pack may codify written person glosses onto the
+  reserved loci (`pointing_shorthands` in the engine). NGT writes `IK`
+  for `IX(1)` and `JIJ` for `IX(2)` — person reference in NGT is
+  pointing (Signbank lemma PT, no IK/JIJ lemmas), and the written
+  shorthand keeps the person context the bare point drops. The gloss
+  stays as written; the locus drives agreement, and the form resolves
+  to the pointing entry. `IK(a)` is an error: the shorthand already
+  fixes its locus.
+- Locus placement, optional: `IX(a)^right-high-far`, `IX(b)^left-low-near`
+  — written at binding time only when where the index points carries
+  meaning (a high locus, a near/far demonstrative contrast, pointing at
+  where something is). Axes `left|centre|right`, `high|low`, `near|far`
+  (near/far relative to the signer); unspecified axes keep the letter's
+  default slot (`a`/`b` left/right mid-forward, `c`/`d` higher-nearer,
+  `e`/`f` lower-further), partial placements merge axis-wise, conflicts
+  are errors — a locus cannot move mid-utterance. Person loci are fixed
+  and take no placement. This is the detail budget applied to space:
+  location is encodable, never obligatory.
+- Named loci and signer quirks: `IX(god)^high^pointingup`. A locus may
+  be named (`god`, `mother`) as well as lettered — the name carries
+  who, placement carries where, and agreement/role shift use the name
+  (`GIVE(1>god)`, `[rs:god …]`). A well-formed marker no pack codifies
+  is a signer quirk: encoded exactly as written, flagged unofficial,
+  carried through captions and timeline, and given no invented rendered
+  form. That is the escape hatch that keeps the official inventory
+  closed without forcing a signer's own way into it — and a quirk that
+  keeps recurring across signers is precisely the friction that earns
+  codification. Malformed markers and placement-word typos still error.
 - Scopes bracket a span and carry non-manual grammar over it:
   `[? …]` yes/no question, `[wh …]` wh-question, `[topic …]`,
   `[neg …]` negation (headshake over the span), `[cond …]` conditional,
@@ -102,7 +135,7 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
 | Non-manual scope | question, topic, negation, conditional | `[? … ]`, `[neg … ]`, `[topic … ]` |
 | Face/gaze | brow, gaze target, mouthing vs mouth gesture | `gaze:b`, `[mouth:pt … ]` |
 | Head/torso | shake, nod, tilt, lean, role shift | `[rs:a … ]` |
-| Loci & agreement | referent binding, verb path direction | `IX(a)`, `GIVE(a>b)` |
+| Loci & agreement | referent binding, verb path, person, optional placement | `IX(a)^right-high`, `GIVE(1>2)`, NGT `IK`/`JIJ` |
 | Classifiers | class + path/manner, productively | `CL:VEHICLE(a>b)^slow` |
 | Prosody/aspect | repetition, hold, tempo, emphasis | `WALK++`, `BOOK~` |
 | Two hands | buoy + dominant hand, independence | `lh:HOLD ‖ …` |

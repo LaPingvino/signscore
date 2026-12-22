@@ -8,7 +8,7 @@ once, in the lexicon entry — never spelled out per sentence.
 
 ```text
 # lang: asl
-HELLO IX(b) || [? HOW IX(b) ] || [rs:b FINE NAME IX(s) ]
+HELLO IX(b) || [? HOW IX(b) ] || [rs:b FINE NAME IX(1) ]
 ```
 
 ## Why

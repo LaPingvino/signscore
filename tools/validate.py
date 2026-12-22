@@ -62,6 +62,13 @@ def check_languages(data):
             errors.append(f"engine {code}: unknown status {e.get('status')!r}")
         if e.get("status") == "signer-validated" and not e.get("sources"):
             errors.append(f"engine {code}: signer-validated without sources")
+        for gloss, locus in (e.get("pointing_shorthands") or {}).items():
+            if gloss != gloss.upper() or not gloss:
+                errors.append(f"engine {code}: pointing shorthand {gloss!r} not uppercase")
+            if locus not in ("1", "2"):
+                errors.append(
+                    f"engine {code}: pointing shorthand {gloss} -> {locus!r}, "
+                    "only reserved person loci 1/2 may be shorthand targets")
     return errors, codes
 
 
@@ -188,6 +195,8 @@ def self_test(root):
             lambda d: check_languages(d)[0], "duplicate engine code rejected")
     mutated(lambda d: d["engines"][0].update(status="signer-validated", sources=[]), langs,
             lambda d: check_languages(d)[0], "signer-validated without sources rejected")
+    mutated(lambda d: d["engines"][0].update(pointing_shorthands={"IK": "3"}), langs,
+            lambda d: check_languages(d)[0], "pointing shorthand to locus 3 rejected")
     _, codes = check_languages(langs)
     lex = load(root, "lexicon/asl.json")
     mutated(lambda d: d["entries"]["HELLO"].update(validated=True), lex,

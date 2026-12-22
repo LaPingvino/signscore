@@ -19,7 +19,7 @@ enlarged crops per turn.
 | 14.3–17.3 | A | NAME-SIGN-A | [name sign — both thumbs up, held] | slot certain, form unresolved |
 | 18.7–20.7 | A | [? IX(b) DEAF ] | Are you Deaf? | high |
 | 21.0–25.7 | B | MY HEARING IX(a) DEAF WHAT | I'm hearing. Are you Deaf? / What about you? | DEAF/WHAT high; HEARING medium |
-| 26.0–27.7 | A | IX(s) DEAF YES | Yes, I'm Deaf. | high |
+| 26.0–27.7 | A | IX(1) DEAF YES | Yes, I'm Deaf. | high |
 | 29.3–31.0 | B | NICE MEET IX(a) | Nice to meet you. | high |
 | 31.7–32.3 | A | SAME | Same / me too. | medium-high (Y-hand shake) |
 | 32.7–34.0 | A+B | *(handshake)* | — | high |
@@ -33,7 +33,7 @@ role-shifted for B's turns):
 
 ```text
 # lang: asl
-HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B^hs:v NAME IX(s) ] || NAME-SIGN-A^hs:thumb || [? IX(b) DEAF ] || [rs:b MY HEARING IX(s) DEAF WHAT ] || IX(s) DEAF YES || [rs:b NICE MEET IX(s) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]
+HELLO IX(b) || [rs:b HELLO ] || [? HOW IX(b) ] || [rs:b FINE NAME-SIGN-B^hs:v NAME IX(1) ] || NAME-SIGN-A^hs:thumb || [? IX(b) DEAF ] || [rs:b MY HEARING IX(1) DEAF WHAT ] || IX(1) DEAF YES || [rs:b NICE MEET IX(1) ] || SAME || GOODBYE IX(b) || [rs:b GOOD ]
 ```
 
 Rendered with the akvarelo prototype against a schematic lexicon (every
