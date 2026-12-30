@@ -73,7 +73,9 @@ default signer is hard to read, pick another signer style (high
 contrast, big hands, silhouette, line figure, night, robot — styles
 that differ where reading differs: hand size, contrast, silhouette,
 skeleton); style is presentation only and never changes the gloss
-or the form. That is deliberate:
+or the form. Hands are clean silhouettes — finger count and thumb
+placement read at signing size, no internal line work. That is
+deliberate:
 
 **Signer baiting.** Adapted from “cousin baiting” in the WikiTree
 genealogy community — leaving a profile visibly incomplete so the
