@@ -66,10 +66,14 @@ browser at **<https://lapingvino.github.io/signscore/>** (the akvarelo
 sign core compiled to WebAssembly; source in
 [LaPingvino/akvarelo](https://github.com/LaPingvino/akvarelo)). Pick a
 language, edit the gloss line, look entries up — and notice what is
-missing. If the default signer is hard to read, pick another signer
-style (high contrast, big hands, silhouette, line figure, blueprint,
-night, robot): same signs, wildly different signer; style is
-presentation only and never changes the gloss or the form. That is deliberate:
+missing. The landing page signs an NGT sample by itself, shows the
+documented counts per language with their sources credited, and
+every dictionary entry shows its provenance and licence. If the
+default signer is hard to read, pick another signer style (high
+contrast, big hands, silhouette, line figure, night, robot — styles
+that differ where reading differs: hand size, contrast, silhouette,
+skeleton); style is presentation only and never changes the gloss
+or the form. That is deliberate:
 
 **Signer baiting.** Adapted from “cousin baiting” in the WikiTree
 genealogy community — leaving a profile visibly incomplete so the
