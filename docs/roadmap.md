@@ -22,15 +22,15 @@ Completeness per language, counted from `lexicon/*.json` on
 | NGT | 72 | 0 | 72 | fingerspelling #L not public and #R gloss does not exist (borrowed fallbacks render with a warning, not documented), self-introduction pattern, most of the dictionary |
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
-| International Sign | 0 | 0 | 0 | no dictionary shipped yet |
+| International Sign | 0 | 0 | 0 | deliberately empty: no standardised lexicon, no importable open dictionary (Spreadthesign 718 proprietary, sematos 440 licence unstated, Gestuno 1975 unlicensed, Signbank IS gated, Wikimedia donation holds no IS files); 45 borrowed ASL fallbacks via ^fb:ase, per-item annotation only |
 | DGS | 4,754 | 0 | 4,754 | video-link documentation only (SignDict crowdsourced, no phonology; neutral placeholder poses, watch linked video); 672 entries word-only, no current video |
 | STS | 0 | 0 | 0 | dictionary publishes 21,690 signs but no bulk/API and no licence stated at source (compendium lists CC BY-NC-SA, unconfirmed) — ask-first, ask drafted not sent |
 
-Totals: **10,923 documented entries, 0 signer-validated, 3 deliberately
-empty lexica (BSL, LSFB, STS).** Concept-keyed fallback (`data/concepts.json`, 45
-concepts over `ase`/`dse`/`lpsl`/`gsg`: 49 ASL + 38 NGT + 23 luka pona
+Totals: **10,923 documented entries, 0 signer-validated, 4 deliberately
+empty lexica (BSL, LSFB, STS, IS).** Concept-keyed fallback (`data/concepts.json`, 45
+concepts over `ase`/`dse`/`lpsl`/`gsg`/`ils`: 49 ASL + 38 NGT + 23 luka pona
 + 42 DGS documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
-`GAAN`, `WERKEN`) does not change any count above: borrowing a donor
+`GAAN`, `WERKEN` — and all 45 concepts as IS gaps borrowing via `^fb:ase`) does not change any count above: borrowing a donor
 form via explicit `^fb:<donor-code>` opt-in is a gap/invitation, never
 documentation (see `format.md`). Fallback availability is reported
 separately from documented entries, so a renderable-by-borrowing gap
@@ -126,7 +126,7 @@ SignWriting FSW, or a per-finger handshape spec), your provenance, and
 your consent for it to be published under the terms in
 `LICENSING.md`. Training data and derivatives stay carved out of the
 free licence; dictionaries keep their source terms. The deliberately
-empty lexica (`lexicon/bsl.json`, `lexicon/lsfb.json`, `lexicon/sts.json`) say why they
+empty lexica (`lexicon/bsl.json`, `lexicon/lsfb.json`, `lexicon/sts.json`, `lexicon/ils.json`) say why they
 are empty, in the file, where a contributor will trip over them.
 
 ## The mechanical reader (VTT pipeline)

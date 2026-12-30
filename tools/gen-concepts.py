@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate / check data/concepts.json: concept-keyed fallback mappings.
 
-A concept links gloss forms across languages (engine codes ase/dse/lpsl/gsg)
+A concept links gloss forms across languages (engine codes ase/dse/lpsl/gsg/ils)
 so that a renderer may, only on explicit opt-in (`GLOSS^fb:<donor-code>`,
 see docs/format.md), borrow a donor language's documented form for a
 target gloss that is a known gap. Fallback is a gap/invitation, never
@@ -32,9 +32,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # codes, exactly as the renderer (Akvarelo) consumes them.
 LEXICON_FILES = {"ase": "lexicon/asl.json", "dse": "lexicon/ngt.json",
                  "lpsl": "lexicon/lukapona.json",
-                 "gsg": "lexicon/dgs.json"}
+                 "gsg": "lexicon/dgs.json", "ils": "lexicon/ils.json"}
 
-NOTE = ("Concept-keyed fallback mappings across ase/dse/lpsl/gsg. A form with "
+NOTE = ("Concept-keyed fallback mappings across ase/dse/lpsl/gsg/ils. A form with "
         "status 'gap' has an evidenced gloss label but no documented form "
         "in that language; borrowing a donor form via explicit ^fb:<donor> "
         "opt-in is a gap/invitation, never documentation, and never "
@@ -422,6 +422,21 @@ def build():
                 f"DGS entry {gloss} in lexicon/dgs.json; German word "
                 f"evidenced as SignDict entry text; video-link "
                 f"documentation only, no phonology, not validated")]
+    # IS (ils): every concept is a gap. IS has no standardised lexicon
+    # and no openly licensed dictionary we can import (languages/ils.md,
+    # checked 2026-12-30); the gloss label is the English annotator
+    # convention, not a documented IS form. Borrowing via ^fb:ase is
+    # the honest substitute until per-item IS documentation exists.
+    for concept in concepts:
+        ase = concept["forms"].get("ase")
+        gloss = ase[0]["gloss"] if ase else concept["label"].upper().replace(" ", "-")
+        concept["forms"]["ils"] = [_form(
+            gloss, "gap",
+            "English gloss label by annotator convention "
+            "(languages/ils.md); no IS form documented -- IS has no "
+            "standardised lexicon and no openly licensed dictionary "
+            "importable as checked 2026-12-30; borrow only via "
+            "explicit ^fb:ase opt-in")]
     return {"version": 1, "note": NOTE, "concepts": concepts}
 
 
@@ -438,7 +453,7 @@ def check_concepts(data, lexica):
     """Validate concepts data against lexica {code: gloss set}.
 
     Rules: version/note present; concept ids unique slugs with label and
-    provenance; language keys are engine codes ase/dse/lpsl/gsg; every form
+    provenance; language keys are engine codes ase/dse/lpsl/gsg/ils; every form
     has gloss, status documented|gap and evidence; documented glosses
     exist in that language's dictionary, gap glosses do NOT (documenting
     a gap forces a status change here); each concept spans at least two
@@ -474,7 +489,7 @@ def check_concepts(data, lexica):
         for lang, lang_forms in forms.items():
             if lang not in LEXICON_FILES:
                 errors.append(f"{where}: unknown language code {lang!r} "
-                              "(engine codes ase/dse/lpsl/gsg only)")
+                              "(engine codes ase/dse/lpsl/gsg/ils only)")
                 continue
             if not isinstance(lang_forms, list) or not lang_forms:
                 errors.append(f"{where}: forms[{lang}] must be a non-empty list")
@@ -553,7 +568,7 @@ def main(argv):
                 counts[key] = counts.get(key, 0) + 1
     summary = ", ".join(f"{lang} {counts.get((lang, 'documented'), 0)} documented"
                         f" + {counts.get((lang, 'gap'), 0)} gap"
-                        for lang in ("ase", "dse", "lpsl"))
+                        for lang in ("ase", "dse", "lpsl", "gsg", "ils"))
     print(f"wrote data/concepts.json: {len(data['concepts'])} concepts ({summary})")
     return 0
 

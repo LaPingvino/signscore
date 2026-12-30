@@ -234,6 +234,38 @@
    "name": "SignDict (signdict.org)",
    "url": "https://signdict.org",
    "use": "DGS word->video link documentation via official GraphQL API; lexicon/dgs.json, videos linked never copied."
+  },
+  {
+   "kind": "dictionary",
+   "language": "ils",
+   "licence": "Proprietary; personal use only, research/commercial needs permission+licence from European Sign Language Centre (checked 2026-12-30). 718 IS pairs per Hamburg compendium.",
+   "name": "Spreadthesign — International Sign",
+   "url": "https://www.spreadthesign.com",
+   "use": "Ask-first candidate; link/annotate only until permission."
+  },
+  {
+   "kind": "dictionary",
+   "language": "ils",
+   "licence": "Not stated (compendium: information not available; checked 2026-12-30). 440 IS signs, handshape-searchable.",
+   "name": "sematos — International Sign",
+   "url": "https://www.sematos.eu",
+   "use": "Ask-first candidate (contact@sematos.eu); nothing copied."
+  },
+  {
+   "kind": "dictionary",
+   "language": "ils",
+   "licence": "No open licence (BDA for WFD 1975); Signbank IS_WFD1975 login-gated, licence blank (checked 2026-12-30).",
+   "name": "Gestuno (1975) / Global Signbank IS_WFD1975",
+   "url": "https://signbank.cls.ru.nl",
+   "use": "Historical citation/annotation only; not current-IS evidence."
+  },
+  {
+   "kind": "video",
+   "language": "ils",
+   "licence": "Per-file free licences (CC BY-SA family); category checked 2026-12-30: 119 files, zero IS-coded.",
+   "name": "Spread the sign Wikimedia Commons donation",
+   "url": "https://commons.wikimedia.org/wiki/Category:Media_contributed_by_Spread_the_sign",
+   "use": "No IS items identifiable; recheck if uploads resume."
   }
  ]
 }

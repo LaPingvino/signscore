@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Concept-keyed fallback mappings across ase/dse/lpsl/gsg. A form with status 'gap' has an evidenced gloss label but no documented form in that language; borrowing a donor form via explicit ^fb:<donor> opt-in is a gap/invitation, never documentation, and never changes documented counts. Multiple forms per language preserve ambiguity; no form here is signer-validated.",
+  "note": "Concept-keyed fallback mappings across ase/dse/lpsl/gsg/ils. A form with status 'gap' has an evidenced gloss label but no documented form in that language; borrowing a donor form via explicit ^fb:<donor> opt-in is a gap/invitation, never documentation, and never changes documented counts. Multiple forms per language preserve ambiguity; no form here is signer-validated.",
   "concepts": [
     {
       "id": "hello",
@@ -33,6 +33,13 @@
             "status": "documented",
             "evidence": "DGS entry HALLO in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "HELLO",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; greeting anchored on HALLO/HELLO English sense; TOKI is the nearest core form and spans more than greeting."
@@ -60,6 +67,13 @@
             "gloss": "JA",
             "status": "documented",
             "evidence": "DGS entry JA in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "YES",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -96,6 +110,13 @@
             "status": "documented",
             "evidence": "DGS entry NEIN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "NO",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; negation word across all three; scope behaviour stays per-language."
@@ -131,6 +152,13 @@
             "status": "documented",
             "evidence": "DGS entry WAS in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "WHAT",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; wh-word; SEME spans what/which."
@@ -158,6 +186,13 @@
             "gloss": "WO",
             "status": "documented",
             "evidence": "DGS entry WO in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "WHERE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -187,6 +222,13 @@
             "status": "documented",
             "evidence": "DGS entry WER in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "WHO",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; wh-word; no single core luka pona form (jan seme is a phrase), none listed."
@@ -214,6 +256,13 @@
             "gloss": "WIE",
             "status": "documented",
             "evidence": "DGS entry WIE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "HOW",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -250,6 +299,13 @@
             "status": "documented",
             "evidence": "DGS entry NAME in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "NAME",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; introductions word; NAAM variant field preserved in entry, one lemma listed here."
@@ -283,6 +339,13 @@
             "status": "documented",
             "evidence": "luka pona entry NI in lexicon/lukapona.json; Toki Pona core sense: this, that; the pointing/index sign, binds loci NI(a)/NI(b) in entry (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "POINT",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; person reference is pointing in NGT (PT) and luka pona (NI); ASL noun/verb pair kept as two forms, ambiguity preserved."
@@ -310,6 +373,13 @@
             "gloss": "HEUTE",
             "status": "documented",
             "evidence": "DGS entry HEUTE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "TODAY",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -346,6 +416,13 @@
             "status": "documented",
             "evidence": "DGS entry NACHT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "NIGHT",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; gap concept: NACHT label evidenced in learner log queue, form undocumented."
@@ -374,6 +451,13 @@
             "status": "documented",
             "evidence": "DGS entry MORGEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "MORNING",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; morning sense of Dutch morgen is OCHTEND; MORGEN is tomorrow only."
@@ -401,6 +485,13 @@
             "gloss": "ABEND",
             "status": "documented",
             "evidence": "DGS entry ABEND in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "EVENING",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -437,6 +528,13 @@
             "status": "documented",
             "evidence": "DGS entry TAG in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "DAY",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; day unit; DAG is not VANDAAG (today), SUNO spans sun."
@@ -464,6 +562,13 @@
             "gloss": "JETZT",
             "status": "documented",
             "evidence": "DGS entry JETZT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "NOW",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -493,6 +598,13 @@
             "status": "documented",
             "evidence": "DGS entry MORGEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "TOMORROW",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; tomorrow pair; Dutch morgen polysemy explicitly not carried over."
@@ -520,6 +632,13 @@
             "gloss": "GESTERN",
             "status": "documented",
             "evidence": "DGS entry GESTERN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "YESTERDAY",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -549,6 +668,13 @@
             "status": "documented",
             "evidence": "DGS entry WOCHE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "WEEK",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; calendar unit; same gloss label, different languages/forms."
@@ -576,6 +702,13 @@
             "gloss": "WOCHENENDE",
             "status": "documented",
             "evidence": "DGS entry WOCHENENDE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "WEEKEND-2",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -612,6 +745,13 @@
             "status": "documented",
             "evidence": "DGS entry MONAT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "MONTH",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; calendar unit; MUN spans moon."
@@ -640,6 +780,13 @@
             "status": "documented",
             "evidence": "DGS entry JAHR in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "YEAR",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; calendar unit; no single core luka pona form, none listed."
@@ -667,6 +814,13 @@
             "gloss": "MONTAG",
             "status": "documented",
             "evidence": "DGS entry MONTAG in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "MONDAY",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -708,6 +862,13 @@
             "status": "documented",
             "evidence": "DGS entry ESSEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "EAT-1",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; ASL EAT-1/EAT-2 both listed; renderer must not silently merge."
@@ -735,6 +896,13 @@
             "gloss": "TRINKEN",
             "status": "documented",
             "evidence": "DGS entry TRINKEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "DRINK",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -771,6 +939,13 @@
             "status": "documented",
             "evidence": "DGS entry GEHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "GO",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; gap concept: GAAN label evidenced, plain form undocumented; GAAN-NAAR must not be passed off as plain go."
@@ -791,6 +966,13 @@
             "gloss": "TAWA",
             "status": "documented",
             "evidence": "luka pona entry TAWA in lexicon/lukapona.json; Toki Pona core sense: go to, move; directional between loci in entry (same form as under go: spans both) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "GO-TO",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -820,6 +1002,13 @@
             "status": "documented",
             "evidence": "DGS entry KOMMEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "COME",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; come pair; luka pona dictionary row tawa/kama is merged under TAWA with no KAMA gloss entry, so no lpsl form listed."
@@ -847,6 +1036,13 @@
             "gloss": "GEHEN",
             "status": "documented",
             "evidence": "DGS entry GEHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "LEAVE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -883,6 +1079,13 @@
             "status": "documented",
             "evidence": "DGS entry GEBEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "GIVE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; agreeing/directional verb in all three; loci behaviour stays per-language."
@@ -910,6 +1113,13 @@
             "gloss": "NEHMEN",
             "status": "documented",
             "evidence": "DGS entry NEHMEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "TAKE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -946,6 +1156,13 @@
             "status": "documented",
             "evidence": "DGS entry HABEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "HAVE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; possession verb across all three."
@@ -981,6 +1198,13 @@
             "status": "documented",
             "evidence": "DGS entry KÖNNEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "CAN",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; modal ability across all three."
@@ -1015,6 +1239,13 @@
             "gloss": "MÜSSEN",
             "status": "documented",
             "evidence": "DGS entry MÜSSEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "MUST",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -1056,6 +1287,13 @@
             "status": "documented",
             "evidence": "DGS entry WOLLEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "WANT",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; modal desire; ASL pair and WILE span preserved."
@@ -1083,6 +1321,13 @@
             "gloss": "LERNEN",
             "status": "documented",
             "evidence": "DGS entry LERNEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "LEARN",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -1124,6 +1369,13 @@
             "status": "documented",
             "evidence": "DGS entry SEHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "SEE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; ZIEN spans see/watch where ASL splits SEE/WATCH; both ASL forms listed, ambiguity preserved."
@@ -1156,6 +1408,13 @@
             "gloss": "WOHNEN",
             "status": "documented",
             "evidence": "DGS entry WOHNEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "LIVE-1",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -1191,6 +1450,13 @@
             "gloss": "MACHEN",
             "status": "documented",
             "evidence": "DGS entry MACHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "MAKE",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -1232,6 +1498,13 @@
             "status": "documented",
             "evidence": "DGS entry ARBEITEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "WORK",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; gap concept with a documented candidate: WERKEN label evidenced but undocumented, MAKEN documented with werken sense; the two must not be conflated."
@@ -1260,6 +1533,13 @@
             "status": "documented",
             "evidence": "DGS entry ALPHABET in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "ALPHABET",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; alphabet pair; ALFABET senses reach into fingerspell."
@@ -1280,6 +1560,13 @@
             "gloss": "VINGERSPELLEN",
             "status": "documented",
             "evidence": "NGT entry VINGERSPELLEN in lexicon/ngt.json; senses: vingerspellen/alfabet/handalfabet/alfabetiseren (fingerspell/alphabet)"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "FINGERSPELL",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -1309,6 +1596,13 @@
             "status": "documented",
             "evidence": "DGS entry GUT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "GOOD",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; common adjective; no dse label evidenced in our entries, none invented."
@@ -1336,6 +1630,13 @@
             "gloss": "WISSEN",
             "status": "documented",
             "evidence": "DGS entry WISSEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "KNOW",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },
@@ -1365,6 +1666,13 @@
             "status": "documented",
             "evidence": "DGS entry SCHLAFEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
+        ],
+        "ils": [
+          {
+            "gloss": "SLEEP",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; common verb; no dse label evidenced in our entries, none invented."
@@ -1392,6 +1700,13 @@
             "gloss": "WASSER",
             "status": "documented",
             "evidence": "DGS entry WASSER in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
+        ],
+        "ils": [
+          {
+            "gloss": "WATER",
+            "status": "gap",
+            "evidence": "English gloss label by annotator convention (languages/ils.md); no IS form documented -- IS has no standardised lexicon and no openly licensed dictionary importable as checked 2026-12-30; borrow only via explicit ^fb:ase opt-in"
           }
         ]
       },

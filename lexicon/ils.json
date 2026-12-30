@@ -1,0 +1,6 @@
+{
+ "version": 1,
+ "language": "ils",
+ "entries": {},
+ "note": "Deliberately empty: International Sign has no standardised lexicon, and no openly licensed IS dictionary is importable as checked 2026-12-30 -- Spreadthesign IS (718 signs) proprietary/personal-use, sematos IS (440 signs) licence not stated, Gestuno (1975) unlicensed book, Global Signbank IS_WFD1975 login-gated with blank licence, Wikimedia Spread-the-sign donation (119 files) contains no IS-coded files. Per-item annotation only (STIL CC BY-NC-ND in place); borrowed ASL forms render only via explicit ^fb:ase opt-in and are never documented IS. See languages/ils.md."
+}
