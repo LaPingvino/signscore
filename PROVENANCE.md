@@ -32,3 +32,5 @@ No material from any private repository is included. No restricted lexicon
 was scraped or bulk-copied; restricted sources are linked with their terms.
 No licence has been chosen for this repository, and it has not been pushed
 anywhere: name, visibility, licence and publication are the owner's call.
+
+| `lexicon/asl.json` ASL-LEX import + `tools/import-asl-lex.py` | 2026-12-30: 2,723 rows from ASL-LEX 2.0 signdata.csv (OSF osf.io/zpha4 bulk download, cached outside repo, raw CSV not committed); CC BY-NC 4.0 adopted (BY vs BY-NC discrepancy, stricter governs); cite Sehyr et al. 2021 + Caselli et al. 2017; videos © ASL-LEX.org link-only. |

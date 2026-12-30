@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-30",
  "collections": [
   {
    "access": "Open archive access.",
@@ -67,15 +67,15 @@
    "url": "http://web.tecnico.ulisboa.pt/hugo.nicolau/publications/2021/Goncalves-Linguamatica-2021.pdf"
   },
   {
-   "access": "Data downloadable; videos by permission.",
+   "access": "Videos by permission; link only.",
    "allowed_use": "link-only",
    "annotation": "2,723 signs, lexical/phonological properties, ID-glosses.",
    "id": "asl-lex-videos",
    "language": "ase",
-   "licence": "Database and visualisation CC BY 4.0; sign reference videos © ASL-LEX.org, permission needed to download. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
-   "licence_checked": "2026-12-17",
+   "licence": "Licence discrepancy checked 2026-12-30: asl-lex.org/download.html and the OSF node (osf.io/zpha4) licence metadata say CC BY 4.0 for the database; the project website footer/GitHub README and Hamburg SL Data Compendium say CC BY-NC 4.0. SignScore proceeds under the more restrictive CC BY-NC 4.0 terms until resolved: imported entries carry the NC carve-out, no commercial use. Sign reference videos © ASL-LEX.org, link-only, never copied. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
+   "licence_checked": "2026-12-30",
    "name": "ASL-LEX 2.0 sign reference videos",
-   "queue_note": "Citation-form checking for ASL labels already transcribed from conversation video; isolated signs, so low queue priority for grammar.",
+   "queue_note": "Citation-form checking only; isolated signs, low queue priority for grammar. Database itself is asl-lex-database.",
    "status": "registered",
    "url": "https://asl-lex.org/download.html"
   },
@@ -260,6 +260,19 @@
    "queue_note": "Ethically sourced at scale: the model for how ASL training data should be obtained. Internal learning under the carve-out; lexicon forms still need provenance + validation status per entry.",
    "status": "candidate",
    "url": "https://github.com/leekezar/SemLex"
+  },
+  {
+   "access": "Bulk CSV download offered (signdata.csv via OSF osf.io/zpha4); cached outside repo, raw CSV not committed.",
+   "allowed_use": "reuse-with-credit",
+   "annotation": "2,723 signs, 60+ lexical/phonological properties, ID-glosses, Signbank/SLAAASh cross-refs; no orientation field.",
+   "id": "asl-lex-database",
+   "language": "ase",
+   "licence": "Licence discrepancy checked 2026-12-30: asl-lex.org/download.html and the OSF node (osf.io/zpha4) licence metadata say CC BY 4.0 for the database; the project website footer/GitHub README and Hamburg SL Data Compendium say CC BY-NC 4.0. SignScore proceeds under the more restrictive CC BY-NC 4.0 terms until resolved: imported entries carry the NC carve-out, no commercial use. Sign reference videos © ASL-LEX.org, link-only, never copied. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
+   "licence_checked": "2026-12-30",
+   "name": "ASL-LEX 2.0 database (SDSU/BU/Tufts)",
+   "queue_note": "Proof-of-concept database import 2026-12-30 (tools/import-asl-lex.py): all 2,723 rows documented-from-database, placeholder/unvalidated; next step pose calibration against 3D-LEX/StudioGalt.",
+   "status": "active",
+   "url": "https://asl-lex.org/download.html"
   }
  ],
  "note": "Video-collection registry for slow documentation (docs/video-collections.md). Seeded 2026-12-17 from data/sources.json, licences as checked there on 2026-12-17; re-check at the source before first use of each collection. allowed_use is our working rule under that licence, not legal advice. Licensing policy: LICENSING.md -- the repo's permissive licence covers the format, docs and tools only; every collection here keeps its own source licence/terms, and training data (and work derived from it) is carved out of the free licence. allowed_use per collection is the operative field."

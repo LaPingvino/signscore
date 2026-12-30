@@ -171,3 +171,18 @@ extract (Corpus LSFB or Corpus NGT, both CC BY-NC-SA).
   shift and narration, or for gaze as a grammatical argument.
 - Regional and register variation is named in lexicon `variants` but has
   no selection mechanism in an utterance.
+
+## ASL-LEX import gaps (2026-12-30)
+
+- **Orientation absent from source.** ASL-LEX codes handshape,
+  location, movement, contact and repetition, but not palm/finger
+  orientation; generated poses use neutral orientation and every
+  imported entry flags it. Pose calibration against 3D-LEX
+  (CC BY 4.0 mocap, vocabularies aligned to ASL-LEX) and audited
+  StudioGalt (CC0) is the named next step.
+- **Licence discrepancy open.** CC BY 4.0 (download page, OSF) vs
+  CC BY-NC 4.0 (site footer, GitHub, compendium); stricter NC terms
+  adopted, maintainer clarification still wanted (Joop's call to ask).
+- **Documented-from-database ≠ validated.** 2,723 imported rows are
+  researcher coding with Deaf-signer frequency/iconicity ratings;
+  signer-validated stays 0.

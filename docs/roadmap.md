@@ -9,13 +9,13 @@ will trip over them. The gaps below are not hidden behind polish; they
 are the bait, each one is named, counted, and framed as an invitation.
 
 Completeness per language, counted from `lexicon/*.json` on
-2026-12-29 (the playground at
+2026-12-30 (the playground at
 <https://lapingvino.github.io/signscore/> shows the same counters live):
 
 | Language | Documented | Signer-validated | Placeholder forms | Missing, in one line |
 |---|---|---|---|---|
 | luka pona (LPSL) | 143 | 0 | 143 | validation; poses for 133 of 143 |
-| ASL | 16 | 0 | 16 | most of the dictionary; name-sign identities |
+| ASL | 2,730 | 0 | 2,730 | signer validation; orientation (absent from ASL-LEX); name-sign identities |
 | Signuno | 18 | 0 | 18 | letters l, g, S uncodified; rest of the dictionary |
 | Libras | 4 | 0 | 4 | almost everything |
 | LGP | 3 | 0 | 3 | almost everything (sources are ask-first) |
@@ -24,8 +24,19 @@ Completeness per language, counted from `lexicon/*.json` on
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
 
-Totals: **256 documented entries, 0 signer-validated, 2 deliberately
-empty lexica.** Every engine's scope semantics are
+Totals: **2,970 documented entries, 0 signer-validated, 2 deliberately
+empty lexica.** Counts split by provenance, so a database import does
+not swamp the living-documentation story: ASL's 2,730 = 16
+transcript/learner entries + 2,723 ASL-LEX 2.0 database rows
+documented-from-database (9 gloss collisions merged as candidates,
+so 2,714 new entries); every other language is learner/per-sign
+documentation. ASL-LEX credit: Sehyr et al. (2021), Caselli et al.
+(2017); CC BY-NC 4.0 adopted (download page/OSF say CC BY 4.0, site
+footer/GitHub say CC BY-NC — stricter terms govern until resolved);
+reference videos © ASL-LEX.org, link-only. Every documented ASL
+entry renders schematically in the playground signer from a
+generated lexicon; orientation is absent from the source and flagged
+per entry. Every engine's scope semantics are
 `schematic-unvalidated`. The ASL manual alphabet is codified (26/26
 letters) and NGT's alphabet is codified 24 documented + 2 borrowed
 fallbacks / 26 (`#L` not public, `#R` does not exist; L/R use the

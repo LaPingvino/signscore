@@ -38,9 +38,22 @@
 - **ASL-LEX 2.0** (SDSU / Boston University / Tufts) — lexical and
   phonological database for 2,723 signs, with ID-glosses designed for
   corpus compatibility and cross-references to ASL Signbank and SLAAASh.
-  Licence: database and visualisation **CC BY 4.0**; sign reference videos
-  are © ASL-LEX.org and need permission to download. Cite Sehyr et al.
-  (2021) and Caselli et al. (2017). <https://asl-lex.org/download.html>
+  Licence, rechecked 2026-12-30: the download page and the OSF node
+  (osf.io/zpha4) licence metadata say **CC BY 4.0** for the database;
+  the project website footer/GitHub README and the Hamburg SL Data
+  Compendium say **CC BY-NC 4.0**. SignScore proceeds under the more
+  restrictive CC BY-NC 4.0 terms until the maintainers resolve it:
+  imported entries carry the NC carve-out, no commercial use. Sign
+  reference videos are © ASL-LEX.org, link-only, never copied. Cite
+  Sehyr et al. (2021) and Caselli et al. (2017).
+  <https://asl-lex.org/download.html>
+- **Database import (2026-12-30):** all 2,723 ASL-LEX rows imported
+  by `tools/import-asl-lex.py` as documented-from-database entries
+  (`placeholder: true, validated: false`, phonology record per entry,
+  orientation absent from source and flagged). 9 gloss collisions
+  with the Conversation-1 entries keep the transcript entry and gain
+  the ASL-LEX record as a candidate; 4 duplicate EntryIDs get `-2`
+  suffixes. ASL dictionary: 2,730 entries, 0 signer-validated.
 - **ASL Signbank** (Haskins/Yale) and **SLAAASh** (UConn) — cross-referenced
   from ASL-LEX; check each site's terms before reuse.
 - No large open ASL corpus comparable to Corpus NGT/LSFB exists yet;
@@ -61,8 +74,10 @@ but their bearers stay unidentified).
 
 Can: the full surface syntax, loan-sign vs fingerspelling distinction,
 role-shifted dialogue, question/negation/topic scopes as brackets.
-Cannot: validated forms (transcript entries are placeholders), measured
+Cannot: validated forms (every entry is a placeholder), orientation
+(absent from ASL-LEX, neutral in the rig and flagged), measured
 non-manual scope, name-sign identities, interaction tokens, classifier
-interaction, aspect beyond repetition. ASL-LEX's CC BY 4.0 data is the
-most reusable lexical source in this repository — labels and phonological
-coding with credit; videos stay theirs.
+interaction, aspect beyond repetition. ASL-LEX is the proof-of-concept
+database import — labels and phonological coding with credit under
+adopted CC BY-NC 4.0; videos stay theirs. Next calibration step:
+3D-LEX / StudioGalt mocap pose comparison.

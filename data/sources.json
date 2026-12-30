@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-30",
  "note": "Source registry. Reference/lookup sources, not bulk-import permission: check each licence before copying data or video. Licences checked at source 2026-12-17.",
  "sources": [
   {
@@ -75,10 +75,10 @@
   {
    "kind": "lexical-database",
    "language": "ase",
-   "licence": "Database and visualisation CC BY 4.0; sign reference videos © ASL-LEX.org, permission needed to download. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
+   "licence": "Licence discrepancy checked 2026-12-30: asl-lex.org/download.html and the OSF node (osf.io/zpha4) licence metadata say CC BY 4.0 for the database; the project website footer/GitHub README and Hamburg SL Data Compendium say CC BY-NC 4.0. SignScore proceeds under the more restrictive CC BY-NC 4.0 terms until resolved: imported entries carry the NC carve-out, no commercial use. Sign reference videos © ASL-LEX.org, link-only, never copied. Cite Sehyr et al. (2021) and Caselli et al. (2017).",
    "name": "ASL-LEX 2.0 (SDSU/BU/Tufts)",
    "url": "https://asl-lex.org/download.html",
-   "use": "2,723 signs, lexical/phonological properties, ID-glosses, cross-refs to ASL Signbank/SLAAASh."
+   "use": "Database import (proof of concept): gloss labels + phonological coding with credit under adopted CC BY-NC 4.0; videos link-only. 2,723 signs, cross-refs to ASL Signbank/SLAAASh."
   },
   {
    "kind": "grammar",

@@ -40,7 +40,10 @@ checked at the source, with the date checked. The standing rules:
   fill one.
 - **Open corpora keep their terms.** Corpus NGT and Corpus LSFB are
   CC BY-NC-SA; Corpus Libras is openly accessible; ASL-LEX data is
-  CC BY 4.0 with its reference videos under separate copyright. Reuse
+  CC BY 4.0 per its download page/OSF metadata but CC BY-NC 4.0 per
+  its site footer/GitHub — we follow the stricter CC BY-NC terms
+  (NC carve-out on imported entries) until resolved, with its
+  reference videos under separate copyright, link-only. Reuse
   follows the licence, with credit, in every output including print.
 - **Books are cited, not copied.** Grammars and dictionaries in print are
   referenced by author, title and year; their text and illustrations are
