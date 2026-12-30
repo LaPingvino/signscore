@@ -201,7 +201,8 @@ must never be reported as documentation.
   orientation; generated poses use neutral orientation and every
   imported entry flags it. Pose calibration against 3D-LEX
   (CC BY 4.0 mocap, vocabularies aligned to ASL-LEX) and audited
-  StudioGalt (CC0) is the named next step.
+  StudioGalt (CC0) calibration done 2026-12-30 (below); audited
+  subset turned out empty (0/2,735), unaudited motions labelled so.
 - **Licence discrepancy open.** CC BY 4.0 (download page, OSF) vs
   CC BY-NC 4.0 (site footer, GitHub, compendium); stricter NC terms
   adopted, maintainer clarification still wanted (Joop's call to ask).
@@ -243,3 +244,45 @@ the akvarelo candidate scorer) = 5/24/41 (median 450); oracle
 handshape (from ASL-LEX itself, not measured) = 82/288/401
 (median 16). Handshape remains the bottleneck by an order of
 magnitude; glove-data calibration is the named next step.
+
+## StudioGalt calibration (2026-12-30)
+
+Measured against the StudioGalt Sign Language Mocap Archive
+(CC0, hearing signer — not a substitute for Deaf-led translation;
+cite Studio Galt 2026, doi:10.5281/zenodo.24378054; JSON pose pack
+cached outside the repo, derived report only). The audited subset
+is empty: catalog shows **0 of 2,735 current motions audited**, so
+this uses current unaudited motions and says so. Overlap with our
+ASL-LEX lexicon: 299 glosses (archive covers A–E mostly), 270
+usable, 29 no signing-space segment. Agreement with ASL-LEX
+phonology / schematic render (akvarelo
+`tools/calibrate-studiogalt.py`), same channels as 3D-LEX:
+
+| channel | StudioGalt (n=270) | 3D-LEX (n=982) |
+| --- | --- | --- |
+| location (major vs median band) | 167/270 = 62% | 61% |
+| handedness | 230/270 = 85% | 91% |
+| contact (fingertip proxy) | 189/270 = 70% | 73% |
+| repetition | 164/270 = 61% | 56% |
+| movement direction (render vs measured) | 14/51 = 28% → 19/51 = 37% after fix | 26% |
+| selected fingers exact / mean Jaccard | 46/270 = 17% / 0.52 | not measured |
+| flexion open vs measured bend | 174/243 = 72% | not measured |
+
+Direction fix landed from this: where ASL-LEX codes movement but
+no second location, the generator's generic displacement was
+down-right; measured direction for that subset is side 46% / down
+25% (3D-LEX, n=76) and side 38% / down 14% (StudioGalt, n=21),
+side movement toward the midline 31/35. Generic displacement is
+now toward the midline; StudioGalt direction agreement rose
+28% → 37%. Finger channels are measurable here (skeleton includes
+fingers) but weak: selected-fingers exact only 17%, so measured
+finger extension is a hint, not handshape recognition.
+
+Signread recall over the 270-sign overlap (pool all 2,723 ASL-LEX
+rows): baseline motion features recall@1/5/10 = 1/1/1 (median rank
+1029); +observed location/handedness/contact = 1/2/6 (median 663);
++measured finger extension = 2/7/9 (median 496); oracle selected
+fingers = 5/14/20 (median 173). Segmentation not evaluated:
+archive motions are isolated signs, no continuous signing.
+Schematic poses stay placeholder/unvalidated; hearing-signer mocap
+is calibration evidence, never signer validation.

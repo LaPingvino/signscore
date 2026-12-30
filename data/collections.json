@@ -210,15 +210,15 @@
    "url": "https://archive.org"
   },
   {
-   "access": "Open GitHub repo; FBX and .blend files.",
+   "access": "GitHub repo (~45GB, do not clone whole) + release packs; JSON pose pack (Mixamo skeleton, 2,534 current motions, 138MB zip) and catalog.csv cached outside repo, never committed. Release 2026-12-01 used.",
    "allowed_use": "reuse-with-credit",
-   "annotation": "2,600+ ASL motion-capture signs and fingerspelling on Blender/Unreal/Mixamo rigs.",
+   "annotation": "ASL mocap motions (FBX/glTF/JSON poses, fingers included, no face in JSON pack). Catalog 2026-12-30: 2,735 current motions, 2,214 distinct signs, audited 0 (no motion third-party verified yet). Hearing signer, knowledge of ASL not complete (FAQ); not a substitute for Deaf-led translation.",
    "id": "asl-mocap-archive",
    "language": "ase",
-   "licence": "CC0-1.0 (repo licence, checked 2026-12-17): free for any use.",
-   "licence_checked": "2026-12-17",
+   "licence": "CC0-1.0 verified at source 2026-12-30: gallery 'Free for anything, under CC0', README 'Everything here is free under CC0', JSON pack README 'All files are CC0: use them however you like, no credit required. Signs are made by a hearing signer and are not a substitute for a Deaf-led translation.' Cite Studio Galt (2026), doi:10.5281/zenodo.24378054, appreciated not required; we credit anyway.",
+   "licence_checked": "2026-12-30",
    "name": "Sign-Language-Mocap-Archive (StudioGalt, GitHub)",
-   "queue_note": "Top find of docs/github-datasets.md: pose data can ground ASL lexicon keyframes with provenance (entries still placeholder until signer validation).",
+   "queue_note": "Calibration ground truth (akvarelo tools/calibrate-studiogalt.py): 299 ASL-LEX glosses overlap, 270 usable; audited subset is empty (0/2,735) so current unaudited motions used and labelled as such. Derived features/report only; poses stay placeholder/unvalidated.",
    "status": "registered",
    "url": "https://github.com/StudioGalt/Sign-Language-Mocap-Archive"
   },

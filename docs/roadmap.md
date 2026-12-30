@@ -56,7 +56,12 @@ generated display-candidate lexicon. 3D-LEX calibration
 location/handedness/contact agree 61%/91%/73% on 982 ASL signs,
 movement direction only 26%; signread recall@10 14 -> 41 with
 pose-layer observed features, oracle-handshape bound 401
-(gaps.md has the full table). Every other language's alphabet
+(gaps.md has the full table). StudioGalt calibration (2026-12-30,
+CC0 hearing-signer mocap, audited 0/2,735 so unaudited labelled):
+location 62%, handedness 85%, contact 70%, selected fingers exact
+17%; generic movement displacement fixed toward midline, direction
+agreement 28% -> 37%; signread recall@10 1 -> 6 observed -> 9 with
+measured finger extension (n=270). Every other language's alphabet
 is an empty slot — BSL's two-handed alphabet in particular is a
 different mechanism and will not be faked with one-handed shapes.
 

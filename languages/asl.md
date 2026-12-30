@@ -86,4 +86,6 @@ in the target language. Donor ambiguity is kept, not merged:
 ASL-LEX is the proof-of-concept
 database import — labels and phonological coding with credit under
 adopted CC BY-NC 4.0; videos stay theirs. Next calibration step:
-3D-LEX / StudioGalt mocap pose comparison.
+3D-LEX and StudioGalt mocap calibration done 2026-12-30
+(gaps.md tables; StudioGalt audited subset empty, hearing signer,
+unaudited motions labelled as such).
