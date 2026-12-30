@@ -66,7 +66,10 @@ browser at **<https://lapingvino.github.io/signscore/>** (the akvarelo
 sign core compiled to WebAssembly; source in
 [LaPingvino/akvarelo](https://github.com/LaPingvino/akvarelo)). Pick a
 language, edit the gloss line, look entries up — and notice what is
-missing. That is deliberate:
+missing. If the default signer is hard to read, pick another signer
+style (high contrast, big hands, silhouette, line figure, blueprint,
+night, robot): same signs, wildly different signer; style is
+presentation only and never changes the gloss or the form. That is deliberate:
 
 **Signer baiting.** Adapted from “cousin baiting” in the WikiTree
 genealogy community — leaving a profile visibly incomplete so the
