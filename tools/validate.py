@@ -182,7 +182,7 @@ def validate(root):
         errors.append("lexicon: no JSON files")
     for path in lex_files:
         errors += check_lexicon(path.name, load(root, f"lexicon/{path.name}"), codes)
-    for page in ("ngt", "asl", "bsl", "lgp", "libras", "lsfb"):
+    for page in ("ngt", "asl", "bsl", "lgp", "libras", "lsfb", "sts"):
         if not (root / "languages" / f"{page}.md").exists():
             errors.append(f"languages/{page}.md missing")
     coll_errors, collections = check_collections(load(root, "data/collections.json"), codes)

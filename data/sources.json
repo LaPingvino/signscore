@@ -218,6 +218,14 @@
    "name": "StudioGalt Sign Language Mocap Archive",
    "url": "https://studiogalt.github.io/Sign-Language-Mocap-Archive/",
    "use": "Pose calibration ground truth incl. finger flexion/selected fingers; signread observed+finger recall. Raw mocap cached outside repo."
+  },
+  {
+   "kind": "dictionary",
+   "language": "swl",
+   "licence": "Licence checked 2026-12-30: the dictionary site itself states no licence (information page points only to Stockholm University's generic copyright/cookies page) and offers no bulk download or API -- browsable search, lists and per-entry pages only (21,690 published signs). The Hamburg SL Data Compendium lists CC BY-NC-SA 4.0 and 'public access via browsable homepage' (secondary claim, unconfirmed at source). Until Stockholm University confirms licence + bulk/API access: ask-first, link/annotate only, no per-page scraping at scale, no import. If NC-SA is confirmed, derived data stays in an NC-SA carve-out with credit to Svenskt teckenspråkslexikon, Department of Linguistics, Stockholm University.",
+   "name": "Svenskt teckenspråkslexikon (Stockholm University)",
+   "url": "https://teckensprakslexikon.su.se/",
+   "use": "Link/annotate only until licence+bulk confirmed; Swedish ID-glosses, form descriptions and transcription would map to poses like ASL-LEX if import is licensed."
   }
  ]
 }

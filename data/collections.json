@@ -286,6 +286,19 @@
    "queue_note": "Calibration ground truth for schematic poses + signread pose layer (akvarelo tools/calibrate-3dlex.py). Derived features/report only in repo; poses stay placeholder/unvalidated, mocap does not silently replace them. Glove handshape calibration deferred (size).",
    "status": "registered",
    "url": "https://osf.io/cv276/"
+  },
+  {
+   "access": "Public browsable homepage; no bulk download/API offered (checked 2026-12-30).",
+   "allowed_use": "ask-first",
+   "annotation": "21,690 published signs: citation form, ID, form description, phonological transcription, handshape, Swedish/English translations, examples, corpus evidence.",
+   "id": "sts-dictionary",
+   "language": "swl",
+   "licence": "Licence checked 2026-12-30: the dictionary site itself states no licence (information page points only to Stockholm University's generic copyright/cookies page) and offers no bulk download or API -- browsable search, lists and per-entry pages only (21,690 published signs). The Hamburg SL Data Compendium lists CC BY-NC-SA 4.0 and 'public access via browsable homepage' (secondary claim, unconfirmed at source). Until Stockholm University confirms licence + bulk/API access: ask-first, link/annotate only, no per-page scraping at scale, no import. If NC-SA is confirmed, derived data stays in an NC-SA carve-out with credit to Svenskt teckenspråkslexikon, Department of Linguistics, Stockholm University.",
+   "licence_checked": "2026-12-30",
+   "name": "Svenskt teckenspråkslexikon / Swedish Sign Language Dictionary (Stockholm University)",
+   "queue_note": "Import blocked on licence+bulk confirmation; maintainer ask drafted in languages/sts.md, not sent (needs Joop approval). Engine shell swl + empty lexicon/sts.json shipped meanwhile; synthetic signread transfer test in akvarelo tools/signread-transfer-sts.py.",
+   "status": "candidate",
+   "url": "https://teckensprakslexikon.su.se/"
   }
  ],
  "note": "Video-collection registry for slow documentation (docs/video-collections.md). Seeded 2026-12-17 from data/sources.json, licences as checked there on 2026-12-17; re-check at the source before first use of each collection. allowed_use is our working rule under that licence, not legal advice. Licensing policy: LICENSING.md -- the repo's permissive licence covers the format, docs and tools only; every collection here keeps its own source licence/terms, and training data (and work derived from it) is carved out of the free licence. allowed_use per collection is the operative field."

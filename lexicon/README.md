@@ -30,9 +30,11 @@ NAME-SIGN-A/B follow that. Other languages' name signs are not
 initial-based by default and their entries carry a `handshape` only
 where a source supports one.
 
-`bsl.json` and `lsfb.json` are deliberately empty of entries: their best
-lexical sources (BSL SignBank — non-commercial, no bulk redistribution;
-Lex-LSFB under CC BY-NC-SA with attribution duties) do not license
+`bsl.json`, `lsfb.json` and `sts.json` are deliberately empty of entries:
+their best lexical sources (BSL SignBank — non-commercial, no bulk
+redistribution; Lex-LSFB under CC BY-NC-SA with attribution duties;
+Svenskt teckenspråkslexikon — no bulk/API and no licence stated at
+source, compendium lists CC BY-NC-SA unconfirmed) do not license
 bulk-importing labels into this repository, and no signer has authored
 entries yet. An empty lexicon that says why is worth more than a full one
 that cannot say where it came from.

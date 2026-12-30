@@ -23,9 +23,10 @@ Completeness per language, counted from `lexicon/*.json` on
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
+| STS | 0 | 0 | 0 | dictionary publishes 21,690 signs but no bulk/API and no licence stated at source (compendium lists CC BY-NC-SA, unconfirmed) — ask-first, ask drafted not sent |
 
-Totals: **6,169 documented entries, 0 signer-validated, 2 deliberately
-empty lexica.** Concept-keyed fallback (`data/concepts.json`, 45
+Totals: **6,169 documented entries, 0 signer-validated, 3 deliberately
+empty lexica (BSL, LSFB, STS).** Concept-keyed fallback (`data/concepts.json`, 45
 concepts over `ase`/`dse`/`lpsl`: 49 ASL + 38 NGT + 23 luka pona
 documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
 `GAAN`, `WERKEN`) does not change any count above: borrowing a donor
@@ -66,6 +67,14 @@ agreement 28% -> 37%; signread recall@10 1 -> 6 observed -> 9 with
 measured finger extension (n=270). Every other language's alphabet
 is an empty slot — BSL's two-handed alphabet in particular is a
 different mechanism and will not be faked with one-handed shapes.
+
+STS check (2026-12-30): dictionary import blocked — no bulk/API offered,
+no licence stated at source, Hamburg compendium's CC BY-NC-SA 4.0
+unconfirmed; registered ask-first with a drafted maintainer ask
+(languages/sts.md, not sent). Synthetic signread transfer test
+(ASL-calibrated matcher, STS-shaped observations): recall@10 native
+2595/2723 (95.3%) -> coarse transfer 369 (13.6%) -> +handshape-family
+mapping 1869 (68.6%); the label-mapping table is the first import task.
 
 ## What would close the gaps
 
@@ -114,7 +123,7 @@ SignWriting FSW, or a per-finger handshape spec), your provenance, and
 your consent for it to be published under the terms in
 `LICENSING.md`. Training data and derivatives stay carved out of the
 free licence; dictionaries keep their source terms. The deliberately
-empty lexica (`lexicon/bsl.json`, `lexicon/lsfb.json`) say why they
+empty lexica (`lexicon/bsl.json`, `lexicon/lsfb.json`, `lexicon/sts.json`) say why they
 are empty, in the file, where a contributor will trip over them.
 
 ## The mechanical reader (VTT pipeline)

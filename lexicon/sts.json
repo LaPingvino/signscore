@@ -1,0 +1,6 @@
+{
+ "version": 1,
+ "language": "swl",
+ "entries": {},
+ "note": "Deliberately empty: Svenskt teckenspråkslexikon (21,690 published signs) offers no bulk download/API and states no licence on the dictionary site itself (checked 2026-12-30; Hamburg compendium lists CC BY-NC-SA 4.0, unconfirmed at source). Entries await licence+bulk confirmation from Stockholm University or signer authorship. See languages/sts.md."
+}
