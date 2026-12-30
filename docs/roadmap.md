@@ -14,7 +14,7 @@ Completeness per language, counted from `lexicon/*.json` on
 
 | Language | Documented | Signer-validated | Placeholder forms | Missing, in one line |
 |---|---|---|---|---|
-| luka pona (LPSL) | 143 | 0 | 143 | validation; poses for 133 of 143 |
+| luka pona (LPSL) | 143 | 0 | 143 | validation; complete small language, all 143 render schematically |
 | ASL | 2,730 | 0 | 2,730 | signer validation; orientation (absent from ASL-LEX); name-sign identities |
 | Signuno | 18 | 0 | 18 | letters l, g, S uncodified; rest of the dictionary |
 | Libras | 4 | 0 | 4 | almost everything |
@@ -56,8 +56,13 @@ different mechanism and will not be faked with one-handed shapes.
 - **Per-language scope semantics** codified from grammar/corpus
   sources and checked with signers, replacing the shared schematic
   defaults (see `gaps.md` §2).
-- **Poses for documented entries** — luka pona has 143 documented
-  forms and schematic poses for 10; the other 133 are dictionary-only.
+- **Poses for documented entries** — luka pona is complete: all 143
+  documented entries render schematically (generated poses from the
+  CC BY-SA dictionary descriptions; JELO/SELI/SOKO/KU/PU flagged
+  form-undocumented). Signread round-trip on 24 rendered signs:
+  segmentation 24/24 after the hold/small-motion fallback fix,
+  candidate recall@10 7/24 — motion energy cannot see handshape, so
+  candidates narrow, never recognise.
 - **Palm orientation** as an encoding layer: same handshape, different
   palm facing, different sign — the rig cannot distinguish them yet.
   (Layers are added by friction, never by speculation: this one has a

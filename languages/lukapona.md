@@ -85,5 +85,8 @@ KU and PU (fingerspelled only).
 - Variant *nasin* (styles) are not separated in the source; variant rows are merged with notes.
 - Some signs are documented with VR-space handshape substitutions in community practice; not codified.
 - Our lexicon entries carry the dictionary's *descriptions*; nobody has yet checked a rendered
-  pose against the per-sign videos sign by sign.
+  pose against the per-sign videos sign by sign. All 143 entries now render schematically
+  (generated poses, `tools/gen-lukapona-render-lexicon.py` in akvarelo; 10 hand-tuned
+  showcase entries preserved). JELO/SELI/SOKO/KU/PU have no documented form and carry
+  flagged neutral placeholder poses.
 - No luka pona signer has validated any entry here (`validated: false` throughout, on purpose).
