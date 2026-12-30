@@ -166,14 +166,22 @@ measured improvement; a manifest that comes back with none filled
 but the count unchanged is a stage that did no work. First run:
 Conversation-1 → 16 segments, 113 unknowns (97 LLM, 16 signer).
 
-**Next layer: pose.** The manifest already reserves a per-segment
-`keypoints` slot. Feasibility checked 2026-12-17: no pose runtime is
-installed on the project VM, but PyPI and Google's MediaPipe model
-host are both reachable, so `pip install mediapipe` + the official
-pose/hand landmarker models are genuinely obtainable within egress
-limits. Keypoints per still would let the LLM stage verify
-handshape/locus against numbers, and let movement classification
-start mechanically. Not built yet — the interface is the slot.
+**Pose layer: built 2026-12-30.** `akvarelo signread --pose` runs
+MediaPipe 0.10.21 Hands+Pose (Apache-2.0, own venv, strictly
+optional — signread works without it) via akvarelo
+`tools/signread-pose.py`: per-segment `keypoints-NNN.json`
+(21/hand + 33 pose landmarks), handshape family from
+selected-finger pattern, major/minor location anchors,
+two-handedness, contact, movement direction — fed into the
+candidate scorer and the unknowns list (handshape/movement
+resolve only at family/direction level, with confidence).
+Measured motion-only vs pose (`tools/signread-pose-eval.py`):
+SignDict same-gloss retrieval @1 3→5, @5 4→8, @10 8→14 of 36;
+Conversation-1 unknowns 113→82; STIL IS slice 218→156. Synthetic
+avatar mostly invisible to MediaPipe (trained on real hands) —
+pose is a real-video layer, round-trip recall unchanged/worse.
+Next bottleneck stays exact handshape/orientation and signer
+validation.
 
 **The bridge (architecture sketch, not a product).** The same
 package format is what a browser extension would move: a page video
