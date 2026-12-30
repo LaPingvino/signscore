@@ -226,6 +226,14 @@
    "name": "Svenskt teckenspråkslexikon (Stockholm University)",
    "url": "https://teckensprakslexikon.su.se/",
    "use": "Link/annotate only until licence+bulk confirmed; Swedish ID-glosses, form descriptions and transcription would map to poses like ASL-LEX if import is licensed."
+  },
+  {
+   "kind": "dictionary",
+   "language": "gsg",
+   "licence": "Per-video CC (mostly BY-NC-SA 3.0 DE); API terms display licence + no CDN hotlink; code MPL-2.0",
+   "name": "SignDict (signdict.org)",
+   "url": "https://signdict.org",
+   "use": "DGS word->video link documentation via official GraphQL API; lexicon/dgs.json, videos linked never copied."
   }
  ]
 }

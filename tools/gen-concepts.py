@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate / check data/concepts.json: concept-keyed fallback mappings.
 
-A concept links gloss forms across languages (engine codes ase/dse/lpsl)
+A concept links gloss forms across languages (engine codes ase/dse/lpsl/gsg)
 so that a renderer may, only on explicit opt-in (`GLOSS^fb:<donor-code>`,
 see docs/format.md), borrow a donor language's documented form for a
 target gloss that is a known gap. Fallback is a gap/invitation, never
@@ -31,9 +31,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # Engine code -> lexicon file. Language keys in concepts.json are engine
 # codes, exactly as the renderer (Akvarelo) consumes them.
 LEXICON_FILES = {"ase": "lexicon/asl.json", "dse": "lexicon/ngt.json",
-                 "lpsl": "lexicon/lukapona.json"}
+                 "lpsl": "lexicon/lukapona.json",
+                 "gsg": "lexicon/dgs.json"}
 
-NOTE = ("Concept-keyed fallback mappings across ase/dse/lpsl. A form with "
+NOTE = ("Concept-keyed fallback mappings across ase/dse/lpsl/gsg. A form with "
         "status 'gap' has an evidenced gloss label but no documented form "
         "in that language; borrowing a donor form via explicit ^fb:<donor> "
         "opt-in is a gap/invitation, never documentation, and never "
@@ -388,8 +389,40 @@ CONCEPTS = [
 ]
 
 
+# DGS (gsg) forms: German word evidenced as a SignDict entry text in
+# lexicon/dgs.json (video-link documentation, no phonology). MORGEN
+# spans morning/tomorrow in German; both concepts list it, ambiguity
+# preserved. Only words present in the import are listed.
+GERMAN_FORMS = {
+    "hello": "HALLO", "yes": "JA", "no": "NEIN", "what": "WAS",
+    "where": "WO", "who": "WER", "how": "WIE", "name": "NAME",
+    "today": "HEUTE", "night": "NACHT", "morning": "MORGEN",
+    "evening": "ABEND", "day": "TAG", "now": "JETZT",
+    "tomorrow": "MORGEN", "yesterday": "GESTERN", "week": "WOCHE",
+    "weekend": "WOCHENENDE", "month": "MONAT", "year": "JAHR",
+    "monday": "MONTAG", "eat": "ESSEN", "drink": "TRINKEN",
+    "go": "GEHEN", "come": "KOMMEN", "leave": "GEHEN",
+    "give": "GEBEN", "take": "NEHMEN", "have": "HABEN",
+    "can": "KÖNNEN", "must": "MÜSSEN", "want": "WOLLEN",
+    "learn": "LERNEN", "see": "SEHEN", "live": "WOHNEN",
+    "make": "MACHEN", "work": "ARBEITEN", "alphabet": "ALPHABET",
+    "good": "GUT", "know": "WISSEN", "sleep": "SCHLAFEN",
+    "water": "WASSER",
+}
+
+
 def build():
-    return {"version": 1, "note": NOTE, "concepts": CONCEPTS}
+    import copy
+    concepts = copy.deepcopy(CONCEPTS)
+    for concept in concepts:
+        gloss = GERMAN_FORMS.get(concept["id"])
+        if gloss:
+            concept["forms"]["gsg"] = [_form(
+                gloss, "documented",
+                f"DGS entry {gloss} in lexicon/dgs.json; German word "
+                f"evidenced as SignDict entry text; video-link "
+                f"documentation only, no phonology, not validated")]
+    return {"version": 1, "note": NOTE, "concepts": concepts}
 
 
 def load_lexica(root):
@@ -405,7 +438,7 @@ def check_concepts(data, lexica):
     """Validate concepts data against lexica {code: gloss set}.
 
     Rules: version/note present; concept ids unique slugs with label and
-    provenance; language keys are engine codes ase/dse/lpsl; every form
+    provenance; language keys are engine codes ase/dse/lpsl/gsg; every form
     has gloss, status documented|gap and evidence; documented glosses
     exist in that language's dictionary, gap glosses do NOT (documenting
     a gap forces a status change here); each concept spans at least two
@@ -441,7 +474,7 @@ def check_concepts(data, lexica):
         for lang, lang_forms in forms.items():
             if lang not in LEXICON_FILES:
                 errors.append(f"{where}: unknown language code {lang!r} "
-                              "(engine codes ase/dse/lpsl only)")
+                              "(engine codes ase/dse/lpsl/gsg only)")
                 continue
             if not isinstance(lang_forms, list) or not lang_forms:
                 errors.append(f"{where}: forms[{lang}] must be a non-empty list")

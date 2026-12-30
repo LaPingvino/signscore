@@ -23,12 +23,13 @@ Completeness per language, counted from `lexicon/*.json` on
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
+| DGS | 4,754 | 0 | 4,754 | video-link documentation only (SignDict crowdsourced, no phonology; neutral placeholder poses, watch linked video); 672 entries word-only, no current video |
 | STS | 0 | 0 | 0 | dictionary publishes 21,690 signs but no bulk/API and no licence stated at source (compendium lists CC BY-NC-SA, unconfirmed) — ask-first, ask drafted not sent |
 
-Totals: **6,169 documented entries, 0 signer-validated, 3 deliberately
+Totals: **10,923 documented entries, 0 signer-validated, 3 deliberately
 empty lexica (BSL, LSFB, STS).** Concept-keyed fallback (`data/concepts.json`, 45
-concepts over `ase`/`dse`/`lpsl`: 49 ASL + 38 NGT + 23 luka pona
-documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
+concepts over `ase`/`dse`/`lpsl`/`gsg`: 49 ASL + 38 NGT + 23 luka pona
++ 42 DGS documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
 `GAAN`, `WERKEN`) does not change any count above: borrowing a donor
 form via explicit `^fb:<donor-code>` opt-in is a gap/invitation, never
 documentation (see `format.md`). Fallback availability is reported
@@ -40,7 +41,9 @@ transcript/learner entries + 2,723 ASL-LEX 2.0 database rows
 documented-from-database (9 gloss collisions merged as candidates,
 so 2,714 new entries); Signuno's 3,217 = 3,211 roots documented-from-GPL-source
 (reta-lernejo/relo-signuno, GPL-2.0 carve-out, complete root
-lexicon imported 2026-12-30) + 6 derived sample forms; every
+lexicon imported 2026-12-30) + 6 derived sample forms; DGS's 4,754 = SignDict API import documented-from-database
+(video-link only, per-video CC licences mostly BY-NC-SA 3.0 DE,
+NC-SA carve-out, videos linked never copied/hotlinked); every
 other language is learner/per-sign documentation. ASL-LEX credit: Sehyr et al. (2021), Caselli et al.
 (2017); CC BY-NC 4.0 adopted (download page/OSF say CC BY 4.0, site
 footer/GitHub say CC BY-NC — stricter terms govern until resolved);

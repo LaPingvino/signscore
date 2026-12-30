@@ -299,6 +299,19 @@
    "queue_note": "Import blocked on licence+bulk confirmation; maintainer ask drafted in languages/sts.md, not sent (needs Joop approval). Engine shell swl + empty lexicon/sts.json shipped meanwhile; synthetic signread transfer test in akvarelo tools/signread-transfer-sts.py.",
    "status": "candidate",
    "url": "https://teckensprakslexikon.su.se/"
+  },
+  {
+   "access": "Official GraphQL API https://signdict.org/graphql-api (index pagination capped 100/page); imported 5,291 entries 2026-12-30, raw cache outside repo.",
+   "allowed_use": "reuse-with-credit",
+   "annotation": "Word -> video only, no phonology. Derived lexicon is CC BY-NC-SA carve-out (strictest common terms), per-video licence+copyright recorded per entry; videos linked (entry page), never copied/hotlinked.",
+   "id": "signdict-dgs",
+   "language": "gsg",
+   "licence": "Per-video CC licences in API license field (mostly CC BY-NC-SA 3.0 DE; some BY-SA 3.0 DE, BY-NC-SA 4.0, BY 4.0); no single collection licence. API docs: display video licence, do not hotlink CDN. Code MPL-2.0.",
+   "licence_checked": "2026-12-30",
+   "name": "SignDict (crowdsourced DGS dictionary)",
+   "queue_note": "Crowdsourced, hearing-led origin, confidence low. Signread in-place test on linked videos; phonology must come from elsewhere (DW-DGS etc), never invented from German word.",
+   "status": "active",
+   "url": "https://signdict.org"
   }
  ],
  "note": "Video-collection registry for slow documentation (docs/video-collections.md). Seeded 2026-12-17 from data/sources.json, licences as checked there on 2026-12-17; re-check at the source before first use of each collection. allowed_use is our working rule under that licence, not legal advice. Licensing policy: LICENSING.md -- the repo's permissive licence covers the format, docs and tools only; every collection here keeps its own source licence/terms, and training data (and work derived from it) is carved out of the free licence. allowed_use per collection is the operative field."

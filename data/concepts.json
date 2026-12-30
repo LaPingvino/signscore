@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "note": "Concept-keyed fallback mappings across ase/dse/lpsl. A form with status 'gap' has an evidenced gloss label but no documented form in that language; borrowing a donor form via explicit ^fb:<donor> opt-in is a gap/invitation, never documentation, and never changes documented counts. Multiple forms per language preserve ambiguity; no form here is signer-validated.",
+  "note": "Concept-keyed fallback mappings across ase/dse/lpsl/gsg. A form with status 'gap' has an evidenced gloss label but no documented form in that language; borrowing a donor form via explicit ^fb:<donor> opt-in is a gap/invitation, never documentation, and never changes documented counts. Multiple forms per language preserve ambiguity; no form here is signer-validated.",
   "concepts": [
     {
       "id": "hello",
@@ -26,6 +26,13 @@
             "status": "documented",
             "evidence": "luka pona entry TOKI in lexicon/lukapona.json; Toki Pona core sense: talk, speak; greeting use 'toki!' (spans talk/language, not hello alone) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "HALLO",
+            "status": "documented",
+            "evidence": "DGS entry HALLO in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; greeting anchored on HALLO/HELLO English sense; TOKI is the nearest core form and spans more than greeting."
@@ -46,6 +53,13 @@
             "gloss": "JA",
             "status": "documented",
             "evidence": "NGT entry JA in lexicon/ngt.json; senses: klopt/dat klopt/wel/ja (yes); JA-B form unread, ambiguity open in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "JA",
+            "status": "documented",
+            "evidence": "DGS entry JA in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -75,6 +89,13 @@
             "status": "documented",
             "evidence": "luka pona entry ALA in lexicon/lukapona.json; Toki Pona core sense: no, not, none; negation sign in entry (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "NEIN",
+            "status": "documented",
+            "evidence": "DGS entry NEIN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; negation word across all three; scope behaviour stays per-language."
@@ -103,6 +124,13 @@
             "status": "documented",
             "evidence": "luka pona entry SEME in lexicon/lukapona.json; Toki Pona core sense: what, which; wh-question word, clause-final in entry grammar (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "WAS",
+            "status": "documented",
+            "evidence": "DGS entry WAS in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; wh-word; SEME spans what/which."
@@ -123,6 +151,13 @@
             "gloss": "WAAR",
             "status": "documented",
             "evidence": "NGT entry WAAR in lexicon/ngt.json; senses: waar/where (WAAR-A read); open sense split noted in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "WO",
+            "status": "documented",
+            "evidence": "DGS entry WO in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -145,6 +180,13 @@
             "status": "documented",
             "evidence": "NGT entry WIE in lexicon/ngt.json; senses: wie/who; candidates WIE-C and a second form, split open in entry"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "WER",
+            "status": "documented",
+            "evidence": "DGS entry WER in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; wh-word; no single core luka pona form (jan seme is a phrase), none listed."
@@ -165,6 +207,13 @@
             "gloss": "HOE",
             "status": "documented",
             "evidence": "NGT entry HOE in lexicon/ngt.json; senses: hoe/how (HOE-C read)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "WIE",
+            "status": "documented",
+            "evidence": "DGS entry WIE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -193,6 +242,13 @@
             "gloss": "NIMI",
             "status": "documented",
             "evidence": "luka pona entry NIMI in lexicon/lukapona.json; Toki Pona core sense: name, word (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "NAME",
+            "status": "documented",
+            "evidence": "DGS entry NAME in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -248,6 +304,13 @@
             "status": "gap",
             "evidence": "learner log/NGT page: VANDAAG lemma exists (production lemma search returns English TODAY / Dutch VANDAAG; only a dev-server page surfaced, not used as form evidence), no public production page reached; form undocumented. DAG (day) is documented and distinct."
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "HEUTE",
+            "status": "documented",
+            "evidence": "DGS entry HEUTE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; gap concept: VANDAAG label evidenced, form undocumented; donor borrowing is an invitation to document it, never documentation."
@@ -276,6 +339,13 @@
             "status": "documented",
             "evidence": "luka pona entry PIMEJA in lexicon/lukapona.json; Toki Pona core sense: dark, night, black (spans dark/black, not night alone) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "NACHT",
+            "status": "documented",
+            "evidence": "DGS entry NACHT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; gap concept: NACHT label evidenced in learner log queue, form undocumented."
@@ -297,6 +367,13 @@
             "status": "documented",
             "evidence": "NGT entry OCHTEND in lexicon/ngt.json; senses: ochtend/morning; candidates A/B/C, D not public, citation form open in entry"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "MORGEN",
+            "status": "documented",
+            "evidence": "DGS entry MORGEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; morning sense of Dutch morgen is OCHTEND; MORGEN is tomorrow only."
@@ -317,6 +394,13 @@
             "gloss": "AVOND",
             "status": "documented",
             "evidence": "NGT entry AVOND in lexicon/ngt.json; senses: avond/evening incl. donker sense; only AVOND-A read, B unread"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "ABEND",
+            "status": "documented",
+            "evidence": "DGS entry ABEND in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -346,6 +430,13 @@
             "status": "documented",
             "evidence": "luka pona entry SUNO in lexicon/lukapona.json; Toki Pona core sense: sun, day (spans sun/day) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "TAG",
+            "status": "documented",
+            "evidence": "DGS entry TAG in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; day unit; DAG is not VANDAAG (today), SUNO spans sun."
@@ -366,6 +457,13 @@
             "gloss": "NU",
             "status": "documented",
             "evidence": "NGT entry NU in lexicon/ngt.json; senses: nu/now; A (also hier/here) vs B initialised, citation form open in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "JETZT",
+            "status": "documented",
+            "evidence": "DGS entry JETZT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -388,6 +486,13 @@
             "status": "documented",
             "evidence": "NGT entry MORGEN in lexicon/ngt.json; senses: morgen/tomorrow only in every variant read (A/B/C/F, D unread); morning is OCHTEND"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "MORGEN",
+            "status": "documented",
+            "evidence": "DGS entry MORGEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; tomorrow pair; Dutch morgen polysemy explicitly not carried over."
@@ -408,6 +513,13 @@
             "gloss": "GISTEREN",
             "status": "documented",
             "evidence": "NGT entry GISTEREN in lexicon/ngt.json; senses: gisteren/yesterday; form identical to ACHTER-A (behind), mutual homonyms in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "GESTERN",
+            "status": "documented",
+            "evidence": "DGS entry GESTERN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -430,6 +542,13 @@
             "status": "documented",
             "evidence": "NGT entry WEEK in lexicon/ngt.json; senses: week; corpus example twee weken in entry"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "WOCHE",
+            "status": "documented",
+            "evidence": "DGS entry WOCHE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; calendar unit; same gloss label, different languages/forms."
@@ -450,6 +569,13 @@
             "gloss": "WEEKEND",
             "status": "documented",
             "evidence": "NGT entry WEEKEND in lexicon/ngt.json; senses: weekend; A blend of ZATERDAG+ZONDAG-A handshapes vs B, citation form open"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "WOCHENENDE",
+            "status": "documented",
+            "evidence": "DGS entry WOCHENENDE in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -479,6 +605,13 @@
             "status": "documented",
             "evidence": "luka pona entry MUN in lexicon/lukapona.json; Toki Pona core sense: moon, month (spans moon/month) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "MONAT",
+            "status": "documented",
+            "evidence": "DGS entry MONAT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; calendar unit; MUN spans moon."
@@ -500,6 +633,13 @@
             "status": "documented",
             "evidence": "NGT entry JAAR in lexicon/ngt.json; senses: jaar/year; variants B-E read, citation form open in entry"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "JAHR",
+            "status": "documented",
+            "evidence": "DGS entry JAHR in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; calendar unit; no single core luka pona form, none listed."
@@ -520,6 +660,13 @@
             "gloss": "MAANDAG",
             "status": "documented",
             "evidence": "NGT entry MAANDAG in lexicon/ngt.json; senses: maandag/Monday (also maart/March sense); only MAANDAG-B read"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "MONTAG",
+            "status": "documented",
+            "evidence": "DGS entry MONTAG in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -554,6 +701,13 @@
             "status": "documented",
             "evidence": "luka pona entry MOKU in lexicon/lukapona.json; Toki Pona core sense: eat, drink, consume (spans eat/drink) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "ESSEN",
+            "status": "documented",
+            "evidence": "DGS entry ESSEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; ASL EAT-1/EAT-2 both listed; renderer must not silently merge."
@@ -574,6 +728,13 @@
             "gloss": "DRINKEN",
             "status": "documented",
             "evidence": "NGT entry DRINKEN in lexicon/ngt.json; senses: drinken/slok/teug (drink); DRINKEN-A plain sense, B-F beverage-specific splits in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "TRINKEN",
+            "status": "documented",
+            "evidence": "DGS entry TRINKEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -602,6 +763,13 @@
             "gloss": "TAWA",
             "status": "documented",
             "evidence": "luka pona entry TAWA in lexicon/lukapona.json; Toki Pona core sense: go to, move, travel; directional between loci in entry (spans go/go-to) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "GEHEN",
+            "status": "documented",
+            "evidence": "DGS entry GEHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -645,6 +813,13 @@
             "status": "documented",
             "evidence": "NGT entry KOMEN in lexicon/ngt.json; senses: komen/aankomen (come/arrive); five variants A-E, citation form open in entry"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "KOMMEN",
+            "status": "documented",
+            "evidence": "DGS entry KOMMEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; come pair; luka pona dictionary row tawa/kama is merged under TAWA with no KAMA gloss entry, so no lpsl form listed."
@@ -665,6 +840,13 @@
             "gloss": "WEGGAAN",
             "status": "documented",
             "evidence": "NGT entry WEGGAAN in lexicon/ngt.json; senses: weggaan/leave, also social go-out sense; variants A/B, split open in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "GEHEN",
+            "status": "documented",
+            "evidence": "DGS entry GEHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -694,6 +876,13 @@
             "status": "documented",
             "evidence": "luka pona entry PANA in lexicon/lukapona.json; Toki Pona core sense: give, send; directional giver-to-recipient in entry (dictionary row pana/lanpan) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "GEBEN",
+            "status": "documented",
+            "evidence": "DGS entry GEBEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; agreeing/directional verb in all three; loci behaviour stays per-language."
@@ -714,6 +903,13 @@
             "gloss": "PAKKEN",
             "status": "documented",
             "evidence": "NGT entry PAKKEN in lexicon/ngt.json; senses: pakken/nemen (take/grab; PAKKEN-B read, no plain NEMEN lemma surfaced)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "NEHMEN",
+            "status": "documented",
+            "evidence": "DGS entry NEHMEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -743,6 +939,13 @@
             "status": "documented",
             "evidence": "luka pona entry JO in lexicon/lukapona.json; Toki Pona core sense: have, hold, contain (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "HABEN",
+            "status": "documented",
+            "evidence": "DGS entry HABEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; possession verb across all three."
@@ -771,6 +974,13 @@
             "status": "documented",
             "evidence": "luka pona entry KEN in lexicon/lukapona.json; Toki Pona core sense: can, be able to, know how (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "KÖNNEN",
+            "status": "documented",
+            "evidence": "DGS entry KÖNNEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; modal ability across all three."
@@ -798,6 +1008,13 @@
             "gloss": "WILE",
             "status": "documented",
             "evidence": "luka pona entry WILE in lexicon/lukapona.json; Toki Pona core sense: want, need, must (spans want/need/must; same form as under want) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "MÜSSEN",
+            "status": "documented",
+            "evidence": "DGS entry MÜSSEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -832,6 +1049,13 @@
             "status": "documented",
             "evidence": "luka pona entry WILE in lexicon/lukapona.json; Toki Pona core sense: want, need, must (spans want/need/must; same form as under must) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "WOLLEN",
+            "status": "documented",
+            "evidence": "DGS entry WOLLEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; modal desire; ASL pair and WILE span preserved."
@@ -852,6 +1076,13 @@
             "gloss": "LEREN",
             "status": "documented",
             "evidence": "NGT entry LEREN in lexicon/ngt.json; senses: leren/learn; A senses span learn/teach/study/school, B narrower, split open in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "LERNEN",
+            "status": "documented",
+            "evidence": "DGS entry LERNEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -886,6 +1117,13 @@
             "status": "documented",
             "evidence": "luka pona entry LUKIN in lexicon/lukapona.json; Toki Pona core sense: see, look, watch (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "SEHEN",
+            "status": "documented",
+            "evidence": "DGS entry SEHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; ZIEN spans see/watch where ASL splits SEE/WATCH; both ASL forms listed, ambiguity preserved."
@@ -911,6 +1149,13 @@
             "gloss": "WONEN",
             "status": "documented",
             "evidence": "NGT entry WONEN in lexicon/ngt.json; senses: wonen/live-in, single sense wonen; candidates A/C, citation form open in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "WOHNEN",
+            "status": "documented",
+            "evidence": "DGS entry WOHNEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -939,6 +1184,13 @@
             "gloss": "PALI",
             "status": "documented",
             "evidence": "luka pona entry PALI in lexicon/lukapona.json; Toki Pona core sense: do, work, make, build (spans do/work/make; same form as under work) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "MACHEN",
+            "status": "documented",
+            "evidence": "DGS entry MACHEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -973,6 +1225,13 @@
             "status": "documented",
             "evidence": "luka pona entry PALI in lexicon/lukapona.json; Toki Pona core sense: do, work, make (spans do/work/make; same form as under make) (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "ARBEITEN",
+            "status": "documented",
+            "evidence": "DGS entry ARBEITEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; gap concept with a documented candidate: WERKEN label evidenced but undocumented, MAKEN documented with werken sense; the two must not be conflated."
@@ -993,6 +1252,13 @@
             "gloss": "ALFABET",
             "status": "documented",
             "evidence": "NGT entry ALFABET in lexicon/ngt.json; senses: alfabet/handalfabet/vingerspellen (alphabet/manual alphabet/fingerspell); annotated '#A + FINGERSPELL' compound in entry"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "ALPHABET",
+            "status": "documented",
+            "evidence": "DGS entry ALPHABET in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -1036,6 +1302,13 @@
             "status": "documented",
             "evidence": "luka pona entry PONA in lexicon/lukapona.json; Toki Pona core sense: good, simple, friendly (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "GUT",
+            "status": "documented",
+            "evidence": "DGS entry GUT in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; common adjective; no dse label evidenced in our entries, none invented."
@@ -1056,6 +1329,13 @@
             "gloss": "SONA",
             "status": "documented",
             "evidence": "luka pona entry SONA in lexicon/lukapona.json; Toki Pona core sense: know, knowledge (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "WISSEN",
+            "status": "documented",
+            "evidence": "DGS entry WISSEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
@@ -1078,6 +1358,13 @@
             "status": "documented",
             "evidence": "luka pona entry LAPE in lexicon/lukapona.json; Toki Pona core sense: sleep, rest (standard core gloss meaning; form as documented in the entry)"
           }
+        ],
+        "gsg": [
+          {
+            "gloss": "SCHLAFEN",
+            "status": "documented",
+            "evidence": "DGS entry SCHLAFEN in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
+          }
         ]
       },
       "provenance": "mapping seeded from English senses in documented entries; common verb; no dse label evidenced in our entries, none invented."
@@ -1098,6 +1385,13 @@
             "gloss": "TELO",
             "status": "documented",
             "evidence": "luka pona entry TELO in lexicon/lukapona.json; Toki Pona core sense: water, liquid (spans water/liquid; also a classifier handshape name in entry) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ],
+        "gsg": [
+          {
+            "gloss": "WASSER",
+            "status": "documented",
+            "evidence": "DGS entry WASSER in lexicon/dgs.json; German word evidenced as SignDict entry text; video-link documentation only, no phonology, not validated"
           }
         ]
       },
