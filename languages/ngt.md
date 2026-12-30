@@ -6,9 +6,12 @@
 - **Mouthing:** Dutch
 - **Fingerspelling:** one-handed, French tradition; charset A–Z. Corpus
   notation `#j-o-a-o` (hyphenated letters) is accepted alongside `FS-JOAO`.
-  The documented letters `#A`–`#Z` (24 of 26; `#L` not public, `#R` gloss
-  does not exist) are codified in the engine, so `FS-` renders letter by
-  letter and words containing L or R error instead of inventing a letter.
+  The documented letters `#A`–`#Z` (24 of 26) are codified in the engine.
+  `#L` (page not public) and `#R` (gloss does not exist) are codified only
+  as borrowed fallbacks -- the common French-tradition/ASL shapes (L index
+  up + thumb out, R index+middle crossed), marked fallback, warning on
+  use, never counted as documented NGT -- so `FS-` renders letter by
+  letter including L/R until evidence confirms or replaces them.
 - **Status:** engine `schematic-unvalidated` — structural facts codified,
   scope semantics are shared defaults, not NGT facts yet.
 
