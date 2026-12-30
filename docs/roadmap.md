@@ -19,18 +19,18 @@ Completeness per language, counted from `lexicon/*.json` on
 | Signuno | 3,217 | 0 | 3,217 | handshape letters rig-codified only b/C (incl. l, g, S generic+flagged); superior signs not implemented |
 | Libras | 4 | 0 | 4 | almost everything |
 | LGP | 3 | 0 | 3 | almost everything (sources are ask-first) |
-| NGT | 72 | 0 | 72 | fingerspelling #L not public and #R gloss does not exist (borrowed fallbacks render with a warning, not documented), self-introduction pattern, most of the dictionary |
+| NGT | 78 | 0 | 78 | fingerspelling #L not public and #R gloss does not exist (borrowed fallbacks render with a warning, not documented), self-introduction pattern, most of the dictionary |
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | deliberately empty: no standardised lexicon, no importable open dictionary (Spreadthesign 718 proprietary, sematos 440 licence unstated, Gestuno 1975 unlicensed, Signbank IS gated, Wikimedia donation holds no IS files); 45 borrowed ASL fallbacks via ^fb:ase, per-item annotation only |
 | DGS | 4,754 | 0 | 4,754 | video-link documentation only (SignDict crowdsourced, no phonology; neutral placeholder poses, watch linked video); 672 entries word-only, no current video |
 | STS | 0 | 0 | 0 | dictionary publishes 21,690 signs but no bulk/API and no licence stated at source (compendium lists CC BY-NC-SA, unconfirmed) — ask-first, ask drafted not sent |
 
-Totals: **10,923 documented entries, 0 signer-validated, 4 deliberately
+Totals: **10,929 documented entries, 0 signer-validated, 4 deliberately
 empty lexica (BSL, LSFB, STS, IS).** Concept-keyed fallback (`data/concepts.json`, 45
-concepts over `ase`/`dse`/`lpsl`/`gsg`/`ils`: 49 ASL + 38 NGT + 23 luka pona
-+ 42 DGS documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
-`GAAN`, `WERKEN` — and all 45 concepts as IS gaps borrowing via `^fb:ase`) does not change any count above: borrowing a donor
+concepts over `ase`/`dse`/`lpsl`/`gsg`/`ils`: 49 ASL + 39 NGT + 23 luka pona
++ 42 DGS documented forms mapped, plus 3 NGT gap forms — `VANDAAG`,
+`GAAN`, `WERKEN` (`NACHT` documented 2026-12-30, gap closed) — and all 45 concepts as IS gaps borrowing via `^fb:ase`) does not change any count above: borrowing a donor
 form via explicit `^fb:<donor-code>` opt-in is a gap/invitation, never
 documentation (see `format.md`). Fallback availability is reported
 separately from documented entries, so a renderable-by-borrowing gap
@@ -107,14 +107,15 @@ mapping 1869 (68.6%); the label-mapping table is the first import task.
   palm facing, different sign — the rig cannot distinguish them yet.
   (Layers are added by friction, never by speculation: this one has a
   concrete failure behind it, as handshapes did before it.)
-- **The four NGT concept gaps** (`VANDAAG`, `NACHT`, `GAAN`, `WERKEN`):
-  evidenced labels with no public production form reached. Each is
-  renderable only by explicit donor borrowing (`^fb:ase` etc.) until a
-  signer or a public source documents the real form, at which point the
-  concept status flips from `gap` to `documented` — the validator
-  enforces the flip. `GAAN-NAAR` (go-to), `DAG` (day), `AVOND`
-  (evening) and `MAKEN` (make, werken sense) are documented neighbours,
-  not substitutes.
+- **The three remaining NGT concept gaps** (`VANDAAG`, `GAAN`,
+  `WERKEN`): evidenced labels with no public production form reached.
+  Each is renderable only by explicit donor borrowing (`^fb:ase` etc.)
+  until a signer or a public source documents the real form, at which
+  point the concept status flips from `gap` to `documented` — the
+  validator enforces the flip (`NACHT` flipped exactly this way on
+  2026-12-30 when NACHT-A was read on production). `GAAN-NAAR` (go-to),
+  `DAG` (day) and `MAKEN` (make, werken sense) are documented
+  neighbours, not substitutes.
 - **An interaction-token type** for non-lexical moves — the
   shoulder-tap and handshake in the ASL Conversation-1 transcript have
   no token yet (`gaps.md` §3).

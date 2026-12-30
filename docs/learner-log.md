@@ -733,3 +733,60 @@ valid, 16/16 mutation checks bite). akvarelo untouched (no
 akvarelo lexica changed), so no `go vet`/`go test`. Roadmap
 counts updated (256 documented, NGT 72). Committed locally, not
 pushed.
+
+## 2026-12-30 — NGT (dse): weekdays DINSDAG–ZATERDAG + NACHT gap closed
+
+**Topic:** remaining weekdays after MAANDAG (2026-12-29), plus re-check
+of the open VANDAAG/NACHT gaps. VANDAAG still surfaces no production
+page; NACHT-A did, closing that gap.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-30: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied.
+
+**Added (6 entries, `lexicon/ngt.json`, NGT 72 → 78; total 10,929):**
+- **DINSDAG** (TUESDAY) — A only (1 hand, class B, chest, continuous
+  contact, downwards).
+- **WOENSDAG** (WEDNESDAY) — A (2a B-on-B, final contact, repeated)
+  vs B (1 hand, class W, neutral space, repeated, rotation).
+- **DONDERDAG** (THURSDAY) — only B read (class D letter-marked,
+  neutral space, repeated circle).
+- **VRIJDAG** (FRIDAY) — A (class B, chest, continuous, repeated
+  circle) vs B (class V, neutral space, circle).
+- **ZATERDAG** (SATURDAY) — unsuffixed, 2s S/S, contralateral,
+  repeated; consistent with WEEKEND-A's blend handshape.
+- **NACHT** (NIGHT) — A (B_curved at forehead, continuous,
+  contralateral, supination; senses nacht/donker).
+
+**Ambiguity resolved (1, partially): NACHT / AVOND donker boundary.**
+NACHT-A read on production after repeated misses, so a separate night
+sign exists and the `night` concept flipped gap → documented
+(validator-enforced flip, done in `data/concepts.json`; roadmap,
+languages/ngt.md and gaps.md §11 updated: three NGT concept gaps
+remain — VANDAAG, GAAN, WERKEN). Still open: donker is listed under
+both AVOND-A and NACHT-A, so its distribution is unresolved; AVOND
+and WEEKEND entry notes updated with today's evidence.
+
+**Ambiguities opened (5):** DINSDAG-B existence; WOENSDAG A/B and
+VRIJDAG A/B citation forms (initialised-letter variants vs chest-B /
+two-handed patterns — learner observation, not stated in tables);
+DONDERDAG-A existence; ZATERDAG suffixed variants; NACHT-B existence.
+**Gap (not an entry): ZONDAG** (SUNDAY) — ZONDAG-A named in
+WEEKEND-A's blend table but its own page not reached; form unclaimed,
+queued. Weekdays now documented Mon–Sat, Sunday open.
+
+**Still unknown after today:** ZONDAG and VANDAAG forms; JA-B and
+MORGEN-D forms; #L/#R forms; WILLEN-A/KUNNEN-A–D; month names;
+self-introduction sentence pattern; previous variant ambiguities
+unchanged.
+
+**Validation:** `tools/validate.py --self-test` run after the edits
+(result in the run report). akvarelo NGT render lexicon regenerated
+(`tools/gen-ngt-render-lexicon.py`) so the new entries render;
+go vet + go test in akvarelo. Roadmap counts updated (10,929
+documented, NGT 78). Committed locally, not pushed.

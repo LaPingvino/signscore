@@ -399,8 +399,8 @@
         "dse": [
           {
             "gloss": "NACHT",
-            "status": "gap",
-            "evidence": "learner log: NACHT page not reached on production in repeated runs; form undocumented. AVOND (evening, senses incl. donker/dark) is documented and distinct; donker-vs-NACHT boundary open in AVOND entry."
+            "status": "documented",
+            "evidence": "NGT entry NACHT in lexicon/ngt.json (NACHT-A, Global Signbank gloss 1243, read 2026-12-30); senses nacht/donker (night/dark). Gap closed 2026-12-30 after repeated runs had not reached the production page."
           }
         ],
         "lpsl": [
@@ -425,7 +425,7 @@
           }
         ]
       },
-      "provenance": "mapping seeded from English senses in documented entries; gap concept: NACHT label evidenced in learner log queue, form undocumented."
+      "provenance": "mapping seeded from English senses in documented entries; NACHT documented 2026-12-30 (learner run); donker/dark sense overlaps AVOND, boundary open in both entries."
     },
     {
       "id": "morning",
