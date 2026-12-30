@@ -73,11 +73,13 @@ default signer is hard to read, pick another signer style (high
 contrast, big hands, silhouette, line figure, night, robot — styles
 that differ where reading differs: hand size, contrast, silhouette,
 skeleton); style is presentation only and never changes the gloss
-or the form. Hands are solid filled long-U fingers connected
-into a padded palm (knuckle ridge, thenar/hypothenar volume, wrist into
-the sleeve) — finger count and thumb placement read at signing
-size, no internal line work, no detached oval fingers. That is
-deliberate:
+or the form. Hands are a hybrid: a contoured silhouette (palm +
+extended/folded finger mass, real webbing) with solid filled
+long-U digits drawn over it where thumb/finger placement carries
+the contrast, padded palm volume (knuckle ridge,
+thenar/hypothenar, wrist into the sleeve) — finger count and
+thumb placement read at signing size, no internal line work, no
+detached oval fingers. That is deliberate:
 
 **Signer baiting.** Adapted from “cousin baiting” in the WikiTree
 genealogy community — leaving a profile visibly incomplete so the
