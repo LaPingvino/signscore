@@ -6,7 +6,8 @@
 - **Fingerspelling:** one-handed manual alphabet; letters **static, upright, straight wrist,
   palm outward, no motion** — a deliberate accessibility choice, the opposite convention from
   most natural alphabets. Diacritics ĈĜĤĴŜŬ have own/derived signs. Digits one-handed.
-- **Status:** engine `schematic-unvalidated`; lexicon a documented subset (see below).
+- **Status:** engine `schematic-unvalidated`; complete root lexicon
+  imported from the GPL-2.0 learning-site data (see below), 0 validated.
 
 ## What Signuno is
 
@@ -58,17 +59,27 @@ burned in.
 
 ## Lexicon
 
-`lexicon/signuno.json` — a **documented subset** (10 roots with codes from the learning-site
-data, derived word forms by the system's own ending rule, ĈU). The full ~2,800-root
-dictionary exists only in the book: linked, not copied (no licence at source).
+`lexicon/signuno.json` — the **complete root lexicon** from the GPL-2.0
+learning-site data (`tools/import-signuno-relo.py`, licence verified at
+source 2026-12-30): **3,211 roots** documented-from-GPL-source (code,
+location description, FSW letter symbol, duplicate codes kept as
+variants) + 6 derived sample word forms by the ending rule, 0
+signer-validated. The file keeps **GPL-2.0 terms (carve-out)** — it is
+not covered by the repo's MIT/CC BY licences. The book's dictionary
+(no licence) and SignPuddle (~2,311 signs, no clear licence) were not
+copied. Every entry renders schematically in the playground
+(akvarelo `tools/gen-signuno-render-lexicon.py`).
 
 ## Gaps before this pack can be called faithful
 
 - Locations are placed from the learning site's *text descriptions* of the 64 locations,
   not from the book's SignWriting graphics; coordinates are schematic.
-- Handshape letters (a–z A–Z as shapes) are not renderable by the akvarelo rig; poses are
-  placeholders for the codes.
+- Handshape letters are rig-codified only where checked sources describe
+  the shape (**b** flat, **C** curved); every other letter (incl. l, g, S)
+  renders as a generic open hand flagged
+  `handshape-letter-not-rig-codified`, FSW symbol recorded. Locations
+  differing only in palm facing collapse onto one pose.
 - Superior signs are documented in the book but not implemented or extracted.
-- The remaining ~2,800 roots are not in this repo and will not be bulk-copied from the book;
-  a fuller subset could grow only from the GPL-2.0 learning-site data, with credit.
+- Superior signs and any roots only in the book remain out; growth only
+  from GPL-2.0 learning-site data, with credit, or signer authorship.
 - No Signuno user community has validated any entry (`validated: false` throughout).

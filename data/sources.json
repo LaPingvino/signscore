@@ -182,10 +182,10 @@
   {
    "kind": "dictionary-data",
    "language": "sgnu",
-   "licence": "GPL-2.0 (GitHub repo). Worked subset used with credit; copyleft terms apply to that data.",
+   "licence": "GPL-2.0 (LICENSE file verified at source 2026-12-30). Complete root lexicon imported under GPL carve-out; derived data keeps GPL terms.",
    "name": "reta-lernejo/relo-signuno learning site + synthesisable dictionary",
    "url": "https://reta-lernejo.github.io/relo-signuno/sintezo.html",
-   "use": "Root codes (handshape@location) and 64 location descriptions for the documented subset in lexicon/signuno.json."
+   "use": "Root codes (handshape@location+movement), 64 location descriptions, FSW letter symbols: lexicon/signuno.json 3,211 roots + 6 derived, tools/import-signuno-relo.py."
   },
   {
    "kind": "video",

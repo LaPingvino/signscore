@@ -185,10 +185,15 @@ must never be reported as documentation.
   presets), but still schematic: a spec is not a language's handshape
   inventory, and it says nothing about palm orientation (gap 5), which
   interacts with handshape — the same spec at a different palm facing is
-  a different sign. Signuno's handshape letters are renderable where the
-  checked sources actually describe the shape (b, C); the l, g and S
-  shapes in its alphabet are not described in the sources consulted, so
-  they stay uncodified rather than guessed.
+  a different sign. Signuno's complete root lexicon (3,211 roots,
+  GPL-2.0 carve-out from relo-signuno, 2026-12-30) renders every
+  entry, but handshape letters are rig-codified only where checked
+  sources describe the shape (b, C); all other letters (incl. l, g, S)
+  show a generic open hand flagged per entry, FSW symbol recorded,
+  rather than a guessed shape. Signread round-trip over 24 roots:
+  segmentation 24/24, motion-only recall@10 0/24 (167 pose signatures
+  for 3,217 entries — same-location roots tie), oracle
+  letter+location recall@1 12/24, @5 24/24.
 - No representation yet for constructed action gradations between role
   shift and narration, or for gaze as a grammatical argument.
 - Regional and register variation is named in lexicon `variants` but has

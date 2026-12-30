@@ -134,13 +134,13 @@
   {
    "access": "Open GitHub repo + GitHub Pages site.",
    "allowed_use": "reuse-with-credit",
-   "annotation": "Synthesisable basic dictionary: root = handshape letter + location + ending movement; 64 location descriptions.",
+   "annotation": "Synthesisable basic dictionary: root = handshape letter + location + ending movement; 64 location descriptions; FSW letter symbols. Complete root lexicon imported 2026-12-30 (3,211 roots) under GPL-2.0 carve-out via tools/import-signuno-relo.py.",
    "id": "relo-signuno",
    "language": "sgnu",
    "licence": "GPL-2.0 (repo licence, checked 2026-12-17). Copyleft: derived data keeps GPL terms.",
-   "licence_checked": "2026-12-17",
+   "licence_checked": "2026-12-30",
    "name": "relo-signuno learning site dictionary (GitHub)",
-   "queue_note": "Source of the signuno.json subset. Note: SignScore's permissive licence does NOT extend to this data (see LICENSING.md carve-out).",
+   "queue_note": "Source of lexicon/signuno.json (complete roots). GPL-2.0: derived lexicon/render poses keep GPL terms; SignScore permissive licence does NOT extend to this data (LICENSING.md). Book (no licence) and SignPuddle (no clear licence) not copied.",
    "status": "registered",
    "url": "https://github.com/reta-lernejo/relo-signuno"
   },

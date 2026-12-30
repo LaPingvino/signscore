@@ -16,7 +16,7 @@ Completeness per language, counted from `lexicon/*.json` on
 |---|---|---|---|---|
 | luka pona (LPSL) | 143 | 0 | 143 | validation; complete small language, all 143 render schematically |
 | ASL | 2,730 | 0 | 2,730 | signer validation; orientation (absent from ASL-LEX); name-sign identities |
-| Signuno | 18 | 0 | 18 | letters l, g, S uncodified; rest of the dictionary |
+| Signuno | 3,217 | 0 | 3,217 | handshape letters rig-codified only b/C (incl. l, g, S generic+flagged); superior signs not implemented |
 | Libras | 4 | 0 | 4 | almost everything |
 | LGP | 3 | 0 | 3 | almost everything (sources are ask-first) |
 | NGT | 72 | 0 | 72 | fingerspelling #L not public and #R gloss does not exist (borrowed fallbacks render with a warning, not documented), self-introduction pattern, most of the dictionary |
@@ -24,7 +24,7 @@ Completeness per language, counted from `lexicon/*.json` on
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
 
-Totals: **2,970 documented entries, 0 signer-validated, 2 deliberately
+Totals: **6,169 documented entries, 0 signer-validated, 2 deliberately
 empty lexica.** Concept-keyed fallback (`data/concepts.json`, 45
 concepts over `ase`/`dse`/`lpsl`: 49 ASL + 38 NGT + 23 luka pona
 documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
@@ -37,8 +37,10 @@ import does
 not swamp the living-documentation story: ASL's 2,730 = 16
 transcript/learner entries + 2,723 ASL-LEX 2.0 database rows
 documented-from-database (9 gloss collisions merged as candidates,
-so 2,714 new entries); every other language is learner/per-sign
-documentation. ASL-LEX credit: Sehyr et al. (2021), Caselli et al.
+so 2,714 new entries); Signuno's 3,217 = 3,211 roots documented-from-GPL-source
+(reta-lernejo/relo-signuno, GPL-2.0 carve-out, complete root
+lexicon imported 2026-12-30) + 6 derived sample forms; every
+other language is learner/per-sign documentation. ASL-LEX credit: Sehyr et al. (2021), Caselli et al.
 (2017); CC BY-NC 4.0 adopted (download page/OSF say CC BY 4.0, site
 footer/GitHub say CC BY-NC — stricter terms govern until resolved);
 reference videos © ASL-LEX.org, link-only. Every documented ASL
@@ -80,7 +82,15 @@ different mechanism and will not be faked with one-handed shapes.
   form-undocumented). Signread round-trip on 24 rendered signs:
   segmentation 24/24 after the hold/small-motion fallback fix,
   candidate recall@10 7/24 — motion energy cannot see handshape, so
-  candidates narrow, never recognise.
+  candidates narrow, never recognise. Signuno round-trip (2026-12-30,
+  24 rendered roots over the complete 3,217-entry GPL lexicon):
+  segmentation 24/24, motion-only recall@10 0/24 — constructed
+  regularity does not help when the discriminating channel is the
+  handshape letter (167 distinct pose signatures for 3,217 entries;
+  same-location roots tie exactly). With verifier-observed
+  letter+location (oracle bound, new signread
+  --observed-handshape/--observed-location): recall@1 12/24,
+  recall@5 24/24. Synthetic proof framing throughout.
 - **Palm orientation** as an encoding layer: same handshape, different
   palm facing, different sign — the rig cannot distinguish them yet.
   (Layers are added by friction, never by speculation: this one has a
