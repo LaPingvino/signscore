@@ -73,5 +73,15 @@ from a generated render lexicon derived from its documented candidate
 description — display candidate only, ambiguity kept in the dictionary,
 handshape class labels approximated onto the rig, never validated forms.
 Cannot: validated forms, NGT negation scope behaviour, classifier
-agreement-vs-root distinction, palm orientation, mouthing patterns. The openly licensed Corpus NGT is the natural first corpus to
+agreement-vs-root distinction, palm orientation, mouthing patterns.
+Four evidenced lemmas have no documented form yet — `VANDAAG` (today),
+`NACHT` (night), `GAAN` (go; `GAAN-NAAR` go-to is documented and
+distinct) and `WERKEN` (work; `MAKEN` is documented with a werken
+sense, ordinary citation form for work still open). They are recorded
+as `gap` forms in `data/concepts.json` and render only by explicit
+donor borrowing (`VANDAAG^fb:ase`), marked fallback with a warning,
+never counted as documented NGT (72) — the same discipline as the
+`#L`/`#R` borrowed alphabet fallbacks above. Bare `VANDAAG` without
+`^fb:` is still an unknown-gloss error. The openly licensed Corpus
+NGT is the natural first corpus to
 annotate against — with its CC BY-NC-SA terms travelling with any extract.

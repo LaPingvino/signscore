@@ -77,7 +77,13 @@ role-shifted dialogue, question/negation/topic scopes as brackets.
 Cannot: validated forms (every entry is a placeholder), orientation
 (absent from ASL-LEX, neutral in the rig and flagged), measured
 non-manual scope, name-sign identities, interaction tokens, classifier
-interaction, aspect beyond repetition. ASL-LEX is the proof-of-concept
+interaction, aspect beyond repetition. ASL is the largest donor in
+concept-keyed fallback (`data/concepts.json`: 49 ASL forms mapped over
+45 concepts, e.g. `TODAY` for NGT's `VANDAAG` gap via `^fb:ase`);
+borrowing renders the ASL form marked fallback and documents nothing
+in the target language. Donor ambiguity is kept, not merged:
+`EAT-1`/`EAT-2` and `LIVE-1`/`LIVE-2` are separate mapped forms.
+ASL-LEX is the proof-of-concept
 database import — labels and phonological coding with credit under
 adopted CC BY-NC 4.0; videos stay theirs. Next calibration step:
 3D-LEX / StudioGalt mocap pose comparison.

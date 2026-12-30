@@ -1,0 +1,1107 @@
+{
+  "version": 1,
+  "note": "Concept-keyed fallback mappings across ase/dse/lpsl. A form with status 'gap' has an evidenced gloss label but no documented form in that language; borrowing a donor form via explicit ^fb:<donor> opt-in is a gap/invitation, never documentation, and never changes documented counts. Multiple forms per language preserve ambiguity; no form here is signer-validated.",
+  "concepts": [
+    {
+      "id": "hello",
+      "label": "hello",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "HELLO",
+            "status": "documented",
+            "evidence": "ASL entry HELLO in lexicon/asl.json; sense/gloss: hello (Conversation-1 transcript entry, ASL-LEX candidate attached)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "HALLO",
+            "status": "documented",
+            "evidence": "NGT entry HALLO in lexicon/ngt.json; senses: hallo/hello; three candidates A/B/C, citation form open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "TOKI",
+            "status": "documented",
+            "evidence": "luka pona entry TOKI in lexicon/lukapona.json; Toki Pona core sense: talk, speak; greeting use 'toki!' (spans talk/language, not hello alone) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; greeting anchored on HALLO/HELLO English sense; TOKI is the nearest core form and spans more than greeting."
+    },
+    {
+      "id": "yes",
+      "label": "yes",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "YES",
+            "status": "documented",
+            "evidence": "ASL entry YES in lexicon/asl.json; sense/gloss: yes (transcript entry, ASL-LEX candidate)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "JA",
+            "status": "documented",
+            "evidence": "NGT entry JA in lexicon/ngt.json; senses: klopt/dat klopt/wel/ja (yes); JA-B form unread, ambiguity open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; affirmation pair JA/YES; no luka pona form listed (no core yes word), none invented."
+    },
+    {
+      "id": "no",
+      "label": "no",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "NO",
+            "status": "documented",
+            "evidence": "ASL entry NO in lexicon/asl.json; sense/gloss: no"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "NEE",
+            "status": "documented",
+            "evidence": "NGT entry NEE in lexicon/ngt.json; senses: no/not/deny (NEE-A read)"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "ALA",
+            "status": "documented",
+            "evidence": "luka pona entry ALA in lexicon/lukapona.json; Toki Pona core sense: no, not, none; negation sign in entry (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; negation word across all three; scope behaviour stays per-language."
+    },
+    {
+      "id": "what",
+      "label": "what",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WHAT",
+            "status": "documented",
+            "evidence": "ASL entry WHAT in lexicon/asl.json; sense/gloss: what (transcript entry)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WAT",
+            "status": "documented",
+            "evidence": "NGT entry WAT in lexicon/ngt.json; senses: wat/what (WAT-B read)"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "SEME",
+            "status": "documented",
+            "evidence": "luka pona entry SEME in lexicon/lukapona.json; Toki Pona core sense: what, which; wh-question word, clause-final in entry grammar (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; wh-word; SEME spans what/which."
+    },
+    {
+      "id": "where",
+      "label": "where",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WHERE",
+            "status": "documented",
+            "evidence": "ASL entry WHERE in lexicon/asl.json; sense/gloss: where"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WAAR",
+            "status": "documented",
+            "evidence": "NGT entry WAAR in lexicon/ngt.json; senses: waar/where (WAAR-A read); open sense split noted in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; wh-word; no single core luka pona form (ma seme is a phrase), none listed."
+    },
+    {
+      "id": "who",
+      "label": "who",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WHO",
+            "status": "documented",
+            "evidence": "ASL entry WHO in lexicon/asl.json; sense/gloss: who (Signbank WHObent)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WIE",
+            "status": "documented",
+            "evidence": "NGT entry WIE in lexicon/ngt.json; senses: wie/who; candidates WIE-C and a second form, split open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; wh-word; no single core luka pona form (jan seme is a phrase), none listed."
+    },
+    {
+      "id": "how",
+      "label": "how",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "HOW",
+            "status": "documented",
+            "evidence": "ASL entry HOW in lexicon/asl.json; sense/gloss: how (transcript entry, ASL-LEX candidate)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "HOE",
+            "status": "documented",
+            "evidence": "NGT entry HOE in lexicon/ngt.json; senses: hoe/how (HOE-C read)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; wh-word; no single core luka pona form (nasin seme is a phrase), none listed."
+    },
+    {
+      "id": "name",
+      "label": "name",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "NAME",
+            "status": "documented",
+            "evidence": "ASL entry NAME in lexicon/asl.json; sense/gloss: name (transcript entry, ASL-LEX candidate)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "NAAM",
+            "status": "documented",
+            "evidence": "NGT entry NAAM in lexicon/ngt.json; senses: naam/heten (name/be called); nine variants A-I, citation form open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "NIMI",
+            "status": "documented",
+            "evidence": "luka pona entry NIMI in lexicon/lukapona.json; Toki Pona core sense: name, word (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; introductions word; NAAM variant field preserved in entry, one lemma listed here."
+    },
+    {
+      "id": "pointing",
+      "label": "pointing",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "POINT",
+            "status": "documented",
+            "evidence": "ASL entry POINT in lexicon/asl.json; sense/gloss: point (noun)"
+          },
+          {
+            "gloss": "POINT-INDEX",
+            "status": "documented",
+            "evidence": "ASL entry POINT-INDEX in lexicon/asl.json; sense/gloss: point (verb, index pointing)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "PT",
+            "status": "documented",
+            "evidence": "NGT entry PT in lexicon/ngt.json; senses: pointing/pronominal reference lemma PT; chest point ik/mij/mijn, variable point jij/hij/zij; no separate IK/JIJ lemmas"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "NI",
+            "status": "documented",
+            "evidence": "luka pona entry NI in lexicon/lukapona.json; Toki Pona core sense: this, that; the pointing/index sign, binds loci NI(a)/NI(b) in entry (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; person reference is pointing in NGT (PT) and luka pona (NI); ASL noun/verb pair kept as two forms, ambiguity preserved."
+    },
+    {
+      "id": "today",
+      "label": "today",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "TODAY",
+            "status": "documented",
+            "evidence": "ASL entry TODAY in lexicon/asl.json; sense/gloss: today"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "VANDAAG",
+            "status": "gap",
+            "evidence": "learner log/NGT page: VANDAAG lemma exists (production lemma search returns English TODAY / Dutch VANDAAG; only a dev-server page surfaced, not used as form evidence), no public production page reached; form undocumented. DAG (day) is documented and distinct."
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; gap concept: VANDAAG label evidenced, form undocumented; donor borrowing is an invitation to document it, never documentation."
+    },
+    {
+      "id": "night",
+      "label": "night",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "NIGHT",
+            "status": "documented",
+            "evidence": "ASL entry NIGHT in lexicon/asl.json; sense/gloss: night"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "NACHT",
+            "status": "gap",
+            "evidence": "learner log: NACHT page not reached on production in repeated runs; form undocumented. AVOND (evening, senses incl. donker/dark) is documented and distinct; donker-vs-NACHT boundary open in AVOND entry."
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "PIMEJA",
+            "status": "documented",
+            "evidence": "luka pona entry PIMEJA in lexicon/lukapona.json; Toki Pona core sense: dark, night, black (spans dark/black, not night alone) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; gap concept: NACHT label evidenced in learner log queue, form undocumented."
+    },
+    {
+      "id": "morning",
+      "label": "morning",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "MORNING",
+            "status": "documented",
+            "evidence": "ASL entry MORNING in lexicon/asl.json; sense/gloss: morning"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "OCHTEND",
+            "status": "documented",
+            "evidence": "NGT entry OCHTEND in lexicon/ngt.json; senses: ochtend/morning; candidates A/B/C, D not public, citation form open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; morning sense of Dutch morgen is OCHTEND; MORGEN is tomorrow only."
+    },
+    {
+      "id": "evening",
+      "label": "evening",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "EVENING",
+            "status": "documented",
+            "evidence": "ASL entry EVENING in lexicon/asl.json; sense/gloss: evening (entry's Signbank id is NIGHT; evening/night boundary as recorded, not resolved here)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "AVOND",
+            "status": "documented",
+            "evidence": "NGT entry AVOND in lexicon/ngt.json; senses: avond/evening incl. donker sense; only AVOND-A read, B unread"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; evening pair; ASL EVENING/NIGHT overlap flagged in evidence, NACHT gap stays separate."
+    },
+    {
+      "id": "day",
+      "label": "day",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "DAY",
+            "status": "documented",
+            "evidence": "ASL entry DAY in lexicon/asl.json; sense/gloss: day"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "DAG",
+            "status": "documented",
+            "evidence": "NGT entry DAG in lexicon/ngt.json; senses: dag/day (DAG-A read, no variants listed)"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "SUNO",
+            "status": "documented",
+            "evidence": "luka pona entry SUNO in lexicon/lukapona.json; Toki Pona core sense: sun, day (spans sun/day) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; day unit; DAG is not VANDAAG (today), SUNO spans sun."
+    },
+    {
+      "id": "now",
+      "label": "now",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "NOW",
+            "status": "documented",
+            "evidence": "ASL entry NOW in lexicon/asl.json; sense/gloss: now"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "NU",
+            "status": "documented",
+            "evidence": "NGT entry NU in lexicon/ngt.json; senses: nu/now; A (also hier/here) vs B initialised, citation form open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; time word; no single core luka pona form (tenpo ni is a phrase), none listed."
+    },
+    {
+      "id": "tomorrow",
+      "label": "tomorrow",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "TOMORROW",
+            "status": "documented",
+            "evidence": "ASL entry TOMORROW in lexicon/asl.json; sense/gloss: tomorrow"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "MORGEN",
+            "status": "documented",
+            "evidence": "NGT entry MORGEN in lexicon/ngt.json; senses: morgen/tomorrow only in every variant read (A/B/C/F, D unread); morning is OCHTEND"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; tomorrow pair; Dutch morgen polysemy explicitly not carried over."
+    },
+    {
+      "id": "yesterday",
+      "label": "yesterday",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "YESTERDAY",
+            "status": "documented",
+            "evidence": "ASL entry YESTERDAY in lexicon/asl.json; sense/gloss: yesterday"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "GISTEREN",
+            "status": "documented",
+            "evidence": "NGT entry GISTEREN in lexicon/ngt.json; senses: gisteren/yesterday; form identical to ACHTER-A (behind), mutual homonyms in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; yesterday pair; no single core luka pona form, none listed."
+    },
+    {
+      "id": "week",
+      "label": "week",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WEEK",
+            "status": "documented",
+            "evidence": "ASL entry WEEK in lexicon/asl.json; sense/gloss: week"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WEEK",
+            "status": "documented",
+            "evidence": "NGT entry WEEK in lexicon/ngt.json; senses: week; corpus example twee weken in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; calendar unit; same gloss label, different languages/forms."
+    },
+    {
+      "id": "weekend",
+      "label": "weekend",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WEEKEND-2",
+            "status": "documented",
+            "evidence": "ASL entry WEEKEND-2 in lexicon/asl.json; sense/gloss: weekend (only the -2 entry exists in our ASL lexicon; no plain WEEKEND)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WEEKEND",
+            "status": "documented",
+            "evidence": "NGT entry WEEKEND in lexicon/ngt.json; senses: weekend; A blend of ZATERDAG+ZONDAG-A handshapes vs B, citation form open"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; weekend pair; ASL -2 suffix preserved, not normalised away."
+    },
+    {
+      "id": "month",
+      "label": "month",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "MONTH",
+            "status": "documented",
+            "evidence": "ASL entry MONTH in lexicon/asl.json; sense/gloss: month"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "MAAND",
+            "status": "documented",
+            "evidence": "NGT entry MAAND in lexicon/ngt.json; senses: maand/month; variants A-D read, A also tijd/overdag, citation form open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "MUN",
+            "status": "documented",
+            "evidence": "luka pona entry MUN in lexicon/lukapona.json; Toki Pona core sense: moon, month (spans moon/month) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; calendar unit; MUN spans moon."
+    },
+    {
+      "id": "year",
+      "label": "year",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "YEAR",
+            "status": "documented",
+            "evidence": "ASL entry YEAR in lexicon/asl.json; sense/gloss: year"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "JAAR",
+            "status": "documented",
+            "evidence": "NGT entry JAAR in lexicon/ngt.json; senses: jaar/year; variants B-E read, citation form open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; calendar unit; no single core luka pona form, none listed."
+    },
+    {
+      "id": "monday",
+      "label": "Monday",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "MONDAY",
+            "status": "documented",
+            "evidence": "ASL entry MONDAY in lexicon/asl.json; sense/gloss: Monday"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "MAANDAG",
+            "status": "documented",
+            "evidence": "NGT entry MAANDAG in lexicon/ngt.json; senses: maandag/Monday (also maart/March sense); only MAANDAG-B read"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; first weekday documented in NGT; Monday/March ambiguity in entry."
+    },
+    {
+      "id": "eat",
+      "label": "eat",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "EAT-1",
+            "status": "documented",
+            "evidence": "ASL entry EAT-1 in lexicon/asl.json; sense/gloss: eat (Signbank EAT)"
+          },
+          {
+            "gloss": "EAT-2",
+            "status": "documented",
+            "evidence": "ASL entry EAT-2 in lexicon/asl.json; sense/gloss: eat (Signbank EAT); EAT-1/EAT-2 distinction not stated in our entries, ambiguity kept"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "ETEN",
+            "status": "documented",
+            "evidence": "NGT entry ETEN in lexicon/ngt.json; senses: eten/eat, also food noun in corpus example; two candidates A/B, split open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "MOKU",
+            "status": "documented",
+            "evidence": "luka pona entry MOKU in lexicon/lukapona.json; Toki Pona core sense: eat, drink, consume (spans eat/drink) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; ASL EAT-1/EAT-2 both listed; renderer must not silently merge."
+    },
+    {
+      "id": "drink",
+      "label": "drink",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "DRINK",
+            "status": "documented",
+            "evidence": "ASL entry DRINK in lexicon/asl.json; sense/gloss: drink (noun in entry's lexical class)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "DRINKEN",
+            "status": "documented",
+            "evidence": "NGT entry DRINKEN in lexicon/ngt.json; senses: drinken/slok/teug (drink); DRINKEN-A plain sense, B-F beverage-specific splits in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; drink pair; MOKU spans eat/drink and is listed under eat only, not duplicated here."
+    },
+    {
+      "id": "go",
+      "label": "go",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "GO",
+            "status": "documented",
+            "evidence": "ASL entry GO in lexicon/asl.json; sense/gloss: go (Signbank GOix)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "GAAN",
+            "status": "gap",
+            "evidence": "learner log/GAAN-NAAR entry: production search for GAAN returned matches but no public exact GAAN, GAAN-A or GAAN-B lemma; plain go form undocumented. GAAN-NAAR (go-to) is documented and distinct, see go-to concept."
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "TAWA",
+            "status": "documented",
+            "evidence": "luka pona entry TAWA in lexicon/lukapona.json; Toki Pona core sense: go to, move, travel; directional between loci in entry (spans go/go-to) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; gap concept: GAAN label evidenced, plain form undocumented; GAAN-NAAR must not be passed off as plain go."
+    },
+    {
+      "id": "go-to",
+      "label": "go to",
+      "forms": {
+        "dse": [
+          {
+            "gloss": "GAAN-NAAR",
+            "status": "documented",
+            "evidence": "NGT entry GAAN-NAAR in lexicon/ngt.json; senses: gaan-naar/go-to, directional form; school-going corpus examples in entry; not a plain intransitive go citation form"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "TAWA",
+            "status": "documented",
+            "evidence": "luka pona entry TAWA in lexicon/lukapona.json; Toki Pona core sense: go to, move; directional between loci in entry (same form as under go: spans both) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; directional go-to, distinct from plain go gap; no ASL GO-TO entry in our lexicon, none invented."
+    },
+    {
+      "id": "come",
+      "label": "come",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "COME",
+            "status": "documented",
+            "evidence": "ASL entry COME in lexicon/asl.json; sense/gloss: come"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "KOMEN",
+            "status": "documented",
+            "evidence": "NGT entry KOMEN in lexicon/ngt.json; senses: komen/aankomen (come/arrive); five variants A-E, citation form open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; come pair; luka pona dictionary row tawa/kama is merged under TAWA with no KAMA gloss entry, so no lpsl form listed."
+    },
+    {
+      "id": "leave",
+      "label": "leave",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "LEAVE",
+            "status": "documented",
+            "evidence": "ASL entry LEAVE in lexicon/asl.json; sense/gloss: leave"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WEGGAAN",
+            "status": "documented",
+            "evidence": "NGT entry WEGGAAN in lexicon/ngt.json; senses: weggaan/leave, also social go-out sense; variants A/B, split open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; leave pair, continuing the GAAN gap family (WEGGAAN documented, plain GAAN not)."
+    },
+    {
+      "id": "give",
+      "label": "give",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "GIVE",
+            "status": "documented",
+            "evidence": "ASL entry GIVE in lexicon/asl.json; sense/gloss: give; directional verb, travels between loci"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "GEVEN",
+            "status": "documented",
+            "evidence": "NGT entry GEVEN in lexicon/ngt.json; senses: geven/give; variants A-D, B also alstublieft sense, citation form open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "PANA",
+            "status": "documented",
+            "evidence": "luka pona entry PANA in lexicon/lukapona.json; Toki Pona core sense: give, send; directional giver-to-recipient in entry (dictionary row pana/lanpan) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; agreeing/directional verb in all three; loci behaviour stays per-language."
+    },
+    {
+      "id": "take",
+      "label": "take",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "TAKE",
+            "status": "documented",
+            "evidence": "ASL entry TAKE in lexicon/asl.json; sense/gloss: take"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "PAKKEN",
+            "status": "documented",
+            "evidence": "NGT entry PAKKEN in lexicon/ngt.json; senses: pakken/nemen (take/grab; PAKKEN-B read, no plain NEMEN lemma surfaced)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; take pair; no separate luka pona LANPAN gloss entry in our lexicon, none listed."
+    },
+    {
+      "id": "have",
+      "label": "have",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "HAVE",
+            "status": "documented",
+            "evidence": "ASL entry HAVE in lexicon/asl.json; sense/gloss: have"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "HEBBEN",
+            "status": "documented",
+            "evidence": "NGT entry HEBBEN in lexicon/ngt.json; senses: hebben/have; four candidates A-D, C also houden and I'll-handle-it senses, split open"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "JO",
+            "status": "documented",
+            "evidence": "luka pona entry JO in lexicon/lukapona.json; Toki Pona core sense: have, hold, contain (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; possession verb across all three."
+    },
+    {
+      "id": "can",
+      "label": "can",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "CAN",
+            "status": "documented",
+            "evidence": "ASL entry CAN in lexicon/asl.json; sense/gloss: can"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "KUNNEN",
+            "status": "documented",
+            "evidence": "NGT entry KUNNEN in lexicon/ngt.json; senses: kunnen/kan (can), also moeilijk sense on KUNNEN-E, only variant read on production"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "KEN",
+            "status": "documented",
+            "evidence": "luka pona entry KEN in lexicon/lukapona.json; Toki Pona core sense: can, be able to, know how (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; modal ability across all three."
+    },
+    {
+      "id": "must",
+      "label": "must",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "MUST",
+            "status": "documented",
+            "evidence": "ASL entry MUST in lexicon/asl.json; sense/gloss: must"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "MOETEN",
+            "status": "documented",
+            "evidence": "NGT entry MOETEN in lexicon/ngt.json; senses: moeten/verplicht (must/have to); variants A/B, A also zullen sense, split open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "WILE",
+            "status": "documented",
+            "evidence": "luka pona entry WILE in lexicon/lukapona.json; Toki Pona core sense: want, need, must (spans want/need/must; same form as under want) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; modal obligation; WILE spans want and must, listed under both."
+    },
+    {
+      "id": "want",
+      "label": "want",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WANT",
+            "status": "documented",
+            "evidence": "ASL entry WANT in lexicon/asl.json; sense/gloss: want"
+          },
+          {
+            "gloss": "WANT-2",
+            "status": "documented",
+            "evidence": "ASL entry WANT-2 in lexicon/asl.json; sense/gloss: want; WANT/WANT-2 distinction not stated in our entries, ambiguity kept"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WILLEN",
+            "status": "documented",
+            "evidence": "NGT entry WILLEN in lexicon/ngt.json; senses: willen/graag/liever (want/gladly/rather), also vinden/opinion sense; only WILLEN-B read"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "WILE",
+            "status": "documented",
+            "evidence": "luka pona entry WILE in lexicon/lukapona.json; Toki Pona core sense: want, need, must (spans want/need/must; same form as under must) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; modal desire; ASL pair and WILE span preserved."
+    },
+    {
+      "id": "learn",
+      "label": "learn",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "LEARN",
+            "status": "documented",
+            "evidence": "ASL entry LEARN in lexicon/asl.json; sense/gloss: learn"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "LEREN",
+            "status": "documented",
+            "evidence": "NGT entry LEREN in lexicon/ngt.json; senses: leren/learn; A senses span learn/teach/study/school, B narrower, split open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; learn pair; SONA (know) is listed under know, not stretched to learn here."
+    },
+    {
+      "id": "see",
+      "label": "see",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "SEE",
+            "status": "documented",
+            "evidence": "ASL entry SEE in lexicon/asl.json; sense/gloss: see"
+          },
+          {
+            "gloss": "WATCH",
+            "status": "documented",
+            "evidence": "ASL entry WATCH in lexicon/asl.json; sense/gloss: watch (kept distinct from SEE in ASL)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "ZIEN",
+            "status": "documented",
+            "evidence": "NGT entry ZIEN in lexicon/ngt.json; senses: zien/kijken (see/watch); both pages list both senses, repetition split is learner observation only in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "LUKIN",
+            "status": "documented",
+            "evidence": "luka pona entry LUKIN in lexicon/lukapona.json; Toki Pona core sense: see, look, watch (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; ZIEN spans see/watch where ASL splits SEE/WATCH; both ASL forms listed, ambiguity preserved."
+    },
+    {
+      "id": "live",
+      "label": "live (reside)",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "LIVE-1",
+            "status": "documented",
+            "evidence": "ASL entry LIVE-1 in lexicon/asl.json; sense/gloss: live (Signbank LIVEl)"
+          },
+          {
+            "gloss": "LIVE-2",
+            "status": "documented",
+            "evidence": "ASL entry LIVE-2 in lexicon/asl.json; sense/gloss: live (Signbank LIVE); LIVE-1/LIVE-2 distinction not stated in our entries, ambiguity kept"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WONEN",
+            "status": "documented",
+            "evidence": "NGT entry WONEN in lexicon/ngt.json; senses: wonen/live-in, single sense wonen; candidates A/C, citation form open in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; reside sense anchored on WONEN's single sense; ASL pair kept."
+    },
+    {
+      "id": "make",
+      "label": "make",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "MAKE",
+            "status": "documented",
+            "evidence": "ASL entry MAKE in lexicon/asl.json; sense/gloss: make (Signbank MAKEstr)"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "MAKEN",
+            "status": "documented",
+            "evidence": "NGT entry MAKEN in lexicon/ngt.json; senses: maken/make, senses also werken/doen/gedaan; see work concept for the werken gap"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "PALI",
+            "status": "documented",
+            "evidence": "luka pona entry PALI in lexicon/lukapona.json; Toki Pona core sense: do, work, make, build (spans do/work/make; same form as under work) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; make/do verb; MAKEN and PALI both span into work, listed there too."
+    },
+    {
+      "id": "work",
+      "label": "work",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WORK",
+            "status": "documented",
+            "evidence": "ASL entry WORK in lexicon/asl.json; sense/gloss: work"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "WERKEN",
+            "status": "gap",
+            "evidence": "learner log: no separate public WERKEN lemma found in repeated runs (only compound MEEWERKEN naming WORK-A); WERKEN form undocumented."
+          },
+          {
+            "gloss": "MAKEN",
+            "status": "documented",
+            "evidence": "NGT entry MAKEN in lexicon/ngt.json; senses: maken, sense list explicitly includes werken and doen: documented candidate for work/do, but whether it is the ordinary citation form for werken (job/work) is open in entry"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "PALI",
+            "status": "documented",
+            "evidence": "luka pona entry PALI in lexicon/lukapona.json; Toki Pona core sense: do, work, make (spans do/work/make; same form as under make) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; gap concept with a documented candidate: WERKEN label evidenced but undocumented, MAKEN documented with werken sense; the two must not be conflated."
+    },
+    {
+      "id": "alphabet",
+      "label": "alphabet",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "ALPHABET",
+            "status": "documented",
+            "evidence": "ASL entry ALPHABET in lexicon/asl.json; sense/gloss: alphabet"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "ALFABET",
+            "status": "documented",
+            "evidence": "NGT entry ALFABET in lexicon/ngt.json; senses: alfabet/handalfabet/vingerspellen (alphabet/manual alphabet/fingerspell); annotated '#A + FINGERSPELL' compound in entry"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; alphabet pair; ALFABET senses reach into fingerspell."
+    },
+    {
+      "id": "fingerspell",
+      "label": "fingerspell",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "FINGERSPELL",
+            "status": "documented",
+            "evidence": "ASL entry FINGERSPELL in lexicon/asl.json; sense/gloss: fingerspell"
+          }
+        ],
+        "dse": [
+          {
+            "gloss": "VINGERSPELLEN",
+            "status": "documented",
+            "evidence": "NGT entry VINGERSPELLEN in lexicon/ngt.json; senses: vingerspellen/alfabet/handalfabet/alfabetiseren (fingerspell/alphabet)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; fingerspelling verb; alphabet senses overlap in NGT entries."
+    },
+    {
+      "id": "good",
+      "label": "good",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "GOOD",
+            "status": "documented",
+            "evidence": "ASL entry GOOD in lexicon/asl.json; sense/gloss: good (transcript entry, ASL-LEX candidate)"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "PONA",
+            "status": "documented",
+            "evidence": "luka pona entry PONA in lexicon/lukapona.json; Toki Pona core sense: good, simple, friendly (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; common adjective; no dse label evidenced in our entries, none invented."
+    },
+    {
+      "id": "know",
+      "label": "know",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "KNOW",
+            "status": "documented",
+            "evidence": "ASL entry KNOW in lexicon/asl.json; sense/gloss: know"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "SONA",
+            "status": "documented",
+            "evidence": "luka pona entry SONA in lexicon/lukapona.json; Toki Pona core sense: know, knowledge (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; common verb; no dse label evidenced in our entries, none invented."
+    },
+    {
+      "id": "sleep",
+      "label": "sleep",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "SLEEP",
+            "status": "documented",
+            "evidence": "ASL entry SLEEP in lexicon/asl.json; sense/gloss: sleep"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "LAPE",
+            "status": "documented",
+            "evidence": "luka pona entry LAPE in lexicon/lukapona.json; Toki Pona core sense: sleep, rest (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; common verb; no dse label evidenced in our entries, none invented."
+    },
+    {
+      "id": "water",
+      "label": "water",
+      "forms": {
+        "ase": [
+          {
+            "gloss": "WATER",
+            "status": "documented",
+            "evidence": "ASL entry WATER in lexicon/asl.json; sense/gloss: water"
+          }
+        ],
+        "lpsl": [
+          {
+            "gloss": "TELO",
+            "status": "documented",
+            "evidence": "luka pona entry TELO in lexicon/lukapona.json; Toki Pona core sense: water, liquid (spans water/liquid; also a classifier handshape name in entry) (standard core gloss meaning; form as documented in the entry)"
+          }
+        ]
+      },
+      "provenance": "mapping seeded from English senses in documented entries; common noun; no dse label evidenced in our entries, none invented."
+    }
+  ]
+}

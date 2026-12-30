@@ -37,4 +37,13 @@ bulk-importing labels into this repository, and no signer has authored
 entries yet. An empty lexicon that says why is worth more than a full one
 that cannot say where it came from.
 
+`data/concepts.json` is not a lexicon: it maps concepts across
+`ase`/`dse`/`lpsl` for explicit `^fb:<donor-code>` fallback borrowing
+(see `docs/format.md`). Its `gap` glosses (currently NGT `VANDAAG`,
+`NACHT`, `GAAN`, `WERKEN`) are evidenced labels with no entry here —
+that absence is the point, and the validator rejects a gap gloss that
+exists in a dictionary (documenting it forces a status change) just as
+it rejects a documented gloss that does not. Fallback availability
+never adds to the documented counts above.
+
 Check the data with `python3 tools/validate.py` from the repository root.

@@ -17,13 +17,32 @@ Checks, each of which must fail on broken data (see --self-test):
 - corpus/*.json records (except _template.json): name a registered
   collection and known language, state transcription_status and gaps,
   and video_redistributed:true only under a reuse-with-credit collection.
+- data/concepts.json: concept-keyed fallback mappings (ase/dse/lpsl);
+  documented glosses exist in that language's dictionary, gap glosses
+  do not (documenting a gap forces a status change), ids unique, every
+  form evidenced, provenance present. Checker lives in
+  tools/gen-concepts.py and is imported here, not duplicated.
 
 Usage: python3 tools/validate.py [--self-test] [repo-root]
 """
 import copy
+import importlib.machinery
+import importlib.util
 import json
 import pathlib
 import sys
+
+
+def _load_gen_concepts():
+    path = pathlib.Path(__file__).resolve().parent / "gen-concepts.py"
+    loader = importlib.machinery.SourceFileLoader("gen_concepts", str(path))
+    spec = importlib.util.spec_from_loader(loader.name, loader)
+    module = importlib.util.module_from_spec(spec)
+    loader.exec_module(module)
+    return module
+
+
+gen_concepts = _load_gen_concepts()
 
 
 def load(root, rel):
@@ -168,6 +187,8 @@ def validate(root):
             errors.append(f"languages/{page}.md missing")
     coll_errors, collections = check_collections(load(root, "data/collections.json"), codes)
     errors += coll_errors
+    errors += gen_concepts.check_concepts(load(root, "data/concepts.json"),
+                                          gen_concepts.load_lexica(root))
     for path in sorted((root / "corpus").glob("*.json")):
         if path.name == "_template.json":
             continue
@@ -235,6 +256,23 @@ def self_test(root):
     mutated(lambda d: d.update(gloss_line=None), record,
             lambda d: check_corpus_record("r.json", d, codes, collections),
             "transcribed record without gloss line rejected")
+    concepts = load(root, "data/concepts.json")
+    lexica = gen_concepts.load_lexica(root)
+    check = lambda d: gen_concepts.check_concepts(d, lexica)
+    mutated(lambda d: d["concepts"][0]["forms"]["ase"][0].update(
+                gloss="NO-SUCH-GLOSS"), concepts, check,
+            "concept documented gloss missing from dictionary rejected")
+    gap_lexica = {lang: set(glosses) for lang, glosses in lexica.items()}
+    gap_lexica["dse"].add("VANDAAG")  # simulate documenting the gap
+    cases.append(("concept gap gloss present in dictionary rejected",
+                  bool(gen_concepts.check_concepts(concepts, gap_lexica))))
+    mutated(lambda d: d["concepts"][1].update(id=d["concepts"][0]["id"]),
+            concepts, check, "duplicate concept id rejected")
+    mutated(lambda d: d["concepts"][0]["forms"]["ase"][0].pop("evidence"),
+            concepts, check, "concept form without evidence rejected")
+    mutated(lambda d: d["concepts"][0]["forms"].update(
+                zzz=d["concepts"][0]["forms"].pop("ase")),
+            concepts, check, "concept unknown language code rejected")
     failed = [label for label, caught in cases if not caught]
     for label, caught in cases:
         print(f"  {'ok' if caught else 'FAIL'}: {label}")
@@ -252,7 +290,7 @@ def main(argv):
         for e in errors:
             print(f"  {e}")
         return 1
-    print("data valid: sources, languages, lexicon, language pages, collections, corpus")
+    print("data valid: sources, languages, lexicon, language pages, collections, corpus, concepts")
     if "--self-test" in argv:
         print("self-test (each mutation must be rejected):")
         failed = self_test(root)

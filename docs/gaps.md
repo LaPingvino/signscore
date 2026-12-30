@@ -155,6 +155,28 @@ exact re-annotation cost the format promises to avoid.
 to non-manual tiers, round-trip tested on an openly licensed corpus
 extract (Corpus LSFB or Corpus NGT, both CC BY-NC-SA).
 
+## 11. Concept fallback borrows forms; it does not close gaps
+
+`data/concepts.json` maps 45 concepts across ASL (`ase`), NGT (`dse`)
+and luka pona (`lpsl`) so a known gap gloss can borrow a donor
+language's documented form — but only when the writer opts in per token
+with `^fb:<donor-code>` (e.g. NGT `VANDAAG^fb:ase` borrows ASL
+`TODAY`). Without the marker, unknown glosses still error; with it, the
+rendered form is the donor's, marked fallback, and documented counts
+(ASL 2,730, NGT 72, luka pona 143, total 2,970) do not move. The four
+current gaps are all NGT: `VANDAAG` (today; `DAG` day is distinct),
+`NACHT` (night; `AVOND` evening is distinct), `GAAN` (go; `GAAN-NAAR`
+go-to is distinct) and `WERKEN` (work; `MAKEN` is documented with a
+werken sense but is not thereby the documented citation form for
+work). Donor ambiguity is preserved in the mapping (ASL `EAT-1`/`EAT-2`,
+`LIVE-1`/`LIVE-2`) rather than silently resolved.
+*Evidence:* learner-log lemma searches (production pages not reached;
+dev-server pages not used as form evidence) and entry sense lists.
+*Closes with:* signer-authored or publicly sourced forms for the four
+gap lemmas; documenting one forces its concept status from `gap` to
+`documented` (validator-enforced). Until then fallback availability
+must never be reported as documentation.
+
 ## Smaller known gaps
 
 - Depth in the rig is a normalised schematic axis, not measured signing

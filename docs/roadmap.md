@@ -25,7 +25,15 @@ Completeness per language, counted from `lexicon/*.json` on
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
 
 Totals: **2,970 documented entries, 0 signer-validated, 2 deliberately
-empty lexica.** Counts split by provenance, so a database import does
+empty lexica.** Concept-keyed fallback (`data/concepts.json`, 45
+concepts over `ase`/`dse`/`lpsl`: 49 ASL + 38 NGT + 23 luka pona
+documented forms mapped, plus 4 NGT gap forms — `VANDAAG`, `NACHT`,
+`GAAN`, `WERKEN`) does not change any count above: borrowing a donor
+form via explicit `^fb:<donor-code>` opt-in is a gap/invitation, never
+documentation (see `format.md`). Fallback availability is reported
+separately from documented entries, so a renderable-by-borrowing gap
+still counts as missing. Counts split by provenance, so a database
+import does
 not swamp the living-documentation story: ASL's 2,730 = 16
 transcript/learner entries + 2,723 ASL-LEX 2.0 database rows
 documented-from-database (9 gloss collisions merged as candidates,
@@ -67,6 +75,14 @@ different mechanism and will not be faked with one-handed shapes.
   palm facing, different sign — the rig cannot distinguish them yet.
   (Layers are added by friction, never by speculation: this one has a
   concrete failure behind it, as handshapes did before it.)
+- **The four NGT concept gaps** (`VANDAAG`, `NACHT`, `GAAN`, `WERKEN`):
+  evidenced labels with no public production form reached. Each is
+  renderable only by explicit donor borrowing (`^fb:ase` etc.) until a
+  signer or a public source documents the real form, at which point the
+  concept status flips from `gap` to `documented` — the validator
+  enforces the flip. `GAAN-NAAR` (go-to), `DAG` (day), `AVOND`
+  (evening) and `MAKEN` (make, werken sense) are documented neighbours,
+  not substitutes.
 - **An interaction-token type** for non-lexical moves — the
   shoulder-tap and handshake in the ASL Conversation-1 transcript have
   no token yet (`gaps.md` §3).

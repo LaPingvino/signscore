@@ -35,7 +35,7 @@ Disambiguation (three different things get confused):
 | Core stays the same | This pack adapts |
 |---|---|
 | Elevated-gloss line, loci as bound variables, scopes, `\|` pauses, `++` repetition | Pointing gloss is **NI**, not IX — NI is the language's own index sign |
-| Unknown gloss = error; lexicon-backed forms only | Gloss labels are Toki Pona words; `NI-1`/`NI-2` locus suffixes in community gloss are written `NI(a)`/`NI(b)` |
+| Unknown gloss = error; lexicon-backed forms only (sole exception: explicit `^fb:<donor>` concept fallback, marked, never documentation) | Gloss labels are Toki Pona words; `NI-1`/`NI-2` locus suffixes in community gloss are written `NI(a)`/`NI(b)` |
 | `[? …]` scope exists in every pack | Its nonmanuals are **overridden**: documented yes/no marking is a confused expression / head tilted to the side — brow **furrow** + head tilt, not the brow-raise default |
 | Classifier glosses `CL:…` | The classifier inventory is the language's own nine handshapes (below) |
 | Fingerspelling `FS-…` | 14-letter alphabet; charset rejects every other letter |
@@ -90,3 +90,13 @@ KU and PU (fingerspelled only).
   showcase entries preserved). JELO/SELI/SOKO/KU/PU have no documented form and carry
   flagged neutral placeholder poses.
 - No luka pona signer has validated any entry here (`validated: false` throughout, on purpose).
+
+Concept-keyed fallback (`data/concepts.json`) maps 23 luka pona forms
+over the shared 45 concepts, listed only where the gloss meaning is
+standard Toki Pona core vocabulary (stated per form). Several core
+words span two concepts and are listed under both, ambiguity kept:
+`TAWA` (go / go-to), `PALI` (make / work), `WILE` (want / must);
+`PIMEJA` (dark/night/black) is the donor for NGT's `NACHT` gap.
+Borrowing (`NACHT^fb:lpsl`) renders the luka pona form marked
+fallback; it documents nothing in NGT, and luka pona's own count
+stays 143 documented, 0 signer-validated.

@@ -56,7 +56,10 @@ only thing that grows it.
    decorations.
 3. **Checkable structure.** Loci are bound variables, scopes must close,
    unknown glosses and unknown scopes are errors. The renderer refuses to
-   invent a form.
+   invent a form. The one exception is explicit and opt-in: a known gap
+   gloss may borrow a donor language's documented form for the same
+   concept, written `^fb:<donor-code>` (see *Concept-keyed fallback*);
+   without that marker, unknown is still an error.
 4. **Three density levels, same text.** Plain gloss (markers hidden;
    stripping markers must always yield valid gloss) · gloss + grammar
    markers (the default reading form) · full form (complete SignWriting
@@ -117,6 +120,11 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
   (BSL fingerspelling is two-handed, so `FS-…` rejects `lh:`/`rh:` there.)
 - Movement markers: `^arc ^circle ^straight ^fast ^slow ^big ^small
   ^toward ^away`. Toward/away is depth movement in signing space.
+- Concept fallback: `VANDAAG^fb:ase` — in an NGT (`dse`) line, the
+  target gloss `VANDAAG` is a known gap (evidenced lemma, no documented
+  form) and `^fb:ase` explicitly opts in to borrowing the ASL (`ase`)
+  documented form for the same concept (`TODAY`, via
+  `data/concepts.json`). See *Concept-keyed fallback* below.
 - Handshape override: `^hs:<value>` — a preset name (`^hs:v`,
   `^hs:pinch`) or a manual-alphabet letter in the utterance's language
   (`^hs:a`). Overrides the lexicon entry's handshape for that token;
@@ -140,6 +148,7 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
 | Prosody/aspect | repetition, hold, tempo, emphasis | `WALK++`, `BOOK~` |
 | Two hands | buoy + dominant hand, independence | `lh:HOLD ‖ …` |
 | Handshape override | initialized sign / name-sign handshape, per gloss | `NAME-SIGN^hs:v` |
+| Concept fallback | borrowed donor form for a known gap gloss, opt-in only | `VANDAAG^fb:ase` |
 | Form deviation | variant, changed handshape/location only | `BOOK.2` (rare) |
 
 Marker *semantics* are per-language. The inventory above is a starting set;
@@ -194,6 +203,56 @@ must not pretend otherwise.
 is a separate pose field today (0–360°), and the interaction — a spec
 read at the wrong palm facing is a different sign — is a real gap, not
 a solved one. See `gaps.md`.
+
+## Concept-keyed fallback: borrowing across languages, never documenting
+
+Some gloss labels are evidenced but their forms are not: NGT `VANDAAG`
+(today) is a lemma in the production search, yet no public production
+page for its form was reached, so `lexicon/ngt.json` has no `VANDAAG`
+entry and must not gain an invented one. `data/concepts.json` (generated
+by `tools/gen-concepts.py` from a curated table; 45 concepts over the
+engine codes `ase`/`dse`/`lpsl`) links such gaps to documented forms for
+the same concept in other languages, each form carrying its evidence and
+a status of `documented` or `gap`. Multiple forms per language preserve
+ambiguity (ASL `EAT-1`/`EAT-2`, `LIVE-1`/`LIVE-2`; NGT variant fields
+stay in the entries).
+
+The borrowing is written explicitly, per token, and is opt-in only:
+
+```text
+# lang: dse
+HALLO VANDAAG^fb:ase
+```
+
+`^fb:<donor-code>` names the donor language by engine code. The rules:
+
+- **Without `^fb:`, unknown still errors.** A gap gloss written bare, an
+  unknown gloss, an unknown donor code, a donor with no documented form
+  for the concept, or a gloss with no concept mapping at all are all
+  errors, exactly as before. Nothing falls back silently.
+- **Fallback is never documentation.** The borrowed form renders as the
+  donor's form, marked fallback with a warning, in the donor's identity —
+  never as the target language's sign. Documented counts do not move:
+  NGT stays 72 documented however often `VANDAAG^fb:ase` is written. The
+  gap stays visible as signer bait: an invitation to document the real
+  form, after which the concept's status must change (the validator
+  rejects a `gap` gloss that exists in the dictionary, and a
+  `documented` gloss that does not).
+- **Ambiguity is preserved, not resolved by borrowing.** Where the donor
+  language lists several forms for a concept, the mapping keeps them
+  all; a renderer choosing among them must say so, and the choice is a
+  rendering decision, not evidence about the target language.
+- **Labels are evidenced, never invented.** A gap gloss appears only
+  where a lemma or sense is evidenced in our entries or learner log
+  (currently four, all NGT: `VANDAAG`, `NACHT`, `GAAN`, `WERKEN`).
+  Near neighbours stay distinct: `GAAN-NAAR` (go-to) is not plain
+  `GAAN`, `DAG` (day) is not `VANDAAG`, `AVOND` (evening) is not
+  `NACHT`, and `MAKEN` — documented, with a werken sense — is a
+  candidate for work, not proof that `WERKEN` is documented.
+
+Fallback availability is therefore a separate axis from documentation:
+a concept can be renderable-by-borrowing while remaining undocumented
+in the target language, and the roadmap counts only the latter.
 
 ## SignWriting and Unicode: glyphs as markers, FSW as full form
 
