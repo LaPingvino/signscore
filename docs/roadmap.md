@@ -9,7 +9,7 @@ will trip over them. The gaps below are not hidden behind polish; they
 are the bait, each one is named, counted, and framed as an invitation.
 
 Completeness per language, counted from `lexicon/*.json` on
-2026-12-22 (the playground at
+2026-12-29 (the playground at
 <https://lapingvino.github.io/signscore/> shows the same counters live):
 
 | Language | Documented | Signer-validated | Placeholder forms | Missing, in one line |
@@ -19,17 +19,20 @@ Completeness per language, counted from `lexicon/*.json` on
 | Signuno | 18 | 0 | 18 | letters l, g, S uncodified; rest of the dictionary |
 | Libras | 4 | 0 | 4 | almost everything |
 | LGP | 3 | 0 | 3 | almost everything (sources are ask-first) |
-| NGT | 25 | 0 | 25 | fingerspelling, self-introduction pattern, most of the dictionary |
+| NGT | 72 | 0 | 72 | fingerspelling #L not public and #R gloss does not exist, self-introduction pattern, most of the dictionary |
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | no dictionary shipped yet |
 
-Totals: **209 documented entries, 0 signer-validated, 2 deliberately
+Totals: **256 documented entries, 0 signer-validated, 2 deliberately
 empty lexica.** Every engine's scope semantics are
 `schematic-unvalidated`. The ASL manual alphabet is codified (26/26
-letters); every other language's alphabet is an empty slot — BSL's
-two-handed alphabet in particular is a different mechanism and will
-not be faked with one-handed shapes.
+letters) and NGT's documented letters are codified 24/26 (`#L` not
+public, `#R` does not exist; `FS-` with L/R errors); every documented
+NGT entry renders schematically in the playground signer from a
+generated display-candidate lexicon. Every other language's alphabet
+is an empty slot — BSL's two-handed alphabet in particular is a
+different mechanism and will not be faked with one-handed shapes.
 
 ## What would close the gaps
 

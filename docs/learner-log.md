@@ -13,9 +13,18 @@ honestly per entry; ambiguities are documented, not discarded.
   numbers completed + first verbs 2026-12-20 (6, 7; ETEN, DRINKEN);
   greetings + more verbs 2026-12-21 (HALLO finally on production,
   KOMEN, ZIEN, GAAN-NAAR; DRINKEN-A read); pronouns/pointing (PT)
-  + WEGGAAN/WONEN 2026-12-22 (9-A read). Next: WERKEN (no production
-  page found yet), simple sentences from corpus examples,
-  fingerspelling letters (#A/#H/#I/#J pages exist).
+  + WEGGAAN/WONEN 2026-12-22 (9-A read); fingerspelling start
+  2026-12-23 (#A/#C/#H/#I/#N + ALFABET/VINGERSPELLEN); fingerspelling
+  continued 2026-12-24 (#B/#D/#E/#F/#G/#J/#K/#M; #L not public);
+  #O–#Y 2026-12-25 (#R gloss does not exist); #Z + modals
+  WILLEN/KUNNEN/MOETEN/HEBBEN 2026-12-26; MAKEN/GEVEN/LEREN/
+  PAKKEN/NEE 2026-12-27 (MAKEN senses include werken/doen);
+  JA + time words NU/MORGEN/GISTEREN 2026-12-28 (VANDAAG lemma
+  exists, form unread); OCHTEND/AVOND/DAG/WEEK 2026-12-28 run 2;
+  WEEKEND/MAAND/JAAR/MAANDAG 2026-12-29.
+  Next: VANDAAG/NACHT forms, JA-B/MORGEN-D pages, remaining
+  weekdays (ZATERDAG/ZONDAG-A via WEEKEND-A blend), simple
+  sentences from corpus examples, self-introduction pattern.
 - **BSL (bfi), LSFB (sfb):** lexica deliberately empty (signer
   authorship); learner documents observations/gaps only.
 - **ASL (ase):** 16 entries from Conversation 1 (2026-12-17, pre-mission).
@@ -302,3 +311,425 @@ edits (result in the run report). akvarelo untouched (no akvarelo
 lexica changed), so no `go vet`/`go test`. `docs/roadmap.md`
 counts again NOT updated — it still carries unrelated uncommitted
 changes from another session. Committed locally, not pushed.
+
+## 2026-12-23 — NGT (dse): fingerspelling start (#A/#C/#H/#I/#N, ALFABET, VINGERSPELLEN)
+
+**Topic:** learner step "fingerspelling/manual alphabet" (first letters
+plus the two alphabet/fingerspell signs themselves).
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-23: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied. Letters were
+read individually from their public pages, not bulk-imported.
+
+**Added (7 entries, `lexicon/ngt.json`, NGT 25 → 32):**
+- **#A, #C, #I, #N** — each 1 hand, dominant handshape class matching
+  the letter (A/C/I/N, marked "letter"), strong-hand-letter Yes, sense
+  "a..."/"c..."/etc. No location/orientation/movement rows on those
+  pages as read, so none claimed.
+- **#H** — 1 hand, handshape class **N** (letter), relative
+  orientation (movement) Base, strong-hand-letter Yes.
+- **ALFABET** — annotated in the dataset as the sequence
+  "#A + FINGERSPELL", no own phonology listed (dominant handshape
+  None); documented as that sequence, no independent form claimed.
+- **VINGERSPELLEN** (FINGERSPELL) — 1 hand, class C_spread, wiggling
+  handshape change, neutral space, repeated; corpus example
+  translation "If I don't know a word, I spell it" read as usage only.
+
+**Ambiguities opened (2):**
+1. **#H vs #N contrast** — both class N; #H's table adds Base
+   orientation, #N's lists no orientation row. Whether orientation
+   alone carries the H/N contrast in the dataset's description, or a
+   movement/location difference goes unrecorded, is unresolved
+   (candidates recorded on the #H entry; both entries confidence low).
+2. **ALFABET vs VINGERSPELLEN** — overlapping senses
+   (alfabet/handalfabet on both); ALFABET is a #A-initialised
+   sequence, VINGERSPELLEN a single sign; which is the citation form
+   for "alphabet" is open.
+
+**Still unknown after today:** the remaining fingerspelling letters
+(#B/#D–#G/#J–#M/#O–#Z unread; #J page known to exist); letter
+location/orientation/movement generally (tables are sparse for
+letters); WERKEN (still no production page found); self-introduction
+sentence pattern; previous variant ambiguities unchanged — no new
+evidence for them today.
+
+**Validation:** `tools/validate.py --self-test` passes (data valid,
+16/16 mutation checks bite). akvarelo untouched (no akvarelo lexica
+changed), so no `go vet`/`go test`. Roadmap counts updated
+(216 documented, NGT 32). Committed locally, not pushed.
+
+- 2026-12-23 follow-up: #H/#N ambiguity partially resolved -- Joop's up/down hypothesis checked against Vera de Kok's CC BY-SA 4.0 NGT hand-alphabet video (Wikimedia Commons): #H index+middle up, #N same fingers down. Recorded on both entries; confidence stays low (one signer/video, Signbank table still silent on #N orientation).
+
+## 2026-12-24 — NGT (dse): fingerspelling continued (#B/#D/#E/#F/#G/#J/#K/#M)
+
+**Topic:** learner step "fingerspelling/manual alphabet" (second batch
+of letters, building on 2026-12-23).
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-24: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied. Letters were
+read individually from their public pages, not bulk-imported.
+
+**Added (8 entries, `lexicon/ngt.json`, NGT 32 → 40):**
+- **#B, #E, #F, #K, #M** — each 1 hand, dominant handshape class
+  matching the letter (marked "letter"), strong-hand-letter Yes,
+  sense "b..."/"e..."/etc. No location/orientation/movement rows on
+  those pages as read, so none claimed.
+- **#D** — handedness 1 but dominant handshape class **1** (letter)
+  with a nondominant **S** handshape listed, movement Downwards,
+  ulnar orientation.
+- **#G** — annotation gloss **#G-A**, class G (letter), and unlike
+  the other letters no senses listed on the page.
+- **#J** — dominant handshape class **I** (letter) plus path
+  movement Arc, direction Downwards > contralateral, finger-tips
+  orientation. Learner observation: movement carries the I/J
+  contrast in the tables, as orientation does for #H/#N; #I's note
+  cross-referenced accordingly.
+
+**Ambiguities opened (2):**
+1. **#D weak hand** — a nondominant S handshape is listed although
+   handedness is 1, with no contact/location row saying what the
+   weak hand does; its role (base/contact/resting) is unrecorded,
+   so no two-handed form is claimed beyond the listed handshapes
+   (confidence low).
+2. **#G variant field** — the #G-A annotation suffix implies a
+   variant; whether a public #G-B exists, how it differs, and which
+   form is citation is unresolved, and the page lists no senses
+   (confidence low).
+
+**Gap (not an entry):** **#L** — its page (gloss 3819, between #K
+3818 and #M 3820) returns "Requested gloss is not available for
+public viewing", so no #L form is documented or guessed. The letter
+sequence A–M is now documented except #L.
+
+**Still unknown after today:** fingerspelling letters #O–#Z unread;
+#L's form (not public); letter location/orientation generally
+(tables are sparse for letters); WERKEN (still no production page
+found); self-introduction sentence pattern; previous variant
+ambiguities unchanged — no new evidence for them today.
+
+**Validation:** `tools/validate.py --self-test` passes (data valid,
+16/16 mutation checks bite). akvarelo untouched (no akvarelo lexica
+changed), so no `go vet`/`go test`. Roadmap counts updated
+(224 documented, NGT 40). Committed locally, not pushed.
+
+## 2026-12-25 — NGT (dse): fingerspelling continued (#O/#P/#Q/#S/#T/#U/#V/#W/#X/#Y)
+
+**Topic:** learner step "fingerspelling/manual alphabet" (third batch
+of letters, building on 2026-12-23/24).
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-25: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+under CC BY-NC-SA 4.0; 6,742 public glosses of 7,469 total. Evidence
+type for all of today's entries: **description** (lexical-database
+phonology tables, read on the production server); no video watched,
+no media copied. Letters were read individually from their public
+pages, not bulk-imported.
+
+**Added (10 entries, `lexicon/ngt.json`, NGT 40 → 50):**
+- **#O, #P, #S, #T, #V, #W, #Y** — each 1 hand, dominant handshape
+  class matching the letter (marked "letter"), strong-hand-letter
+  Yes, sense "o..."/"p..."/etc. No location/orientation/movement rows
+  on those pages as read, so none claimed.
+- **#Q** — handshape class **Baby_beak_open** (letter), not a class
+  named Q; per-finger shape not readable from the label, not guessed.
+- **#U** — handshape class **N** (letter), relative orientation
+  (movement) Palm, orientation change Supination. Learner
+  observation: #H/#N/#U all class N, distinguished as recorded by
+  orientation/movement.
+- **#X** — annotation gloss **#X-A**, class 1_curved (letter),
+  finger-tips orientation, flexion orientation change, senses "x"
+  (Dutch and English, no ellipsis).
+
+**Ambiguities opened (3):**
+1. **#Q handshape label** — descriptive class Baby_beak_open instead
+   of a letter class; shape unresolved without a chart/video or the
+   handshape definition (confidence low).
+2. **#U supination** — whether the recorded supination change defines
+   #U against #H/#N (same class N) or is a variant, and its exact
+   start/end orientation, is unestablished (confidence low).
+3. **#X variant field** — the #X-A suffix implies a variant (as with
+   #G-A); whether a public #X-B exists and which form is citation is
+   unresolved (confidence low).
+
+**Gap (not an entry):** **#R** — gloss 3825 (between #Q 3824 and #S
+3826) returns "The requested gloss does not exist" — a different
+absence from #L's "not available for public viewing". No #R form is
+documented or guessed. The letter sequence A–Y is now documented
+except #L (not public) and #R (no gloss).
+
+**Still unknown after today:** #Z unread; #L/#R forms; letter
+location/orientation generally (tables are sparse for letters);
+WERKEN (still no production page found); self-introduction sentence
+pattern; previous variant ambiguities unchanged — no new evidence
+for them today.
+
+**Validation:** `tools/validate.py --self-test` passes (data valid,
+16/16 mutation checks bite). akvarelo untouched (no akvarelo lexica
+changed), so no `go vet`/`go test`. Roadmap counts updated
+(234 documented, NGT 50). Committed locally, not pushed.
+
+## 2026-12-26 — NGT (dse): fingerspelling finished (#Z) + modal/common verbs (WILLEN, KUNNEN, MOETEN, HEBBEN)
+
+**Topic:** last fingerspelling letter, then learner step "common
+verbs" (modal set first: want/can/must/have).
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-26: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied. Pages were
+read individually, not bulk-imported.
+
+**Added (5 entries, `lexicon/ngt.json`, NGT 50 → 55):**
+- **#Z** — handedness 1, dominant class **1** (letter), nondominant
+  **B**, path movement Motivated shape, finger-tips orientation.
+  The alphabet A–Z is now documented except #L (not public) and #R
+  (gloss does not exist).
+- **WILLEN** (WANT) — only WILLEN-B read (1 hand, class B, chest,
+  final contact, palm orientation; senses incl. vinden/opinion and
+  an oh/ach sense). No variant relation listed on its page.
+- **KUNNEN** (CAN) — only KUNNEN-E read on production (2s, S/S,
+  neutral space, supination; senses kunnen/kan/moeilijk). Example
+  sentence source is a TYD/ZINinNGT/UvA dataset, not Corpus NGT.
+- **MOETEN** (MUST) — A (1 hand, class 1, neutral space, downwards;
+  homonyms BAAS-A/EISEN/KLOPT-D) and B (2t, class 1 on B weak hand,
+  forwards into weak-hand palm) both read.
+- **HEBBEN** (HAVE) — A/B/C/D all read, all one-handed; C carries
+  an extra "I'll take over / I'll handle it / me" sense.
+
+**Ambiguities opened (5):** #Z weak hand (B listed under
+handedness 1, role unrecorded — same pattern as #D, cross-ref
+added to #D; recurrence suggests a table convention, still
+unresolved); WILLEN-A unseen (no production page found, no variant
+relation on B); KUNNEN variant field A–D (C/D surfaced only on the
+dev server — not used as evidence, HALLO precedent; A/B not found
+on production); MOETEN A/B citation form and split; HEBBEN A–D
+citation form and split. No ambiguity resolved today.
+
+**Still unknown after today:** #L/#R forms; WILLEN-A and
+KUNNEN-A–D production forms; WERKEN (still no production page
+found); self-introduction sentence pattern; previous variant
+ambiguities unchanged — no new evidence for them today.
+
+**Validation:** `tools/validate.py --self-test` run after the
+edits (result in the run report). akvarelo untouched (no akvarelo
+lexica changed), so no `go vet`/`go test`. Roadmap counts updated
+(239 documented, NGT 55). Committed locally, not pushed.
+
+## 2026-12-27 — NGT (dse): common verbs MAKEN, GEVEN, LEREN, PAKKEN + negation NEE
+
+**Topic:** learner step "common verbs" (continuation after modals),
+plus first negation word.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-27: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied.
+
+**Added (5 entries, `lexicon/ngt.json`, NGT 55 → 60):**
+- **MAKEN** (MAKE) — 2s, Beak_open/Beak_open closing, neutral space,
+  repeated; senses maken/werken/doen/gedaan + nat.
+- **GEVEN** (GIVE) — all four variants A–D read (Money/B/Beak/S
+  dominant class, towards-location, Weak Prop Yes).
+- **LEREN** (LEARN) — A (T at forehead, repeated, rotation) vs B
+  (2a B-on-B palm contact, dialect unknown).
+- **PAKKEN** (TAKE) — only PAKKEN-B read (Beak_open closing,
+  variable location; senses nemen/pakken).
+- **NEE** (NO) — NEE-A, class N (letter), ipsilateral, repeated;
+  senses niet/nee/ontkennen.
+
+**Ambiguity partially resolved (1): WERKEN/DOEN.** No separate
+public WERKEN or plain DOEN lemma found in earlier runs; MAKEN's
+sense list explicitly includes werken and doen, so a documented
+candidate form now exists. Still open: whether MAKEN is the
+ordinary work citation form vs make/do, and its sense-2 nat/wet.
+
+**Ambiguities opened (4):** GEVEN A–D citation form/object-type
+split + Weak-Prop-under-handedness-1 (cf. #D/#Z); LEREN A/B
+citation form and learn/teach directionality; PAKKEN-A existence;
+NEE-B existence and negation scope/non-manuals (DOEN-NIET separate
+lemma, unread).
+
+**Still unknown after today:** #L/#R forms; WILLEN-A/KUNNEN-A–D;
+self-introduction sentence pattern; JA and time words; previous
+variant ambiguities unchanged — no new evidence for them today.
+
+**Validation:** `tools/validate.py --self-test` run after the edits
+(result in the run report). akvarelo untouched (no akvarelo lexica
+changed), so no `go vet`/`go test`. Roadmap counts updated
+(244 documented, NGT 60). Committed locally, not pushed.
+
+## 2026-12-28 — NGT (dse): affirmation JA + time words NU, MORGEN, GISTEREN
+
+**Topic:** JA (counterpart to yesterday's NEE) plus first time words,
+from yesterday's queue.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-28: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied. JA-A and
+MORGEN-C/F surfaced in the search index only on the dev server; their
+production pages (same gloss IDs) were read instead — dev content
+itself was not used as evidence (HALLO precedent).
+
+**Added (4 entries, `lexicon/ngt.json`, NGT 60 → 64):**
+- **JA** (YES) — JA-A read (class Y, neutral space, repeated,
+  rotation; senses klopt/dat klopt/wel/ja). JA-B exists in the
+  production lemma search, form unread.
+- **NU** (NOW) — A (class 1, downwards, homonym PT:down, extra sense
+  hier) vs B (class N letter/initialised, same movement).
+- **MORGEN** (TOMORROW) — A/B/C/F read, all 1 hand at cheek moving
+  forwards (A class A; B/C/F class 1, C arc+repeated and Groningen,
+  F circle+repeated); D named in search, unread; no E. Dutch morgen
+  'morning' is not a sense of any variant read (that is OCHTEND).
+- **GISTEREN** (YESTERDAY) — single lemma, form identical to
+  ACHTER-A (behind): class A, shoulder, backwards; mutual homonyms.
+  Learner observation: backwards = past vs MORGEN forwards = future
+  timeline; not stated in the tables.
+
+**Gap (not an entry):** **VANDAAG** (TODAY) — production lemma search
+returns exactly 1 match (English TODAY / Dutch VANDAAG) but its sign
+page was not reached this run, so no form is documented or guessed;
+queued for next run.
+
+**Ambiguities opened (4):** JA A/B split + manual-vs-head-nod share;
+NU A/B citation form (pointing-derived vs initialised is observation
+only); MORGEN five-variant field (D unread) and citation form;
+GISTEREN whether yesterday extends to ACHTER-B/C (unread). No
+ambiguity resolved today.
+
+**Still unknown after today:** VANDAAG form; JA-B and MORGEN-D forms;
+#L/#R forms; WILLEN-A/KUNNEN-A–D; self-introduction sentence
+pattern; previous variant ambiguities unchanged — no new evidence
+for them today.
+
+**Validation:** `tools/validate.py --self-test` passes (data valid,
+16/16 mutation checks bite). akvarelo untouched (no akvarelo lexica
+changed), so no `go vet`/`go test`. Roadmap counts updated
+(248 documented, NGT 64). Committed locally, not pushed.
+
+## 2026-12-28 (run 2) — NGT (dse): time words OCHTEND, AVOND, DAG, WEEK
+
+**Topic:** continuation of run 1's time-word queue (parts of the day
+and calendar units), same day second scheduled run.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-28: "A Creative Commons BY 4.0 International license applies
+to all accessible lexical items"; example sentences are Corpus NGT
+(Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0; 6,742 public
+glosses of 7,469 total. Evidence type for all of today's entries:
+**description** (lexical-database phonology tables, read on the
+production server); no video watched, no media copied.
+
+**Added (4 entries, `lexicon/ngt.json`, NGT 64 → 68):**
+- **OCHTEND** (MORNING) — A/B/C read (A class B neutral space
+  upwards; B Beak_spread opening upwards; C class O at head, arc
+  forwards, also dag); D named as variant but gloss 1187 is not
+  public. This is the morning sense of Dutch morgen.
+- **AVOND** (EVENING) — A read (2s B/B, neutral space,
+  contralateral, ulnar flexion; senses incl. donker); B exists per
+  Multilingual Sign Language Wordnet index (ngt.389), form unread.
+- **DAG** (DAY) — DAG-A read (class 1 at cheek, initial contact,
+  no movement row); no variants listed on the page.
+- **WEEK** (WEEK) — unsuffixed, Baby_C downwards; corpus example
+  twee weken read; WEEK+getal compound seen in search, unread.
+
+**Gap (still not an entry):** **VANDAAG** (TODAY) — again only a
+dev-server page surfaced (signbank-dev, gloss 49962); dev content
+not used as evidence (HALLO precedent), so the form stays
+undocumented and queued. NACHT page also not reached.
+
+**Ambiguities opened (4):** OCHTEND A/B/C citation form + D not
+public + milieu/bloeien sense extensions; AVOND A/B split and
+donker-vs-NACHT boundary; DAG variant existence and DAG/VANDAAG
+relation; WEEK numeral incorporation (WEEK+1..7). No ambiguity
+resolved today; previous variant ambiguities unchanged.
+
+**Still unknown after today:** VANDAAG and NACHT forms; JA-B and
+MORGEN-D forms; #L/#R forms; WILLEN-A/KUNNEN-A–D;
+self-introduction sentence pattern.
+
+**Validation:** `tools/validate.py --self-test` passes (data valid,
+16/16 mutation checks bite). akvarelo untouched (no akvarelo lexica
+changed), so no `go vet`/`go test`. Roadmap counts updated
+(252 documented, NGT 68). Committed locally, not pushed.
+
+## 2026-12-29 — NGT (dse): time words WEEKEND, MAAND, JAAR + first weekday MAANDAG
+
+**Topic:** continuation of the time-word queue (calendar units),
+plus the first weekday. VANDAAG and NACHT were re-checked first:
+neither surfaced on a production page this run (VANDAAG still
+dev-server only), so both stay undocumented and queued.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-29: "A Creative Commons BY 4.0 International license
+applies to all accessible lexical items"; example sentences are
+Corpus NGT (Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0;
+6,742 public glosses of 7,469 total. Evidence type for all of
+today's entries: **description** (lexical-database phonology
+tables, read on the production server); no video watched, no
+media copied.
+
+**Added (4 entries, `lexicon/ngt.json`, NGT 68 → 72):**
+- **WEEKEND** — A (2a S/B, contralateral, repeated; blend of
+  ZATERDAG + ZONDAG-A handshapes; corpus example "afgelopen
+  weekend") vs B (1 hand, class W, ipsilateral). WEEKEND-C
+  surfaced only on the dev server, not used.
+- **MAAND** (MONTH) — all four variants A–D read: one-handed
+  class-1 A (neutral space; also tijd/overdag; homonyms
+  NIET-A/TOT-B/FOUT-B/TIJD-B) and B (cheekbone, also dag);
+  two-handed C (A on B palm, brush, plain maand) and D
+  (Baby_C on B palm, also week).
+- **JAAR** (YEAR) — B/C two-handed S/S (B contralateral final
+  contact, corpus example "vier jaar"; C above weak hand,
+  circle) vs D/E one-handed Y-initial (D Y>R letter-marked,
+  E Y arc + supination). No JAAR-A/F on production; JAAR-G
+  dev-only, not used.
+- **MAANDAG** (MONDAY) — only MAANDAG-B read (class M letter,
+  neutral space, no movement row; senses maandag + maart).
+
+**Ambiguities opened (4):** WEEKEND A/B citation form (+ C
+dev-only); MAAND A–D citation form and sense distribution
+(tijd/dag/week overlaps); JAAR B–E citation form and A/F
+existence; MAANDAG-A existence, Monday/March disambiguation,
+and how MAANDAG-B differs from plain #M in production. No
+ambiguity resolved today; previous variant ambiguities
+unchanged.
+
+**Still unknown after today:** VANDAAG and NACHT forms; JA-B and
+MORGEN-D forms; remaining weekdays/month names (ZATERDAG and
+ZONDAG-A queued via WEEKEND-A's blend); #L/#R forms;
+WILLEN-A/KUNNEN-A–D; self-introduction sentence pattern.
+
+**Validation:** `tools/validate.py --self-test` passes (data
+valid, 16/16 mutation checks bite). akvarelo untouched (no
+akvarelo lexica changed), so no `go vet`/`go test`. Roadmap
+counts updated (256 documented, NGT 72). Committed locally, not
+pushed.

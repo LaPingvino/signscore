@@ -6,6 +6,9 @@
 - **Mouthing:** Dutch
 - **Fingerspelling:** one-handed, French tradition; charset A–Z. Corpus
   notation `#j-o-a-o` (hyphenated letters) is accepted alongside `FS-JOAO`.
+  The documented letters `#A`–`#Z` (24 of 26; `#L` not public, `#R` gloss
+  does not exist) are codified in the engine, so `FS-` renders letter by
+  letter and words containing L or R error instead of inventing a letter.
 - **Status:** engine `schematic-unvalidated` — structural facts codified,
   scope semantics are shared defaults, not NGT facts yet.
 
@@ -60,9 +63,12 @@
 ## Can / cannot express yet
 
 Can: gloss lines with Dutch labels, loci and agreement paths, scope
-brackets, `#a-b` fingerspelling notation, classifier tokens with path
-markers. Cannot: validated forms (lexicon is empty of forms; labels only
-where a source supports them), NGT negation scope behaviour, classifier
-agreement-vs-root distinction, fingerspelling letter forms, mouthing
-patterns. The openly licensed Corpus NGT is the natural first corpus to
+brackets, `#a-b` fingerspelling notation, `#A` letter glosses and digit
+glosses, classifier tokens with path markers. Every documented entry
+(72, 0 signer-validated) renders schematically in the playground signer
+from a generated render lexicon derived from its documented candidate
+description — display candidate only, ambiguity kept in the dictionary,
+handshape class labels approximated onto the rig, never validated forms.
+Cannot: validated forms, NGT negation scope behaviour, classifier
+agreement-vs-root distinction, palm orientation, mouthing patterns. The openly licensed Corpus NGT is the natural first corpus to
 annotate against — with its CC BY-NC-SA terms travelling with any extract.
