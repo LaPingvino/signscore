@@ -273,6 +273,19 @@
    "queue_note": "Proof-of-concept database import 2026-12-30 (tools/import-asl-lex.py): all 2,723 rows documented-from-database, placeholder/unvalidated; next step pose calibration against 3D-LEX/StudioGalt.",
    "status": "active",
    "url": "https://asl-lex.org/download.html"
+  },
+  {
+   "access": "Open download via OSF (osf.io/cv276); body-pose zips ASL 371MB / NGT 354MB, handshape glove data ~15GB total deferred, face ~25MB, animation ~1.9GB. Raw data cached outside repo, never committed.",
+   "allowed_use": "reuse-with-credit",
+   "annotation": "Vicon body pose (marker CSV per sign), StretchSense glove handshape, Live Link Face blendshapes; vocabularies aligned to ASL-LEX 2.0 and Signbank NGT. 990 ASL + 812 NGT body-pose files in v1.0 zips (paper: 1,000 signs per language). Languages: ASL (ase) + NGT (dse).",
+   "id": "3d-lex-v1",
+   "language": "ase",
+   "licence": "CC BY 4.0 (paper footnote and OSF node licence 'CC-By Attribution 4.0 International', checked 2026-12-30). Credit Ranum, Otterspeer, Andersen, Belleman & Roelofsen (2024) in every output.",
+   "licence_checked": "2026-12-30",
+   "name": "3D-LEX v1.0 (University of Amsterdam)",
+   "queue_note": "Calibration ground truth for schematic poses + signread pose layer (akvarelo tools/calibrate-3dlex.py). Derived features/report only in repo; poses stay placeholder/unvalidated, mocap does not silently replace them. Glove handshape calibration deferred (size).",
+   "status": "registered",
+   "url": "https://osf.io/cv276/"
   }
  ],
  "note": "Video-collection registry for slow documentation (docs/video-collections.md). Seeded 2026-12-17 from data/sources.json, licences as checked there on 2026-12-17; re-check at the source before first use of each collection. allowed_use is our working rule under that licence, not legal advice. Licensing policy: LICENSING.md -- the repo's permissive licence covers the format, docs and tools only; every collection here keeps its own source licence/terms, and training data (and work derived from it) is carved out of the free licence. allowed_use per collection is the operative field."

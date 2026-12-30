@@ -51,7 +51,12 @@ fallbacks / 26 (`#L` not public, `#R` does not exist; L/R use the
 common French-tradition/ASL shapes, marked fallback and warning on
 use, not documented NGT); every documented
 NGT entry renders schematically in the playground signer from a
-generated display-candidate lexicon. Every other language's alphabet
+generated display-candidate lexicon. 3D-LEX calibration
+(2026-12-30, CC BY 4.0 mocap, Ranum et al. 2024): measured
+location/handedness/contact agree 61%/91%/73% on 982 ASL signs,
+movement direction only 26%; signread recall@10 14 -> 41 with
+pose-layer observed features, oracle-handshape bound 401
+(gaps.md has the full table). Every other language's alphabet
 is an empty slot — BSL's two-handed alphabet in particular is a
 different mechanism and will not be faked with one-handed shapes.
 

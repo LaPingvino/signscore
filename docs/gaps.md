@@ -208,3 +208,38 @@ must never be reported as documentation.
 - **Documented-from-database ≠ validated.** 2,723 imported rows are
   researcher coding with Deaf-signer frequency/iconicity ratings;
   signer-validated stays 0.
+
+## 3D-LEX calibration (2026-12-30)
+
+Measured against 3D-LEX v1.0 Vicon body pose (Ranum et al. 2024,
+CC BY 4.0, OSF osf.io/cv276; raw mocap cached outside the repo,
+derived report only). Overlap: ASL 987 of 990 body-pose files match
+our lexicon (982 usable; 3 missing markers, 2 no active segment);
+NGT 51 files / 29 lemmas of our 72 documented entries. Agreement of
+measured features with documented phonology (akvarelo
+`tools/calibrate-3dlex.py`):
+
+| channel | ASL (n=982) | NGT |
+| --- | --- | --- |
+| location (major vs measured anchor band) | 599/982 = 61% | 18/35 = 51% |
+| handedness | 891/982 = 91% | 39/47 = 83% |
+| contact | 720/982 = 73% | — |
+| repetition | 548/982 = 56% | 0/25 documented-repeated detected |
+| movement direction (render vs measured) | 48/183 = 26% | 7/15 = 47% documented vs measured |
+| handshape | not measured (glove data ~15 GB deferred) | not measured |
+
+Honest reading: location/handedness/contact in our schematic poses
+are broadly right; movement direction is the weak channel (render
+displacement is generic where the source gives no path detail), and
+the repetition detector is insensitive to small taps. Schematic
+poses stay placeholder/unvalidated; mocap keyframe extremes are
+calibration evidence, not silent pose replacement.
+
+Signread recall over the 982-sign ASL overlap (candidate pool all
+2,723 ASL-LEX rows): motion-energy-style features only recall@1/5/10
+= 2/10/14 (median rank 825); adding pose-layer observed features
+(measured major location, two-handedness, contact — now accepted by
+the akvarelo candidate scorer) = 5/24/41 (median 450); oracle
+handshape (from ASL-LEX itself, not measured) = 82/288/401
+(median 16). Handshape remains the bottleneck by an order of
+magnitude; glove-data calibration is the named next step.

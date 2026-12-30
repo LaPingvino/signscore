@@ -202,6 +202,14 @@
    "name": "awesome-sign-language-recognition (jackyjsy) + word-level dataset table (asnsams)",
    "url": "https://github.com/topics/sign-language-datasets",
    "use": "Discovery index evaluated in docs/github-datasets.md."
+  },
+  {
+   "kind": "mocap-dataset",
+   "language": "ase",
+   "licence": "CC BY 4.0 per paper (arXiv:2409.01901) and OSF node licence, checked 2026-12-30; credit Ranum et al. (2024).",
+   "name": "3D-LEX v1.0 (Ranum et al. 2024, University of Amsterdam)",
+   "url": "https://osf.io/cv276/",
+   "use": "Pose calibration ground truth: measured location/handedness/contact/direction/repetition vs schematic render poses and ASL-LEX phonology; signread observed-feature recall. Raw mocap cached outside repo."
   }
  ]
 }
