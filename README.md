@@ -73,9 +73,10 @@ default signer is hard to read, pick another signer style (high
 contrast, big hands, silhouette, line figure, night, robot — styles
 that differ where reading differs: hand size, contrast, silhouette,
 skeleton); style is presentation only and never changes the gloss
-or the form. Hands are long-U fingers connected into the palm — finger
-count and thumb placement read at signing size, no internal
-line work, no detached oval fingers. That is
+or the form. Hands are padded long-U fingers connected into a
+padded palm (knuckle ridge, thenar/hypothenar volume, wrist into
+the sleeve) — finger count and thumb placement read at signing
+size, no internal line work, no detached oval fingers. That is
 deliberate:
 
 **Signer baiting.** Adapted from “cousin baiting” in the WikiTree
