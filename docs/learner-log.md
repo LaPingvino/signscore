@@ -21,9 +21,11 @@ honestly per entry; ambiguities are documented, not discarded.
   PAKKEN/NEE 2026-12-27 (MAKEN senses include werken/doen);
   JA + time words NU/MORGEN/GISTEREN 2026-12-28 (VANDAAG lemma
   exists, form unread); OCHTEND/AVOND/DAG/WEEK 2026-12-28 run 2;
-  WEEKEND/MAAND/JAAR/MAANDAG 2026-12-29.
-  Next: VANDAAG/NACHT forms, JA-B/MORGEN-D pages, remaining
-  weekdays (ZATERDAG/ZONDAG-A via WEEKEND-A blend), simple
+  WEEKEND/MAAND/JAAR/MAANDAG 2026-12-29; weekdays completed
+  DINSDAG–ZATERDAG + NACHT 2026-12-30; ZONDAG + month names
+  JANUARI/MAART/MEI/JUNI/JULI/DECEMBER 2026-12-31.
+  Next: remaining months (FEBRUARI/APRIL/AUGUSTUS/SEPTEMBER/
+  OKTOBER/NOVEMBER), VANDAAG form, JA-B/MORGEN-D pages, simple
   sentences from corpus examples, self-introduction pattern.
 - **BSL (bfi), LSFB (sfb):** lexica deliberately empty (signer
   authorship); learner documents observations/gaps only.
@@ -790,3 +792,66 @@ unchanged.
 (`tools/gen-ngt-render-lexicon.py`) so the new entries render;
 go vet + go test in akvarelo. Roadmap counts updated (10,929
 documented, NGT 78). Committed locally, not pushed.
+
+## 2026-12-31 — NGT (dse): ZONDAG (weekdays complete) + month names JANUARI, MAART, MEI, JUNI, JULI, DECEMBER
+
+**Topic:** last weekday, then month names (calendar units
+continuation). VANDAAG was re-checked first: still only a
+dev-server page surfaces (gloss 49962), dev content not used as
+evidence (HALLO precedent), so it stays undocumented and queued.
+FEBRUARI likewise surfaced only as a dev-server FEBRUARI-B page
+and was not used; APRIL found no production page this run.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2026-12-31: "A Creative Commons BY 4.0 International license
+applies to all accessible lexical items"; example sentences are
+Corpus NGT (Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0;
+6,742 public glosses of 7,469 total. Evidence type for all of
+today's entries: **description** (lexical-database phonology
+tables, read on the production server); no video watched, no
+media copied. ZONDAG-A was reached by following the blend-table
+link from WEEKEND-A's production page.
+
+**Added (7 entries, `lexicon/ngt.json`, NGT 78 → 85; total
+10,936):**
+- **ZONDAG** (SUNDAY) — A only (2s B/B, neutral space,
+  continuous contact, palm orientation, no movement row; senses
+  zondag/bidden). Weekdays Mon–Sun now all documented; WEEKEND
+  entry note updated (blend B hand matches).
+- **JANUARI** (JANUARY) — A (2a Beak_open circling on weak B
+  palm) vs B (1 hand, class I, supination; initialisation NOT
+  claimed, page does not mark letter).
+- **MAART** (MARCH) — A only (2s Beak_open/Beak_open closing,
+  ipsilateral; senses maart/thaw/melt/diarree). MAANDAG entry
+  note updated: March now has two candidate forms (this vs the
+  M-initialised maart sense under MAANDAG-B).
+- **MEI** (MAY) — only B read (1 hand, Beak_open closing,
+  neutral space, no movement row; confidence low).
+- **JUNI** (JUNE) — A (B at chest, also lang), B (sequence
+  #J + #N, no own phonology), D (letter-marked I > N, neutral
+  space to nose, supination).
+- **JULI** (JULY) — A only (class B at cheek, forwards,
+  repeated).
+- **DECEMBER** (DECEMBER) — A (initialised class D letter,
+  circle) vs B (C2_spread curving, repeated circles at
+  forehead).
+
+**Ambiguities opened (7):** ZONDAG-B existence + Sunday/pray
+disambiguation; JANUARI A/B, JUNI A/B/D and DECEMBER A/B
+citation forms; MAART-B and MEI-A and JULI-B existence; JUNI-C
+existence (suffix sequence implies one); MAART vs MAANDAG-B
+maart-sense ordinary month form. No ambiguity resolved today;
+previous variant ambiguities unchanged.
+
+**Still unknown after today:** months FEBRUARI, APRIL, AUGUSTUS,
+SEPTEMBER, OKTOBER, NOVEMBER; VANDAAG form; JA-B and MORGEN-D
+forms; #L/#R forms; WILLEN-A/KUNNEN-A–D; self-introduction
+sentence pattern.
+
+**Validation:** `tools/validate.py --self-test` passes (data
+valid, 21/21 mutation checks bite). akvarelo NGT render lexicon
+regenerated (`tools/gen-ngt-render-lexicon.py`) so the new
+entries render; go vet + go test in akvarelo. Roadmap counts
+updated (10,936 documented, NGT 85). Committed locally, not
+pushed.

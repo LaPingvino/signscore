@@ -163,7 +163,7 @@ language's documented form — but only when the writer opts in per token
 with `^fb:<donor-code>` (e.g. NGT `VANDAAG^fb:ase` borrows ASL
 `TODAY`). Without the marker, unknown glosses still error; with it, the
 rendered form is the donor's, marked fallback, and documented counts
-(ASL 2,730, NGT 78, luka pona 143) do not move. The three
+(ASL 2,730, NGT 85, luka pona 143) do not move. The three
 current gaps are all NGT: `VANDAAG` (today; `DAG` day is distinct),
 `GAAN` (go; `GAAN-NAAR` go-to is distinct) and `WERKEN` (work;
 `MAKEN` is documented with a werken sense but is not thereby the
