@@ -855,3 +855,74 @@ regenerated (`tools/gen-ngt-render-lexicon.py`) so the new
 entries render; go vet + go test in akvarelo. Roadmap counts
 updated (10,936 documented, NGT 85). Committed locally, not
 pushed.
+
+## 2027-01-01 — NGT (dse): month names FEBRUARI, AUGUSTUS, SEPTEMBER, OKTOBER, NOVEMBER; JUNI-C read
+
+**Topic:** remaining month names from yesterday's queue. VANDAAG
+re-checked: still no production page. APRIL: production lemma
+search returns exactly 1 match (unsuffixed APRIL) but its gloss
+page was not reached this run, so no April form is documented or
+guessed; queued. FEBRUARI-B and AUGUSTUS surfaced first as
+dev-server pages; their gloss IDs led to the production pages
+read today — dev content itself not used as evidence (HALLO
+precedent). A production lemma search named the full variant
+fields: FEBRUARI-A/B, SEPTEMBER-A/B, OKTOBER-A/B,
+NOVEMBER-A/B/C, AUGUSTUS unsuffixed.
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2027-01-01: "A Creative Commons BY 4.0 International license
+applies to all accessible lexical items"; example sentences are
+Corpus NGT (Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0;
+6,742 public glosses of 7,469 total. Evidence type for all of
+today's entries: **description** (lexical-database phonology
+tables, read on the production server); no video watched, no
+media copied.
+
+**Added (5 entries, `lexicon/ngt.json`, NGT 85 → 90; total
+10,941):**
+- **FEBRUARI** — only B read (letter-marked class F, neutral
+  space, circle path, strong-hand-letter Yes); A named in
+  production search + wordnet index (ngt.83), unread.
+- **AUGUSTUS** — unsuffixed lemma (2s B/B bending at shoulder,
+  repeated) plus ZOMER-B, whose sense 2 is augustus (2s 5/5,
+  backwards, alternating): summer/August one form, as listed.
+- **SEPTEMBER** — only A read (2s B/B bending, neutral space,
+  no movement row; senses september/uitdagend); B named, unread.
+- **OKTOBER** — only B read (class O, neutral space, circle;
+  O not letter-marked on the page); A named + wordnet ngt.446,
+  unread.
+- **NOVEMBER** — only B read (class N, neutral space, circle;
+  N not letter-marked); A and C named, unread.
+Learner observation, marked as such on the entries:
+FEBRUARI-B/OKTOBER-B/NOVEMBER-B share an initial-plus-circle
+pattern (initial letter handshape, neutral space, circle path),
+suggesting a systematic initialised month series next to the
+non-initialised A forms; SEPTEMBER-A/AUGUSTUS instead share a
+B/B bending pattern. The tables state neither system.
+
+**Ambiguity resolved (1): JUNI-C.** Yesterday's open question —
+whether a public JUNI-C exists — is closed: gloss 2303 read on
+production (1 hand, class 1, nose, initial contact, back
+relative orientation). JUNI entry updated; variant field is
+A/B/C/D, all documented; citation form still open.
+
+**Ambiguities opened (5):** FEBRUARI-A, SEPTEMBER-B, OKTOBER-A
+and NOVEMBER-A/C forms (all named in production search, pages
+not reached) and each month's citation form; AUGUSTUS vs
+ZOMER-B ordinary August form; SEPTEMBER September/challenging
+disambiguation. **Gap (not an entry): APRIL** — lemma exists
+(1 production match), form unread. Months now documented
+Jan–Dec except APRIL's form.
+
+**Still unknown after today:** APRIL and VANDAAG forms; JA-B and
+MORGEN-D forms; unread month A-variants; #L/#R forms;
+WILLEN-A/KUNNEN-A–D; self-introduction sentence pattern;
+previous variant ambiguities otherwise unchanged.
+
+**Validation:** `tools/validate.py --self-test` passes (data
+valid, 21/21 mutation checks bite). akvarelo NGT render lexicon
+regenerated (`tools/gen-ngt-render-lexicon.py`) so the new
+entries render; go vet + go test in akvarelo. Roadmap counts
+updated (10,941 documented, NGT 90). Committed locally, not
+pushed.

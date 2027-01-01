@@ -19,14 +19,14 @@ Completeness per language, counted from `lexicon/*.json` on
 | Signuno | 3,217 | 0 | 3,217 | handshape letters rig-codified only b/C (incl. l, g, S generic+flagged); superior signs not implemented |
 | Libras | 4 | 0 | 4 | almost everything |
 | LGP | 3 | 0 | 3 | almost everything (sources are ask-first) |
-| NGT | 85 | 0 | 85 | fingerspelling #L not public and #R gloss does not exist (borrowed fallbacks render with a warning, not documented), self-introduction pattern, most of the dictionary |
+| NGT | 90 | 0 | 90 | fingerspelling #L not public and #R gloss does not exist (borrowed fallbacks render with a warning, not documented), self-introduction pattern, most of the dictionary |
 | BSL | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | LSFB | 0 | 0 | 0 | the entire lexicon — signer authorship pending |
 | International Sign | 0 | 0 | 0 | deliberately empty: no standardised lexicon, no importable open dictionary (Spreadthesign 718 proprietary, sematos 440 licence unstated, Gestuno 1975 unlicensed, Signbank IS gated, Wikimedia donation holds no IS files); 45 borrowed ASL fallbacks via ^fb:ase, per-item annotation only |
 | DGS | 4,754 | 0 | 4,754 | video-link documentation only (SignDict crowdsourced, no phonology; neutral placeholder poses, watch linked video); 672 entries word-only, no current video |
 | STS | 0 | 0 | 0 | dictionary publishes 21,690 signs but no bulk/API and no licence stated at source (compendium lists CC BY-NC-SA, unconfirmed) — ask-first, ask drafted not sent |
 
-Totals: **10,936 documented entries, 0 signer-validated, 4 deliberately
+Totals: **10,941 documented entries, 0 signer-validated, 4 deliberately
 empty lexica (BSL, LSFB, STS, IS).** Concept-keyed fallback (`data/concepts.json`, 45
 concepts over `ase`/`dse`/`lpsl`/`gsg`/`ils`: 49 ASL + 39 NGT + 23 luka pona
 + 42 DGS documented forms mapped, plus 3 NGT gap forms — `VANDAAG`,
