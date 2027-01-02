@@ -89,8 +89,8 @@ CONCEPTS = [
       "nearest core form and spans more than greeting."),
     C("yes", "yes",
       {"ase": [A("YES", "yes (transcript entry, ASL-LEX candidate)")],
-       "dse": [N("JA", "klopt/dat klopt/wel/ja (yes); JA-B form unread, "
-                       "ambiguity open in entry")]},
+       "dse": [N("JA", "klopt/dat klopt/wel/ja (yes); JA-A/JA-B both read, "
+                       "citation form open in entry")]},
       "affirmation pair JA/YES; no luka pona form listed (no core yes "
       "word), none invented."),
     C("no", "no",
@@ -141,25 +141,19 @@ CONCEPTS = [
     # --- time ---
     C("today", "today",
       {"ase": [A("TODAY", "today")],
-       "dse": [gap("VANDAAG",
-                   "learner log/NGT page: VANDAAG lemma exists (production "
-                   "lemma search returns English TODAY / Dutch VANDAAG; "
-                   "only a dev-server page surfaced, not used as form "
-                   "evidence), no public production page reached; form "
-                   "undocumented. DAG (day) is documented and distinct.")]},
-      "gap concept: VANDAAG label evidenced, form undocumented; donor "
-      "borrowing is an invitation to document it, never documentation."),
+       "dse": [N("VANDAAG", "vandaag/today (also beneden/hier/nu); "
+                   "production page gloss 49962 read 2027-01-02, "
+                   "gap closed; DAG (day) distinct")]},
+      "VANDAAG documented 2027-01-02 after long gap; donor borrowing "
+      "was an invitation to document it, never documentation."),
     C("night", "night",
       {"ase": [A("NIGHT", "night")],
-       "dse": [gap("NACHT",
-                   "learner log: NACHT page not reached on production in "
-                   "repeated runs; form undocumented. AVOND (evening, "
-                   "senses incl. donker/dark) is documented and distinct; "
-                   "donker-vs-NACHT boundary open in AVOND entry.")],
+       "dse": [N("NACHT", "nacht/night incl. donker sense; NACHT-A read "
+                   "2026-12-30, gap closed; AVOND (evening) distinct, "
+                   "donker distribution open in entries")],
        "lpsl": [L("PIMEJA", "dark, night, black (spans dark/black, not "
                             "night alone)")]},
-      "gap concept: NACHT label evidenced in learner log queue, form "
-      "undocumented."),
+      "NACHT documented 2026-12-30; generator caught up 2027-01-02."),
     C("morning", "morning",
       {"ase": [A("MORNING", "morning")],
        "dse": [N("OCHTEND", "ochtend/morning; candidates A/B/C, D not "

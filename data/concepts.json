@@ -59,7 +59,7 @@
           {
             "gloss": "JA",
             "status": "documented",
-            "evidence": "NGT entry JA in lexicon/ngt.json; senses: klopt/dat klopt/wel/ja (yes); JA-B form unread, ambiguity open in entry"
+            "evidence": "NGT entry JA in lexicon/ngt.json; senses: klopt/dat klopt/wel/ja (yes); JA-A/JA-B both read, citation form open in entry"
           }
         ],
         "gsg": [
@@ -364,8 +364,8 @@
         "dse": [
           {
             "gloss": "VANDAAG",
-            "status": "gap",
-            "evidence": "learner log/NGT page: VANDAAG lemma exists (production lemma search returns English TODAY / Dutch VANDAAG; only a dev-server page surfaced, not used as form evidence), no public production page reached; form undocumented. DAG (day) is documented and distinct."
+            "status": "documented",
+            "evidence": "NGT entry VANDAAG in lexicon/ngt.json; senses: vandaag/today (also beneden/hier/nu); production page gloss 49962 read 2027-01-02, gap closed; DAG (day) distinct"
           }
         ],
         "gsg": [
@@ -383,7 +383,7 @@
           }
         ]
       },
-      "provenance": "mapping seeded from English senses in documented entries; gap concept: VANDAAG label evidenced, form undocumented; donor borrowing is an invitation to document it, never documentation."
+      "provenance": "mapping seeded from English senses in documented entries; VANDAAG documented 2027-01-02 after long gap; donor borrowing was an invitation to document it, never documentation."
     },
     {
       "id": "night",
@@ -400,7 +400,7 @@
           {
             "gloss": "NACHT",
             "status": "documented",
-            "evidence": "NGT entry NACHT in lexicon/ngt.json (NACHT-A, Global Signbank gloss 1243, read 2026-12-30); senses nacht/donker (night/dark). Gap closed 2026-12-30 after repeated runs had not reached the production page."
+            "evidence": "NGT entry NACHT in lexicon/ngt.json; senses: nacht/night incl. donker sense; NACHT-A read 2026-12-30, gap closed; AVOND (evening) distinct, donker distribution open in entries"
           }
         ],
         "lpsl": [
@@ -425,7 +425,7 @@
           }
         ]
       },
-      "provenance": "mapping seeded from English senses in documented entries; NACHT documented 2026-12-30 (learner run); donker/dark sense overlaps AVOND, boundary open in both entries."
+      "provenance": "mapping seeded from English senses in documented entries; NACHT documented 2026-12-30; generator caught up 2027-01-02."
     },
     {
       "id": "morning",

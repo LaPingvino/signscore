@@ -120,10 +120,10 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
   (BSL fingerspelling is two-handed, so `FS-…` rejects `lh:`/`rh:` there.)
 - Movement markers: `^arc ^circle ^straight ^fast ^slow ^big ^small
   ^toward ^away`. Toward/away is depth movement in signing space.
-- Concept fallback: `VANDAAG^fb:ase` — in an NGT (`dse`) line, the
-  target gloss `VANDAAG` is a known gap (evidenced lemma, no documented
+- Concept fallback: `GAAN^fb:ase` — in an NGT (`dse`) line, the
+  target gloss `GAAN` is a known gap (evidenced lemma, no documented
   form) and `^fb:ase` explicitly opts in to borrowing the ASL (`ase`)
-  documented form for the same concept (`TODAY`, via
+  documented form for the same concept (`GO`, via
   `data/concepts.json`). See *Concept-keyed fallback* below.
 - Handshape override: `^hs:<value>` — a preset name (`^hs:v`,
   `^hs:pinch`) or a manual-alphabet letter in the utterance's language
@@ -148,7 +148,7 @@ rh:HELLO IX(b) [? IX(a) GIVE(a>b)^arc BOOK~ ] | THANK-YOU
 | Prosody/aspect | repetition, hold, tempo, emphasis | `WALK++`, `BOOK~` |
 | Two hands | buoy + dominant hand, independence | `lh:HOLD ‖ …` |
 | Handshape override | initialized sign / name-sign handshape, per gloss | `NAME-SIGN^hs:v` |
-| Concept fallback | borrowed donor form for a known gap gloss, opt-in only | `VANDAAG^fb:ase` |
+| Concept fallback | borrowed donor form for a known gap gloss, opt-in only | `GAAN^fb:ase` |
 | Form deviation | variant, changed handshape/location only | `BOOK.2` (rare) |
 
 Marker *semantics* are per-language. The inventory above is a starting set;
@@ -206,10 +206,11 @@ a solved one. See `gaps.md`.
 
 ## Concept-keyed fallback: borrowing across languages, never documenting
 
-Some gloss labels are evidenced but their forms are not: NGT `VANDAAG`
-(today) is a lemma in the production search, yet no public production
-page for its form was reached, so `lexicon/ngt.json` has no `VANDAAG`
-entry and must not gain an invented one. `data/concepts.json` (generated
+Some gloss labels are evidenced but their forms are not: NGT `GAAN`
+(go) has no public exact lemma page in the production search, so
+`lexicon/ngt.json` has no `GAAN` entry and must not gain an invented
+one. (`VANDAAG` was this section's example until its production page
+was read 2027-01-02 and it became a documented entry.) `data/concepts.json` (generated
 by `tools/gen-concepts.py` from a curated table; 45 concepts over the
 engine codes `ase`/`dse`/`lpsl`) links such gaps to documented forms for
 the same concept in other languages, each form carrying its evidence and
@@ -221,7 +222,7 @@ The borrowing is written explicitly, per token, and is opt-in only:
 
 ```text
 # lang: dse
-HALLO VANDAAG^fb:ase
+HALLO GAAN^fb:ase
 ```
 
 `^fb:<donor-code>` names the donor language by engine code. The rules:
@@ -233,7 +234,7 @@ HALLO VANDAAG^fb:ase
 - **Fallback is never documentation.** The borrowed form renders as the
   donor's form, marked fallback with a warning, in the donor's identity —
   never as the target language's sign. Documented counts do not move:
-  NGT stays 72 documented however often `VANDAAG^fb:ase` is written. The
+  NGT stays 92 documented however often `GAAN^fb:ase` is written. The
   gap stays visible as signer bait: an invitation to document the real
   form, after which the concept's status must change (the validator
   rejects a `gap` gloss that exists in the dictionary, and a
@@ -244,10 +245,10 @@ HALLO VANDAAG^fb:ase
   rendering decision, not evidence about the target language.
 - **Labels are evidenced, never invented.** A gap gloss appears only
   where a lemma or sense is evidenced in our entries or learner log
-  (currently four, all NGT: `VANDAAG`, `NACHT`, `GAAN`, `WERKEN`).
+  (currently two, both NGT: `GAAN`, `WERKEN`; `NACHT` and
+  `VANDAAG` flipped to documented 2026-12-30 / 2027-01-02).
   Near neighbours stay distinct: `GAAN-NAAR` (go-to) is not plain
-  `GAAN`, `DAG` (day) is not `VANDAAG`, `AVOND` (evening) is not
-  `NACHT`, and `MAKEN` — documented, with a werken sense — is a
+  `GAAN`, `AVOND` (evening) is not `NACHT`, and `MAKEN` — documented, with a werken sense — is a
   candidate for work, not proof that `WERKEN` is documented.
 
 Fallback availability is therefore a separate axis from documentation:

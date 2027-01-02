@@ -263,7 +263,7 @@ def self_test(root):
                 gloss="NO-SUCH-GLOSS"), concepts, check,
             "concept documented gloss missing from dictionary rejected")
     gap_lexica = {lang: set(glosses) for lang, glosses in lexica.items()}
-    gap_lexica["dse"].add("VANDAAG")  # simulate documenting the gap
+    gap_lexica["dse"].add("GAAN")  # simulate documenting the gap (VANDAAG flipped 2027-01-02)
     cases.append(("concept gap gloss present in dictionary rejected",
                   bool(gen_concepts.check_concepts(concepts, gap_lexica))))
     mutated(lambda d: d["concepts"][1].update(id=d["concepts"][0]["id"]),

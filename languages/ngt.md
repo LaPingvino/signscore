@@ -68,21 +68,22 @@
 Can: gloss lines with Dutch labels, loci and agreement paths, scope
 brackets, `#a-b` fingerspelling notation, `#A` letter glosses and digit
 glosses, classifier tokens with path markers. Every documented entry
-(90, 0 signer-validated) renders schematically in the playground signer
+(92, 0 signer-validated) renders schematically in the playground signer
 from a generated render lexicon derived from its documented candidate
 description — display candidate only, ambiguity kept in the dictionary,
 handshape class labels approximated onto the rig, never validated forms.
 Cannot: validated forms, NGT negation scope behaviour, classifier
 agreement-vs-root distinction, palm orientation, mouthing patterns.
-Three evidenced lemmas have no documented form yet — `VANDAAG`
-(today), `GAAN` (go; `GAAN-NAAR` go-to is documented and distinct)
-and `WERKEN` (work; `MAKEN` is documented with a werken sense,
-ordinary citation form for work still open). `NACHT` (night) was
-documented 2026-12-30 (NACHT-A read on production), closing that gap. They are recorded
-as `gap` forms in `data/concepts.json` and render only by explicit
-donor borrowing (`VANDAAG^fb:ase`), marked fallback with a warning,
-never counted as documented NGT (90) — the same discipline as the
-`#L`/`#R` borrowed alphabet fallbacks above. Bare `VANDAAG` without
-`^fb:` is still an unknown-gloss error. The openly licensed Corpus
+Two evidenced lemmas have no documented form yet — `GAAN` (go;
+`GAAN-NAAR` go-to is documented and distinct) and `WERKEN` (work;
+`MAKEN` is documented with a werken sense, ordinary citation form
+for work still open). `NACHT` (night, 2026-12-30) and `VANDAAG`
+(today, 2027-01-02) were documented from production pages, closing
+those gaps. The two remaining are recorded as `gap` forms in
+`data/concepts.json` and render only by explicit donor borrowing
+(`GAAN^fb:ase`), marked fallback with a warning, never counted as
+documented NGT (92) — the same discipline as the `#L`/`#R` borrowed
+alphabet fallbacks above. Bare `GAAN` without `^fb:` is still an
+unknown-gloss error. The openly licensed Corpus
 NGT is the natural first corpus to
 annotate against — with its CC BY-NC-SA terms travelling with any extract.

@@ -926,3 +926,52 @@ regenerated (`tools/gen-ngt-render-lexicon.py`) so the new
 entries render; go vet + go test in akvarelo. Roadmap counts
 updated (10,941 documented, NGT 90). Committed locally, not
 pushed.
+
+## 2027-01-02 — NGT (dse): APRIL + VANDAAG (gap closed); JA-B, MORGEN-D and unread month variants read
+
+**Topic:** closing the calendar queue — every queued unread page
+was reached on production this run (9 pages).
+
+**Source used (licence re-checked at source this run):** Global
+Signbank NGT dataset (signbank.cls.ru.nl). Dataset page re-read
+2027-01-02: "A Creative Commons BY 4.0 International license
+applies to all accessible lexical items"; example sentences are
+Corpus NGT (Crasborn et al. 2020, 4th ed.) under CC BY-NC-SA 4.0;
+6,742 public glosses of 7,469 total. Evidence type for all of
+today's entries: **description** (lexical-database phonology
+tables, read on the production server); no video watched, no
+media copied, no dev-server content used.
+
+**Added (2 entries, `lexicon/ngt.json`, NGT 90 → 92; total
+10,943):**
+- **APRIL** — unsuffixed (2s B/B, neutral space, final contact,
+  repeated; homonym BELOVEN-B). Months Jan–Dec now all documented.
+- **VANDAAG** (TODAY) — production page gloss 49962 finally
+  reached (2s G/G, neutral space, not repeated; senses
+  vandaag/beneden/hier/nu). Concept status flipped gap →
+  documented (validator-enforced; `tools/gen-concepts.py` also
+  caught up for NACHT, whose generator entry was stale, and the
+  validator self-test mutation moved VANDAAG → GAAN). Remaining
+  NGT concept gaps: GAAN, WERKEN. Akvarelo fallback tests/app
+  text moved their exemplar gap VANDAAG → GAAN accordingly.
+
+**Ambiguities resolved/partially resolved (7):** JA-B (S,
+flexion, ja knikken sense), MORGEN-D (class 1 in neutral space —
+the only MORGEN variant not at the cheek), FEBRUARI-A (2s S/S,
+homonym HERFST-B), SEPTEMBER-B (2s 1/1 repeated), OKTOBER-A (2a
+1/1 towards signer), NOVEMBER-A (2a S/S towards signer) and
+NOVEMBER-C (2s B/B) all read; variant fields for JA, MORGEN,
+FEBRUARI, SEPTEMBER, OKTOBER, NOVEMBER are now fully documented.
+Learner observation: the two-handed A forms vs initialised
+circle B forms month pattern holds for FEBRUARI/OKTOBER/NOVEMBER.
+Still open everywhere: citation forms; VANDAAG today/down/here/
+now disambiguation and VANDAAG-vs-NU; APRIL-vs-BELOVEN-B.
+
+**Still unknown after today:** GAAN/WERKEN forms (concept gaps);
+#L/#R forms; WILLEN-A/KUNNEN-A–D; self-introduction sentence
+pattern; seasons/family/colours not started.
+
+**Validation:** `tools/validate.py --self-test` passes.
+akvarelo NGT render + fallback lexica regenerated; go vet + go
+test in akvarelo pass. Roadmap counts updated (10,943
+documented, NGT 92). Committed locally, not pushed.
